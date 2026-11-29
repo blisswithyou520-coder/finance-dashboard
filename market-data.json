@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "11/29 18:51",
+  "updated_tw": "11/30 02:59",
   "taiwan": {
     "2330": {
       "price": 2180.0,
@@ -72,21 +72,21 @@
   },
   "crypto": {
     "BTC": {
-      "price": 58327.93,
-      "change": -993.4919,
-      "changePercent": -1.6748
+      "price": 60569.97,
+      "change": 1248.5481,
+      "changePercent": 2.1047
     },
     "ETH": {
-      "price": 1610.97,
-      "change": -35.021,
-      "changePercent": -2.1277
+      "price": 1670.48,
+      "change": 24.489,
+      "changePercent": 1.4878
     }
   },
   "fx": {
     "USDTWD": {
       "price": 32.979,
-      "change": -0.21,
-      "changePercent": -0.6327
+      "change": 0.0611,
+      "changePercent": 0.1856
     },
     "JPYTWD": {
       "price": 0.2045,
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "美股交易時間大幅延長！那斯達克、紐交所12/6起開放23小時交易 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SN1gzVVJBaXdSME5qamstdndxWVgzTnVXUmhLdmdXc0NQOTNHNDMyNjRoX09DSl9mUmtkSkNNdmNwNmVoWnQ2dXpkTmtYaDJta1kwLVFMdFFyZTE1cGhv0gFkQVVfeXFMUHc5Y3J3bF9QVlkwU0tsUTZ3RDcyT0o0aEZrWmZoVlJSeFhld2daN1V2OUZfN2FkTnpBM0lRVEtMZHpJY3dTQ1dGMjdzS3BDanp4Z0NKSVZaR3hRb3NLX0VNNmNnVA?oc=5"
-    },
-    {
-      "title": "台股震蕩怎麼買？外資每週押寶名單藏玄機 主動式ETF10進7、「這檔」狂吸121億元躍居第一 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOdTRFTkpMUDFBYkU2cEpMZzRNbzh0ZHRpVDNtQWR2TV95X051cXdrWUxaOXF3ejJHaUwtbEJPbHpuRl9JMUJDZi1ndElzVmVaMHA2VElpemxUOWdRUDBVeUJlT3pwbDJ3QXg0MDlqQzZVN09wWmt5MG1SbHkybnh4TmNlajd3YXVHNzdpa2VkbE5nTVhoQUMzVFRrNV9aZFotWjBqMkVOTnZJVC1TbkZHLVVXbTEwc1ZsSGlmM3J5UkdoVFFtZUpwQnhLcnBVRi1faVZUbUlEYlNER05TWlloMnpiXzhjLUVoRmxzeHotNW5aTnJRYTVzSmNhMTNYN2N2OFJtVU12WF9MVVZFYWdvbHFkUE5FRUF1ZGRkeFNxWlZqM3B6UWRGY0RTVTk2Z0NSTVNGTW9YYVJKY3NFVU0wMG8xZFlGX1dhdFJCOEtJSi1rV0taYmQycEwxYkY3d1l3MDE0TTJ1OXhpQktVMjUxNUtHRk1SckRYUmlyYnlJRGk3cC1hQ2lZR01ZazNBQk1EYnpVRjVRWXl6THl0UG9HOUl6X2swT0xMcjN2ZWJoVjZBSmwzV2NhcHdaQjV0Z2xqZWJpQ0JnNmJvdVdvcFU0aERjVjRSYnhvdDdFeXZreHA?oc=5"
-    },
-    {
       "title": "【1127台股盤後】美股感恩節休市，台股震盪收漲 156 點！外資連續 10 日賣超，投本比鎖定【中砂】、【金像電】、【中華電】 - 永豐金證券",
       "link": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNa0dXRkVITUhWOVRvMmRZMGEzdExTUzBXYldKeWFwN2pmQnZwSUNxUzQ5OGNwNzcwcTlCOU9ucFQzNkdfM0w5TU5qTjludFVscG9IVDNGa3hIWVFLVW54UDVGelI2OXV5eFJIZUhPRzVkeFNmdmxhZ1phRFNnWFZVaWM1TmpiWENhWFpITTZwT2EwRXVaYjRMWWZXVE9NRDRSdnlNaHlGYU9TM1UtbVlCOXktQUxOOGxCdGhHdDBLdXhDeU9xR0hWYUVEdVQxdHY0Ny1ycXBLQnVISW4yOFdndC1RTy16UktCamE2RWJqWmpUYWYwWjl4dWwzWHNSZFVRc3BzZFlJZC0tZHVqMHNBd3prcm1TOGdNS0kyVlctRGx1T0hBTXo4a2xJTG5hWEw3UmZocTIxdkNJckhrLTBJYzJzOXZZSDROdVdLbmtFVUVleE9UdXJHQlJjclltQzUyRk5fVVd0cVdZdTUzc1hZR0tQYTZKMkpaaWtBRE9pMGM1c1Z4cldzLXJnRE8zM1JURUxOY1c0cVdsWm0ydmhTS0p6SG1tRldmcmFPd1VxWG15cHhQbVZrM3Vod3dmTG41MnVGWUU5Vi1BNVZnbm9JZndqbnF3VWtlNlphTjY0a01vZGxiV01OellGVWFiU1kwb1IxV2xKNldZOERPTkdQTlZvOG5jMTNWMUxpWDJfVEFZbTNQT20tX2NGeEhVRklTQkxyMl9zQXFUdExzbFRYeVVWa256STVRLWJxX1Y5S09QaXhmRjB0T1ZqZE1fY0pNOFVPdUd4ai01TVFFSndhNmZZMm1tVU1FZGFvYw?oc=5"
     },
     {
-      "title": "麗盈聊幣：11.29比特幣（BTC）和以太坊（ETH）最新行情分析 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PM1E4REtSN1ViaVlyZDJDR1U1M2oyNi1TN2w1a3YtV2xVeFhyamtkM0VlOG5HVi1TYXVBUk9GS0N3cmN5WUkwWGJqUQ?oc=5"
+      "title": "台股單周狂飆3274點！24檔台股ETF股民數「同步登頂」 0050霸榜、6檔破百萬 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNbVI5WVZlZ3kzT20ta3V1MjlrWjJMVkpOeGRudHY2dVNnVUN1NTd2QlZwWWFra1RlN29QYWVwUHhIZXBDWmNHMEUtWVR0dENxNWoyT3NRdGJnVTRxWXhVdnNmRUlHdEpPM19qS3RwRUZDMmx4Ui1sTUg1VDZhWDZBVTNCS0k1RWx6WVdFUmsybERYQ3BrNHNyZjJwXzlwY09ZVjBkNTVqc2l2SDJpR2R3bTM3WklhTEJEVTVIRTJlOUkyZ1pZaFdNamZ3TkdyV016TWtPMVM2ODVNS291SldBMkNnVVotODZzdXpTQVJ2ZHlPMXgwUlFQcWdldEl0T2kyaFlpaFFwS1hUNTJqNmFmak9LY2RnZ3NlZFFXYmJoaHJESXFyOERzcEd6NVJhSGhYU2RVRUo5QzdtWkthLXczdExDc18xa09SSHNXZTBJTTZyUnQ1ZVZMUFZaNjUtT2d1SHJZM2NNYjhvM1RWT1dHaklDOHJkQXVJUUVKZURUVEVKUlBWei1v?oc=5"
     },
     {
-      "title": "台股持續年線上下震盪 法人：看外資何時歸隊 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1RkVnTlU4MDBvUDFjQ3hKNlc2a05LakVaVzY0OE5BUGpsSGQyU0h3bE5VN2F0RzVRVDdfaGJpMmM2NkFGWWpQV3VpLVh2b1hZ0gFWQVVfeXFMT0FpYVRHUjlEdGcxbDdSQ0NzZXV3YmdTNnFjLWZXU0dFNlh0a29YdmF4T0hXYmRGWUZlZUNGcUUydjEwZk0ySnZobGQxZV9ab2drNUxYQ1E?oc=5"
+      "title": "快跑？華爾街2大泡沫恐同步破裂 外媒全說了 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FU3BzRjB1M3pLLW12akd2Z3dVenE1Mm45eEVjNzB6bzFpRUR2QWlkZUpZbFBod0tsNktlcnFiblNJQmxQNUdEbTFURk5aRWhJeHRncmN3X1NiN0dMT01B0gFkQVVfeXFMT1prUHpRWUxFSlRRUlBTOG1Ed0FXQW1iUHVBSzNfYlI3bGpLLTVQeFZ5MU81b1lQUzFxOEVCU2MyWWNqbndwX0lCSzQwWUdFeTM4UEtsaWJkWXdMRzNSTHd6UmR4YQ?oc=5"
     },
     {
-      "title": "美股反彈還不能鬆口氣！下週迎2大關鍵考驗 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOMWJPTkNOM0NweEgyYlNDUXpfTy00S3ItbnJsVm45V3lzSnZGQ1oyM1dGc3JCcHVUWTRUVEFLQ2Y3cklRYWhzaGhhLV9fOFhVUUliek9ZQ1RvVWQ5MUN0SF9uMGlQZG9kTEI5X3NIekVSY3FjejB3ZFJsVnFwUld4bnRZQXZvTXNvcjhKVVJXSEZtZWhsVXVTWHJ0czBib3c5M1FoX2NySHZBMW9Yc09wdGFJamNocWw0RFRnbDBuOTU4WTFCUEpFVXFLQWRCRU5pNzZPcHZzelI4Vkx3Vl9FWXNBZkNSMFc2SzUyWkVIZE10clpQS1hnMDV2TlJFbExDUlBRakNOWmxvMjZ5ajJnSGMzRm9SbGNnMDlzTjNNblNIMnpsQlNnS2M3OVpTdw?oc=5"
+      "title": "比特幣第五次減半倒數500天，但確切日期仍是估算 - BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zUFFPSmF2dUh2QTZqclpzUUdUQm94V2VSTERzcjVfUG1DLTYxYVRyR2hZZzVlVkZZRE54RXduQzJmdmdoU3ZPb2RqVkR3aG5NVHNPcC02X0NwMTNXakItXzVZVU54LWpiTUVJUTI4MGZpR3lfbThEb2Vn?oc=5"
     },
     {
-      "title": "2026大家都在買哪些美股ETF？VOO、QQQ、SMH⋯10檔熱門排行榜：費用率、規模、績效一次看｜豐雲學堂2026 年 11 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPOV94RWJ6NllMa2RxLWlVekRlamZVUzlGaWJLai1pMnVNNGVFT25vMlY0WlBvQkdjdFFJNUtDUXV1S3BGRDFYUGV4cm44V2JmOHd2TXNEbGUwVGQ0bUxSN3ZqTDNrRXMzbDRKRktWYzF4ZHJ3azNFT2xTV1NiQzJ5U3VZa2V1VjNqRUU3ZFRKVHFHdTQxUGx5NXEzQVlVZjdTLXdQOC1MMXhBbFQ0eGh3cWxuV3FtREhfbk5hcDc0TGQ0bkZRTmFfVVRjemJMVTFxY1BpaE1EQWFhNDVBRjB2cU5iYm4wdnNfcmRLcGR3ZDlnRU9KV0ZPblYtVE9aYVZYRjVpUTNqZEx0T2pzUlROU0dWaHAycWplSnhZb1Vmam5IalIwTE0xZWdHSndjdkhBTWIxT0hZWU9xQ2h6Y3VIZnBQVThBTTd3OVlaS0JKbzhtSkRJR3VReG5iSGw4Nzd5ME5NYWdCZ0p5Y2NOQzBoNkhocEJJMDBGV2RkRzZodEw5WFNRcU5qM0t3TUlDUWZfNkZrV3VlaEpXa1dwcGV5U0hNa0RlUTJ0YUpfU2dCRG0xVWRZZVpfcXR2X3dYSEoxVmlMSVhnNVJzWDB6Smx3dnJtTQ?oc=5"
+      "title": "貝萊德世界黃金基金A2美元-EUR 的總覽 | 鉅亨網 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYkRuckN6bEdCTVFPSjBYLW1ISVVHQU5JeE9yUnF2UzczYlFKWGJFVkNFRWU3dG5MdkgwM3dmVUpvZlA5T0hMYTRJcTdyaHFkNDhNVU05am9rM1pSU3AwQTk5RWJ3TGxjTjVvX1hVaU1YdS1CUXdQMW5FYmJORFA4cHJVVzF0ZDV1ZlVxdWhUTFRTR0s2cE9KV3RFM1FHdUhDRlg5aklWOFZzRTJ1VVprT3g3MUZjdnhFSmptYjRKalZmVG56RHBLMjZhVUtMd0YwOHRzQklPbFBtT1RyVVE?oc=5"
     },
     {
-      "title": "台股大怒神後進入築底期 緊盯MSCI、非農、外資動向三大關鍵 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fMzJ4dGNHbTEzVEdlMEtyYlVwSjRSSnV0YlNzV3JsUXF5UGRXWnBhd1JhZ0JQS0VST2R2M000RlQzejBZNWpTUldVZkVscjg?oc=5"
+      "title": "黃金基金 成長動能強 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnZFdSVVdXSllRdjhKVTQwYnJNbDdGMUNIVWJYNGE4N0l1d0piajFKMDczOF9SdmVNb1E3dVZ0THBkVVotUkh0QkRmX3dsQk9FSE5wWWVzbjI0Z9IBX0FVX3lxTE5MNVQwZi1Ma25Nc0tIWlJVT0oxUWxYcWRSTXZaSGdhWUh2c2VpWTlTZ1pwR3ZjelVCWlI4c0lkYmdId1A3NnZsVkpUNy04a3NhQzdnREdvZ01DRDFpS2o0?oc=5"
+    },
+    {
+      "title": "Michael Saylor再次发布比特币Tracker，或暗示继续增持BTC - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PbXFPUzRld1VhQ1p6WkJDTEhSenlqREd6ZkpOOUdHdzlRaGZ0SzE0NW51R2I1SzM3cGZteFpIOGlIV0lBU191a08xdUNrbkd1VzJiM3RNVmZMeWlwT1VHdWRSTEp0dw?oc=5"
+    },
+    {
+      "title": "【2026-11-30】《商傳媒｜美財經一週大事》美股強彈難掩高通膨與AI過度集中硬傷 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQNW14NkJLRjRNcnd5QnJ3M2pkNTBoUTdZN3VVa0R1bDd1UE1qWmM5ZDFtYmcyQi1ONmpJYk5ydGFDdVZHUkRycnRzVWl4SUdoWnFHbF9oRGxkUmVuV1VyaVBhUDJDQklCRnZNM2t2azY3TlRHX05MUHptT29KSGNtWmEzWXVsTVJmaV9WSU5rVFlNM0UyUV92Z3Iwd21keVlhOVNKZVE2Uk1yUGljMGJrb1JUdHVZWk1IalJXbG9hNzVzR0RlNGotZjJjamhXYjQtX1g0NWdOVEU2SWdrbDJkVHBBRk9ZS2R5Sy1rcnEtWlVVdFg4Mm5RTVJERTJZTExtUFpLUXliN3RyTjlPMFMtNjFDV1ZXaVFUNkZycmItaGlPRlJPZUhKeGRZNG1MUHdZN3RlT2s0dGgxOXdjZ0dhSGNWdjdnV1ZSU0R6dDZmZmZ2enk0MVdMMUhHUjY5YU5EODBPd0o2TEFwYl93M1E5TDNYWXE5Wm9PbW1wcG16bXNDOWlmQ0lZWDEtckhkbW1Ucjl3UEtJY2R5THRTdmRoU1ZuVjhmNnNwUTJQcHVQMVFCcVU1YjFISnV0aW53dV9EVXVpLTlFU2Y4MjlKMmVXeUpWT0l2ZHl3YnFR?oc=5"
     }
   ]
 }
