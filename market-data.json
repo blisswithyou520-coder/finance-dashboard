@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "11/30 02:59",
+  "updated_tw": "11/30 09:14",
   "taiwan": {
     "2330": {
       "price": 2180.0,
@@ -72,44 +72,44 @@
   },
   "crypto": {
     "BTC": {
-      "price": 60569.97,
-      "change": 1248.5481,
-      "changePercent": 2.1047
+      "price": 60157.88,
+      "change": 836.4581,
+      "changePercent": 1.41
     },
     "ETH": {
-      "price": 1670.48,
-      "change": 24.489,
-      "changePercent": 1.4878
+      "price": 1662.0,
+      "change": 16.009,
+      "changePercent": 0.9726
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 32.979,
-      "change": 0.0611,
-      "changePercent": 0.1856
+      "price": 32.965,
+      "change": 0.0471,
+      "changePercent": 0.1431
     },
     "JPYTWD": {
       "price": 0.2045,
-      "change": -0.004,
-      "changePercent": -1.9171
+      "change": -0.0021,
+      "changePercent": -1.0356
     },
     "EURTWD": {
-      "price": 36.106,
-      "change": -0.3162,
-      "changePercent": -0.8681
+      "price": 36.026,
+      "change": -0.0844,
+      "changePercent": -0.2338
     },
     "CNYTWD": {
-      "price": 4.9631,
+      "price": 4.9627,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3668.5,
-    "twd": 3890.0,
-    "tael": 145864.0,
-    "twdTotal": 120983.0,
-    "changePercent": 3.753
+    "usd": 3722.9,
+    "twd": 3946.0,
+    "tael": 147964.0,
+    "twdTotal": 122725.0,
+    "changePercent": 2.2887
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "【1127台股盤後】美股感恩節休市，台股震盪收漲 156 點！外資連續 10 日賣超，投本比鎖定【中砂】、【金像電】、【中華電】 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNa0dXRkVITUhWOVRvMmRZMGEzdExTUzBXYldKeWFwN2pmQnZwSUNxUzQ5OGNwNzcwcTlCOU9ucFQzNkdfM0w5TU5qTjludFVscG9IVDNGa3hIWVFLVW54UDVGelI2OXV5eFJIZUhPRzVkeFNmdmxhZ1phRFNnWFZVaWM1TmpiWENhWFpITTZwT2EwRXVaYjRMWWZXVE9NRDRSdnlNaHlGYU9TM1UtbVlCOXktQUxOOGxCdGhHdDBLdXhDeU9xR0hWYUVEdVQxdHY0Ny1ycXBLQnVISW4yOFdndC1RTy16UktCamE2RWJqWmpUYWYwWjl4dWwzWHNSZFVRc3BzZFlJZC0tZHVqMHNBd3prcm1TOGdNS0kyVlctRGx1T0hBTXo4a2xJTG5hWEw3UmZocTIxdkNJckhrLTBJYzJzOXZZSDROdVdLbmtFVUVleE9UdXJHQlJjclltQzUyRk5fVVd0cVdZdTUzc1hZR0tQYTZKMkpaaWtBRE9pMGM1c1Z4cldzLXJnRE8zM1JURUxOY1c0cVdsWm0ydmhTS0p6SG1tRldmcmFPd1VxWG15cHhQbVZrM3Vod3dmTG41MnVGWUU5Vi1BNVZnbm9JZndqbnF3VWtlNlphTjY0a01vZGxiV01OellGVWFiU1kwb1IxV2xKNldZOERPTkdQTlZvOG5jMTNWMUxpWDJfVEFZbTNQT20tX2NGeEhVRklTQkxyMl9zQXFUdExzbFRYeVVWa256STVRLWJxX1Y5S09QaXhmRjB0T1ZqZE1fY0pNOFVPdUd4ai01TVFFSndhNmZZMm1tVU1FZGFvYw?oc=5"
+      "title": "【1130台股盤前】美股感恩節休市，台股震盪收漲 156 點！外資連續 10 日賣超，投本比鎖定【中砂】、【金像電】、【中華電】 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxPY3pGc19lTzB2R1JXMDctekhkTmhtR0xrQjBZOVdPa2dGbnRjSk5YLXhTazVVUG44MnVnMnZzV0xKUHItSUN5Vnptdnk5V0ZtLVVUamRmTjJWdkJnS3V5RnU4N1hoeGVoSHBkcjk0Ukt0S091MUZqVTFWOHg2aGxnS2RaZVRGUkVDcWQxVm1lSXVPdHZhc01YUVZ4bVBtUHJtMG5FXy1jWEhNaTZKeEtkNHZOQ05UcXhOeFhzSTZEbHV3Rm96OE1YZVZjTUVWSlFYV1d1V1pyamhLN2RHeXZCLUcwRldCVmU5NG1FUTlCSlU4bk9zVEtOYVZJRmpxWUQ0RWhLNUFqRmtsUms2ZzBWbndVS3JBTGtoZU84eGIyX1pxeUdfcFJwZkhTS1Z5LWI0WWVTVXRmdUljbkhyQUFyVHZoa1dpLXpyQTRwb2dBZGlHdzVhN2x2eENuVmVGNXREcGNCZ3hZRlNXR2hCaW9YZU9mTDNBZFkxajJMWHljb0YtdXBLMnFNZFFjdUdRUkczZjRVZkR1amRNdXJlbUI5WEVod2tlT3RZYzVzd2tTd0dDRV96bmN6M3M5SF91QndUYldrRGpCRHlyZGZUSUZJR3k5NXJiMFZ4YVQ0WnItQmtRTVRJSTRNcENJRjMtTUdXWWRDUkdkZ1V1bnhyblhiTjhvY2N6UFUwTy1JNUJLdmRpb295bjFLaC1LUUtQaFZjLW05T2MtMi1wbnFuNW9MM1FTc3VDVUc1b0FOZExLVTZiRkRxLUdEeHY3MWtNWEFwcl9OUnJHQl9tOXJJcXd3b194OXpLcmgwWnhQLQ?oc=5"
     },
     {
-      "title": "台股單周狂飆3274點！24檔台股ETF股民數「同步登頂」 0050霸榜、6檔破百萬 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNbVI5WVZlZ3kzT20ta3V1MjlrWjJMVkpOeGRudHY2dVNnVUN1NTd2QlZwWWFra1RlN29QYWVwUHhIZXBDWmNHMEUtWVR0dENxNWoyT3NRdGJnVTRxWXhVdnNmRUlHdEpPM19qS3RwRUZDMmx4Ui1sTUg1VDZhWDZBVTNCS0k1RWx6WVdFUmsybERYQ3BrNHNyZjJwXzlwY09ZVjBkNTVqc2l2SDJpR2R3bTM3WklhTEJEVTVIRTJlOUkyZ1pZaFdNamZ3TkdyV016TWtPMVM2ODVNS291SldBMkNnVVotODZzdXpTQVJ2ZHlPMXgwUlFQcWdldEl0T2kyaFlpaFFwS1hUNTJqNmFmak9LY2RnZ3NlZFFXYmJoaHJESXFyOERzcEd6NVJhSGhYU2RVRUo5QzdtWkthLXczdExDc18xa09SSHNXZTBJTTZyUnQ1ZVZMUFZaNjUtT2d1SHJZM2NNYjhvM1RWT1dHaklDOHJkQXVJUUVKZURUVEVKUlBWei1v?oc=5"
+      "title": "美股大漲、台指反跌！選後怎麼走？ - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vM2FGdkQ2dUwxZVU3WVBiNEwyMDB1eEZ6UC1GN1FmTGlxT0JtTkFOYnc5QmYzT3RvdWo2MjE1QlNtUVh4Y0RxblJodUljWGM?oc=5"
     },
     {
-      "title": "快跑？華爾街2大泡沫恐同步破裂 外媒全說了 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FU3BzRjB1M3pLLW12akd2Z3dVenE1Mm45eEVjNzB6bzFpRUR2QWlkZUpZbFBod0tsNktlcnFiblNJQmxQNUdEbTFURk5aRWhJeHRncmN3X1NiN0dMT01B0gFkQVVfeXFMT1prUHpRWUxFSlRRUlBTOG1Ed0FXQW1iUHVBSzNfYlI3bGpLLTVQeFZ5MU81b1lQUzFxOEVCU2MyWWNqbndwX0lCSzQwWUdFeTM4UEtsaWJkWXdMRzNSTHd6UmR4YQ?oc=5"
+      "title": "美股「23小時交易」12/7上路！白天就能下單 專家：早上10點正面對決 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOd3pCaEpQbkVJeDZ0cFdxYS1pVXQtM3B1ZVFCcnlTQWdBUGNhYXdCQ19IeHFnZTUxcHIxNFRWcllnS25VcUd2alN2a3VoeURra1NNSGNUM1RSWl9na1ZERmhIS1BFTUtYdnlsaDJZU2dwUE9va3FpS0lnODhsVS14amdKWlFLRFc4YUx0TENiQ2hEYmh6UGdIbkliaEt4ekFva29yZzhsMHU2dGJFelJObzlyam5BVng0TUZoMFdHdHVuQU1yb0VUTnkwdnZqbW9oS3c3ZkxGQ3I4OVltQ1NkZUlzYnpVdW5YQ19TRjFmdi10dnp2MXo1OFVxZnhLTFVldFNiQWU1SQ?oc=5"
     },
     {
-      "title": "比特幣第五次減半倒數500天，但確切日期仍是估算 - BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zUFFPSmF2dUh2QTZqclpzUUdUQm94V2VSTERzcjVfUG1DLTYxYVRyR2hZZzVlVkZZRE54RXduQzJmdmdoU3ZPb2RqVkR3aG5NVHNPcC02X0NwMTNXakItXzVZVU54LWpiTUVJUTI4MGZpR3lfbThEb2Vn?oc=5"
+      "title": "11月30日 五件財經大事搶先看 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VdThZSlp3SDh3R0FIRUlHX2NuTS1WRGt3SUpPLWNILThnekVVQndUdmlUREV1ZzVNaTNBM1FvSjk5MkdzZmFEUi1ZWlJwNzU5R0hfbVd5N05MUdIBX0FVX3lxTFBfLU16RjBjeGZERGYzcmVXRlZvM0s2N3VaNmJsWVRKV01feFFmQTRadVRmOXFNTlZsckJ0eXNqNE9EZEJTSmNOejZHaUR2NTdGdFNnb3ZwWVY3cFFfS3hn?oc=5"
     },
     {
-      "title": "貝萊德世界黃金基金A2美元-EUR 的總覽 | 鉅亨網 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYkRuckN6bEdCTVFPSjBYLW1ISVVHQU5JeE9yUnF2UzczYlFKWGJFVkNFRWU3dG5MdkgwM3dmVUpvZlA5T0hMYTRJcTdyaHFkNDhNVU05am9rM1pSU3AwQTk5RWJ3TGxjTjVvX1hVaU1YdS1CUXdQMW5FYmJORFA4cHJVVzF0ZDV1ZlVxdWhUTFRTR0s2cE9KV3RFM1FHdUhDRlg5aklWOFZzRTJ1VVprT3g3MUZjdnhFSmptYjRKalZmVG56RHBLMjZhVUtMd0YwOHRzQklPbFBtT1RyVVE?oc=5"
+      "title": "台股蓄勢待發！韓股飆逾3％ 日經漲近千點 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GNDhRNk5aZGFxb1RHWmNkQUpPQ2xsN284S1BSS1B1cVZqQmFzY2I5bmtqaDNqUGJ6a3dpN1ZBZDJRNGxXanNEMmczd255TWhoQ3BvU0RfTHlsUmlXOHdN0gFkQVVfeXFMTVd2Z2RaUTBad1FrekRkYXYzVmY5VGhQNmx0bUV0dmR3RmVXM0Z5QmVQcVZjSmtEdWd2OWVXTWRBRkpDTlNZWW92a0I3Q0pBUGJHbXJBVllCUS14ZkFFd0cyLW11OA?oc=5"
     },
     {
-      "title": "黃金基金 成長動能強 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnZFdSVVdXSllRdjhKVTQwYnJNbDdGMUNIVWJYNGE4N0l1d0piajFKMDczOF9SdmVNb1E3dVZ0THBkVVotUkh0QkRmX3dsQk9FSE5wWWVzbjI0Z9IBX0FVX3lxTE5MNVQwZi1Ma25Nc0tIWlJVT0oxUWxYcWRSTXZaSGdhWUh2c2VpWTlTZ1pwR3ZjelVCWlI4c0lkYmdId1A3NnZsVkpUNy04a3NhQzdnREdvZ01DRDFpS2o0?oc=5"
+      "title": "美股期貨勁揚法人：台股選後拚重返4萬點12月波動收斂| 證券 - 中央社 CNA",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfYnV2SHRkNVZ4Ny1JVmlsVFprcU9HRW5MRTY2YXp2N0tBZ0lMMFpyc1VLVFlVYlFDTXU4WDFobW5xRDhDd0FSSnZkVkxiVjlYS2JCb3Zmdm5CaUFFQ2c?oc=5"
     },
     {
-      "title": "Michael Saylor再次发布比特币Tracker，或暗示继续增持BTC - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PbXFPUzRld1VhQ1p6WkJDTEhSenlqREd6ZkpOOUdHdzlRaGZ0SzE0NW51R2I1SzM3cGZteFpIOGlIV0lBU191a08xdUNrbkd1VzJiM3RNVmZMeWlwT1VHdWRSTEp0dw?oc=5"
+      "title": "美股打破傳統交易限制 五大交易所擬啟動23小時交易 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPUXZMVEJzcjRVckRXalZUdmgtSWhQNUthb2VPbXhKUnVMOVdRRmtWcVRYTGVrMXVNcDg4ZE1oMzlXMEdncE5KLU9iZDlBRVJBSW9RRGZZZjdQMDZidWJDcFdLTXo1cGxLY1JmZnVvZDFfTC1kcGxvdDY1MU9HSnRmRjIwVWYzWkxpMTFiNmZWSkxYSlFFc0JYSlNlTWN2Z3Q1V0M4TGUtcm1GY3p6ZHMwNjBYcHJNMHFOZkprN3VrRHpDQlZtZmlpVTJFLU52dVZuU1YzMkMyeEt5UXBvQWZ0anpwMC1Sem51Sjd5aEpvT2RBYk9vTURacXdHXzRlYVlKWmIyRmhXY2lMTVVwMzIwMlNvYjVwN0hvdDgtWHZfMk9vcFJXeEQ5Vm1lZDNDb0Q2ZHBFb0lLMWZsTG9WdnlCSFktbklqX1dxUU1zWHJQZE51ZG1wdVhXWlNlOGhYRDBNdWhtWVE2a0RuZjYyR0E?oc=5"
     },
     {
-      "title": "【2026-11-30】《商傳媒｜美財經一週大事》美股強彈難掩高通膨與AI過度集中硬傷 - 商傳媒",
-      "link": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQNW14NkJLRjRNcnd5QnJ3M2pkNTBoUTdZN3VVa0R1bDd1UE1qWmM5ZDFtYmcyQi1ONmpJYk5ydGFDdVZHUkRycnRzVWl4SUdoWnFHbF9oRGxkUmVuV1VyaVBhUDJDQklCRnZNM2t2azY3TlRHX05MUHptT29KSGNtWmEzWXVsTVJmaV9WSU5rVFlNM0UyUV92Z3Iwd21keVlhOVNKZVE2Uk1yUGljMGJrb1JUdHVZWk1IalJXbG9hNzVzR0RlNGotZjJjamhXYjQtX1g0NWdOVEU2SWdrbDJkVHBBRk9ZS2R5Sy1rcnEtWlVVdFg4Mm5RTVJERTJZTExtUFpLUXliN3RyTjlPMFMtNjFDV1ZXaVFUNkZycmItaGlPRlJPZUhKeGRZNG1MUHdZN3RlT2s0dGgxOXdjZ0dhSGNWdjdnV1ZSU0R6dDZmZmZ2enk0MVdMMUhHUjY5YU5EODBPd0o2TEFwYl93M1E5TDNYWXE5Wm9PbW1wcG16bXNDOWlmQ0lZWDEtckhkbW1Ucjl3UEtJY2R5THRTdmRoU1ZuVjhmNnNwUTJQcHVQMVFCcVU1YjFISnV0aW53dV9EVXVpLTlFU2Y4MjlKMmVXeUpWT0l2ZHl3YnFR?oc=5"
+      "title": "台股週報》反彈別急搶短 觀察止穩訊號 - 卡優新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYWjc2dzI1OXBOc2pNUG9HYU5KM1pnMnZ3R25PSmhQSnMzZVdjYkwxdFgwM3p5SFNtNmZ1ZjluYkxJRWpWbkhNZ3YyU0NXMnIycVl2NkVhMUN1UQ?oc=5"
     }
   ]
 }
