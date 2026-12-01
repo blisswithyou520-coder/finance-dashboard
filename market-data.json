@@ -1,36 +1,36 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/01 07:07",
+  "updated_tw": "12/01 19:49",
   "taiwan": {
     "2330": {
       "price": 2280.0,
-      "change": 100.0,
-      "changePercent": 4.5872
+      "change": 0.0,
+      "changePercent": 0.0
     },
     "2454": {
-      "price": 3995.0,
-      "change": 315.0,
-      "changePercent": 8.5598
+      "price": 4160.0,
+      "change": 165.0,
+      "changePercent": 4.1302
     },
     "2317": {
-      "price": 227.5,
-      "change": 8.5,
-      "changePercent": 3.8813
+      "price": 226.5,
+      "change": -1.0,
+      "changePercent": -0.4396
     },
     "0050": {
-      "price": 96.9,
-      "change": 4.5,
-      "changePercent": 4.8701
+      "price": 97.9,
+      "change": 1.0,
+      "changePercent": 1.032
     },
     "00878": {
-      "price": 29.84,
-      "change": 0.58,
-      "changePercent": 1.9822
+      "price": 29.97,
+      "change": 0.13,
+      "changePercent": 0.4357
     },
     "00919": {
-      "price": 28.92,
-      "change": 0.2,
-      "changePercent": 0.6964
+      "price": 28.93,
+      "change": 0.01,
+      "changePercent": 0.0346
     }
   },
   "us": {
@@ -72,44 +72,44 @@
   },
   "crypto": {
     "BTC": {
-      "price": 59554.82,
-      "change": -404.6644,
-      "changePercent": -0.6749
+      "price": 61162.78,
+      "change": 1627.1198,
+      "changePercent": 2.733
     },
     "ETH": {
-      "price": 1666.15,
-      "change": 11.4975,
-      "changePercent": 0.6949
+      "price": 1708.96,
+      "change": 45.8854,
+      "changePercent": 2.7591
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 32.872,
-      "change": -0.0459,
-      "changePercent": -0.1394
+      "price": 32.884,
+      "change": -0.1031,
+      "changePercent": -0.3125
     },
     "JPYTWD": {
-      "price": 0.2037,
-      "change": -0.0029,
-      "changePercent": -1.4228
+      "price": 0.2035,
+      "change": -0.0032,
+      "changePercent": -1.5639
     },
     "EURTWD": {
-      "price": 35.827,
-      "change": -0.2834,
-      "changePercent": -0.7849
+      "price": 35.949,
+      "change": 0.896,
+      "changePercent": 2.5561
     },
     "CNYTWD": {
-      "price": 4.9462,
+      "price": 4.9402,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3653.2,
-    "twd": 3861.0,
-    "tael": 144784.0,
-    "twdTotal": 120088.0,
-    "changePercent": 0.3737
+    "usd": 3695.6,
+    "twd": 3907.0,
+    "tael": 146518.0,
+    "twdTotal": 121526.0,
+    "changePercent": 0.8129
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "大摩：美股6月以來的修正已結束！最新看好哪10檔股票？ - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14Q1pxMVdtLVZ0OW84dGZXTmdPdDlSZmV4YzgxdEVZWjdlWTdLeFJLSE10SHJiMmJwRmlaWjNmNmUzM3VkcHhOQkJORTBJRnM?oc=5"
+      "title": "【美股盤前1201】Alphabet大漲！博通上漲近4%！科技漲勢來臨？｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQNk9CX05Ob1BvUWlWSHJ5WU5HVXVIUFJCV2htQm5RUUR5LWU3WDg0VkY3RzItREt6YmEySlNoTkRQeGZlMl8yT241X2lWOWcwa2c5NVVfRy1qN25sUmZkaFlRSkhvdDhiNy1iMjdYampiZmJabldXVThzcmJQZXJLOXh6aW5HdHFGeHptemJXYmVaZjBiUFF2bkQzRFh5VWNTZXJpM3lYWmZmd2dwOGU0TjBsTlgtak1TWWNSck13ZjZjUW1Rb1B1emxXbEdVcDB5eVVkY2xhak92YnJHWlp2cm1TVTRCeEFpZnV3clRWYVltblEwNFNUNHIwcTIzaUdGSzkyb1B3ck5CU04xRktaZXZ6OTFFQnRnQ1I0c3pfZHdSd1BlSDhmNks3R1hzWk5KdzBGcnEtODRLTU9wcGMweWpWUDlwZk9sSGNwS3pWVkViNnNlenB5aEhuYnVFSTdoWDhtQkhHalBRUQ?oc=5"
     },
     {
-      "title": "【美股盤前1130】跌深反彈？費半大漲後應該留意甚麼？｜豐雲學堂 2026 年 11 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPbS1aTXRHQloxUUlpV1JFdnRQVTBVSk9ZRlJERG1OWExfcUVJVTdJMjZpVXotaGcxREwyV0M5VTVxNXFzc1NrMzZVcFpEelgzNXVWYXRBemxRTHQtLUxjLUo5OWR4TG82VUJFZEJpV2JNZ3dZdzBlTGNldW8tVnlTbDBqNXhqR3NlUnRHRW13QXZoTkdnUzUyODBaTGhsUjlPTjhFZmNhSjNmMlBHQk9zQWpDTmhsNlptMFEzd1h6NG9NYlhvUFVYYkluTEtBTTg4aUtyOE1ZMDhVbzd4RFBNaDJpUlZpd2FsMDdCZXlZLTVYNjFHQ1h2MHFRUXpmTzkzNjBLMGRaM2xTcmhoUXZSODJqYThGSmV5WEhMVERSNzI1US1HaDdWNHhnR0ZCSEFYODNCVVJidW9mWkZEdTA2SnFqV1BhZXVPUkpmdGJfbWRuM0tRQ251WGUzMFpoSzNGMTQwb3pXSGxZQ05ONXRoUHlsVQ?oc=5"
-    },
-    {
-      "title": "美股收盘光模块/高速互联、Neocloud集体大涨，Bit Digital涨超14% - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93MDc5RmY0NUFsclN0bk1IQ3cxY3BNbVFDbGVadTVRay1MeXh5UmJHeGstOFlGQldVNGd5V0lpUnZtZV9ndGpGZWFBWS0yRE1vSmRLaE9BRlBoaGV5MXJ4Q0Yxa3RRQQ?oc=5"
-    },
-    {
-      "title": "AI股止跌回神！美股開盤全面走揚 那指上漲0.55％ - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQcVpCREkzM3R3bThra2ZBN3R6ZFJLYjV0NWVUNFYweko4S2RJUGNFWk1GYW5MRmVsNlVQUXluNjdXb2dfRVVYWXlWS1BueExiSmFCQWpObnFyWjFNcVAzdHgxNHJHOElkaEhiUXV1bEtLXzIwaXRfenpacUJxS28weE5UMzVsWm1ZM2pvTldfV2Ffc0d0YkliTW1LbVVQZVR5OUdseUMxUWE3ZXBZVVVKNFlMQmJ1M1dmMlBUMUR2eVZJNHYxdkFQY3hFUV9FczdIeER2aWNuU2dUQ0o0amZKdzc4MjlZSlRmeElwa1pMclpNTWtoTzZ5TnYzTlp0UlRUT1NWTXdLR2tqNWNucDliVEFlTGFaSnc4ZWZuNFVWTzJRd3YxRDNlR0p3WHoxQjMyd0E?oc=5"
-    },
-    {
-      "title": "金十數據全球財經早餐 | 2026年12月1日 - 群益期貨",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTHQ3aFNXcGhSSGMyNEVYaHpCdGkxcm1teFN3cF9hQzFpTU1hVGFjSEhncUVBNkdzZm5ibUdLcnBYR1FwekpTRUx4MG1uU0VYQThTaG9STXJ6WkZ6S1RWNXlMRzJycHJXN3lKNmR3cndNT2dWYUt3XzUtdF9jN0lDaFBadDZhVzMwaFZ4OWVmTQ?oc=5"
+      "title": "美股即將啟動23小時交易 日本交易所集團研議再延日股交易時間 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNOG54ZFRqN1JYRnQ2WlZkXzhicE9RNjZUUXlPS3lfMkV5RU1qYk1DVGNsQ20xbmFsd0RWOHV5aHRFWGlLTkxBRGJuNEJIanNGaW9KRTk0Ykl1STZWaDRsQVFOakpVQ3ZON05FakQ3bTFudlN3UURleHdpTGlfOWItbzd3Q285NEhSVkE3X282MzZmMDdhSHJYS2EwZmwxTlE3dXpYdFE4bU16czNlbWxZYnhBZ2VQeDlpSEc1cFk2YzVjMmt4ZDItU2pLNmlqZUlyalN4cFpRQjdvbDJwNEl1cFhvYkZUU0VTSGVNbVZPTkdtWHpiYTJYVmtoakFMWnhYSEJaeXF6Tk1iSGVwMDg4S3h4T3lwNkloY2ljVzBQaFduQkF1T2tDaFVCYkRQSlJGXzc0UTJBZDhPSHRXU1NyTzN6bndNSzBlalJCQ3JReDYyamd3elk2V181S3dzMGVxWGhKVU1RU3NaY25YQTVFTXIwUXBlM3JLZVZKVnJDWTBGTjVqOVpLUVpIb0lLLUxoY0tBQ0twelJxelVaQzRPck9jQQ?oc=5"
     },
     {
       "title": "〈美股盤後〉AI股強彈難救11月！費半漲近3%、Anthropic飆近16% 標普寫3月來最慘 - 鉅亨網",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVS2t6OEd3Y3B1ek5BUXkxSTB2WHBHSGFNTnB0akFSN3NzMUoxVGRjWTItZ3RVSDRqaXFSYWtXV0JXU2lFd3hHTk1GNEdlY2s?oc=5"
     },
     {
-      "title": "美股交易時間大幅延長：00662單位價降至22元，雙升級助攻美股布局｜豐雲學堂 2026 年 11 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxQaUt4WUxmX3hicXBVQ0hJRklBdzRhRVdlTnA2dU5fbjNOa0xPaXZaYTZKUGNJRUkwNXpvYnB5Sms1WmMyVTBLaGFqQUJHTTdoUkNuYk00enZXM0pUbHRoVkV2eDU0bF9uWnJDa29UZ2RlWGZ5eDJXQmxBOHlHUlJXSGZURUk3MTJ0MDVVaG1NQTNKaThOM0NQdWh1Q3F6bkNIMjJoR0N1eTYzUVNtUDc5bll1SmJsSWNZVEJ6SHlIVGxxNlNrMUZBTEFmcGFHdWE0ZHZSWXdqVWNzOEN2bWRZV0dkUXYxejB5REVWMkQtaTJaU3M5MHNjNUVyTnpkSXBDZHlhRHBEZ0xobUw0cmRRSVU0WnJ5a3BZRjA1RGg1Wnd2RmJ6M1doZWZiUEk2d2lKVS1zUFZ5NHFZOEFhWXBDNW5sMUlMOXNkOVhpdVIyVFRLbmFQZzlRV3BwUHdoZ0J0eTl4WTMzbmRYVXpIVmpoOTJXRmtCcklKVlhRMDN6NzBrVkg2aWRhbDYyM2JGblVJekdSRGFyY3loWndxbEF5TmFGYTVBaVM1REVUUEZILTk?oc=5"
+      "title": "黃金崩跌讓人怕了？專家看到「1關鍵」：現在正是進場時機 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aWmxUdkY3U2JfZGxTVG1KNm1WWk9fcWpYQmQ0eFBmaU02SEo2aXRsSGxGS2QzX2piejZieHQ5VGdlcEtIX0F4b2dEQ2Iyb3l1UmZRT1FYdTRPZ3hxVl9z0gFkQVVfeXFMTXhFYWZaTk5xamFMWmpwVjZJUUJKUnBnU2NNVU1XTVlCR0ZDMGRxVVQ1UWdab0E4LTJ6MkdxQUpqdDJaaENhdy1VSmZNZ2x2bWkyaHJjcnhZbXVzVGxTNlJ2VzdTMg?oc=5"
     },
     {
-      "title": "選後狂飆1811點絕地大反彈！台股寫史上第4大漲點 法人點名4大族群 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxOZkdXNUw3TTRWYmMtYkkxbjU4WlJ0SE1GRjN1bF9lLW1OcmVHV20tOEV5MmhoOWw4NTNpWXdvSnNzVTVFSXNEbnhRUDVWWUMxVzRjaGNOQ2RuTGQ5eHZ4bG1JUFpQLTNwZ0I5M3VJQzdNTzlNRGlXOVUzd29wekRMbWMxa2hrV0k4YjhDVk9mcWZ5UTlzRDhhYWI5YTZrVmpGM3ROYmItc3pqWmJjVUdZVnVHaTlkYzI1enZkVmZjTnpGd3BVRDMyM1BTMWU0Y2F6NWtNT29XZXlUNzFyU29lVkk3eTB2LTgwcE1fanRLYXZMMWNLSXdqR1pxV3BsbHNqYkJZOVJ5NFlKSk9OaUFQTlU5Y1J5WUZ1a0sxR3NmclZBUXJ4WFVzWlM3NGZNWnRQdjNxWHdtZldIeTM4Mk53WnJrUDNWSEdPRGx5TFhwa3JBQ0FzWnJodkFNVVdESWJtdWF3NFktM1hmWnpINTdXZUlEcUY3dUtGQkRZeTlKY25jY3JnRlVJMGdHRTVwTmhjNHdmR2FxYmxVVlBybVE?oc=5"
+      "title": "整理包／美股23小時連續交易本周日上路！對照台灣幾點開盤Q&A一次看| 全球財經| 全球 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YeVU0eXd6OTBNbmppa0FXLTdqRFk2bkJ2T2YxQmNxU1lUdkdLSWVweFNWV3ZWMnNLMTE1SmFNU1U2X29BdjVBVE9SMVlWR2dQ?oc=5"
+    },
+    {
+      "title": "【1201台股盤後】台幣貶壓壓回台積電、櫃買強彈逾4%！明日緊盯小非農與科技財報，投本比鎖定【全新】、【景碩】、【富世達】 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMikwVBVV95cUxPODlBMUstVTlDWVdIR2ZkckZEaUFyTkJEOEt0R1o0U3lSWmZONzc0bkFqOVRrMHQ4aFVqbkZxY0NLTnVlWVY1YzhwVTRqT09HbTFxNVU0ZzEza0J2X3R5N1BOdWthcXJjUFZYOERCNFdoQXVLLW1kUE5kbDNYVlp2a0RNTEdSN0NLa1d4WHJZTVZjdEVRQkpPazZXS3dlSDUxdUs4TTJ1OVJ3MmNybnYwWm0tYXRFN2R2aVBqZ0dMNml4MGZuNzNlbFhSVU9HQko2Uk00czhUVFBqQWV2cFZicmRZcXAxekgzbE1tVUFkU3FYSlZ4OS1VZ1BrNC1NaWhGSjM1d0YwWElXLURlWUdGQ3V0ZXJ3WklWMVRreHhjV2pnai1pNjk3SVQzcDl3OHVDUHIzVkVBQTdyVDM2MTZacGtSSHR2cDNvM3Nha09wa1lFU2dzc1h6YW5CcWowdnRfekV2QnEwSDlGTWt6dllHamRaeEhNV3VBNnBFX3hhVFdYYml2MHhkY2pKV0I4a1pnYVJzdGdrMERGV1hzLTY4UXJXMUxZMi1nZ2U3WmxvNVp1NkZIOXJMSFRSbXNnQ25SNl9jc0lOYlpXaUtMN1FlOC1RRHpuMGhaRWoxYWg4dTFTcVA2bDIxYk9lbDJRZUNXQktnTEhleHBobVZxS254bnI0VkNodFVYVE1ELXhhMnRTY0NVY0MzSWVpQmVROU81RFdDa0NuS2p5MDFweEhGRU82S1lrQjVidW5LSlE5R3ViOUlMM3BaeUN3aFZTaGxUUFZ5b2I1R1NUbnlzNUZJZzlDS0hrVmNvb2lPdnlyXzZWT18wd245anJVRjRNSmtVMWpkbU8yVU5BMDladUlmMnlEQQ?oc=5"
+    },
+    {
+      "title": "華爾街宣告美股修正結束 外媒看好牛市下一階段展開 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNVUlIVVV4c2VxS0tJVktKZ3dYN1ltRTRGVllRRENCV3pSYm9aOXN5WGZZd0ZMMFNVSFZqQmp3WXBZUHFRemNrT25QX0ptX2tFMU1YZXFOVnJQTzNBTGt5eVNheV84bjVIZDg1N25jWmpjVFp0RWtPZHJxVEZMQ2ZncFA4OVZoMGNYdFhFYUh1S2hKOEgzUkkxSnBPWGpFdHZxZGlBdlBOeWJxTk5Zek1wcUNRVDdHOHp4QjZRX0pkNFFuWWdmdkx0aVZaeW5UejYwZ2VMS1NtaTFoVjdIb3lnQ1dDQS1ZUXVlN2pmbWdwRTBsQ0dYU29tNUpEd0dWS1NoQlExMERhazYzRHMtcGdqZFZpMm93cURZaXpiTWllQlpRU2JaYkZkR0VkS3BFU1g4OEV1TGFibmRkMEVmdElqVHc5LXhnc0pYN3ZoQWlYZTJYcDhIZGgzMHV5VFlxQ3p0SzdRU2Zn?oc=5"
+    },
+    {
+      "title": "美股收盤／AI股續彈、費半再漲2.7% 標普仍寫金融海嘯以來最差11月 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxVHU5R1BIUWF2VE5pNF90UFdJZW02eVlUTnhDNWVMM3hFeWhjNFNMV0ZoWVlvLTJGeFBYVVF4X283UTdpalhad0lHY0dsU2w3?oc=5"
     }
   ]
 }
