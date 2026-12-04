@@ -1,21 +1,21 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/05 00:59",
+  "updated_tw": "12/05 07:46",
   "taiwan": {
     "2330": {
       "price": 2260.0,
-      "change": -50.0,
-      "changePercent": -2.1645
+      "change": -55.0,
+      "changePercent": -2.3758
     },
     "2454": {
       "price": 3850.0,
-      "change": -75.0,
-      "changePercent": -1.9108
+      "change": -145.0,
+      "changePercent": -3.6295
     },
     "2317": {
       "price": 223.0,
-      "change": -1.0,
-      "changePercent": -0.4464
+      "change": -5.0,
+      "changePercent": -2.193
     },
     "0050": {
       "price": 96.4,
@@ -35,58 +35,58 @@
   },
   "us": {
     "NVDA": {
-      "price": 139.56,
-      "change": -11.01,
-      "changePercent": -7.3122
+      "price": 138.81,
+      "change": -11.76,
+      "changePercent": -7.8103
     },
     "AAPL": {
-      "price": 348.09,
-      "change": 1.24,
-      "changePercent": 0.3575
+      "price": 345.87,
+      "change": -0.98,
+      "changePercent": -0.2825
     },
     "TSLA": {
-      "price": 415.698,
-      "change": -9.062,
-      "changePercent": -2.1334
+      "price": 410.65,
+      "change": -14.11,
+      "changePercent": -3.3219
     },
     "QQQ": {
-      "price": 659.868,
-      "change": -12.292,
-      "changePercent": -1.8287
+      "price": 654.41,
+      "change": -17.75,
+      "changePercent": -2.6407
     },
     "SPY": {
-      "price": 732.4,
-      "change": -6.78,
-      "changePercent": -0.9172
+      "price": 728.08,
+      "change": -11.1,
+      "changePercent": -1.5017
     },
     "SCHD": {
-      "price": 35.865,
-      "change": 0.275,
-      "changePercent": 0.7727
+      "price": 35.71,
+      "change": 0.12,
+      "changePercent": 0.3372
     },
     "VOO": {
-      "price": 673.235,
-      "change": -6.245,
-      "changePercent": -0.9191
+      "price": 669.37,
+      "change": -10.11,
+      "changePercent": -1.4879
     }
   },
   "crypto": {
     "BTC": {
-      "price": 50697.89,
-      "change": -2063.0006,
-      "changePercent": -3.9101
+      "price": 45664.81,
+      "change": -7096.0806,
+      "changePercent": -13.4495
     },
     "ETH": {
-      "price": 1555.13,
-      "change": -55.825,
-      "changePercent": -3.4653
+      "price": 1428.83,
+      "change": -182.125,
+      "changePercent": -11.3054
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.02,
-      "change": 0.0573,
-      "changePercent": 0.1738
+      "price": 33.039,
+      "change": 0.0763,
+      "changePercent": 0.2315
     },
     "JPYTWD": {
       "price": 0.2034,
@@ -94,22 +94,22 @@
       "changePercent": -0.8661
     },
     "EURTWD": {
-      "price": 35.834,
-      "change": 0.092,
-      "changePercent": 0.2574
+      "price": 35.813,
+      "change": 0.071,
+      "changePercent": 0.1987
     },
     "CNYTWD": {
-      "price": 4.959,
+      "price": 4.9603,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3785.7,
-    "twd": 4019.0,
-    "tael": 150711.0,
-    "twdTotal": 125004.0,
-    "changePercent": 0.3925
+    "usd": 3820.1,
+    "twd": 4058.0,
+    "tael": 152168.0,
+    "twdTotal": 126212.0,
+    "changePercent": 1.3047
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "美股四大指數早盤1紅3黑「費半崩5.9%」！輝達重挫逾7%、META逆勢上漲 台積電ADR跌4% - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNVExISTduYWI0cUE1M0RxajBWT3RRODRkd1Q2YWxlV0hNdENkUlQ5WHFhYml1N3pIbW5vNW9senZvaU96T1R5bHpQXzFEbUtPR2hFN3lZbVVNdlUtZERTY3hjR1ZGVXlycEJMUUZQcW80bl9JckdUVG1rQzZfWjgxZDZndDktU3YwcEFOd29aOF9DQzU2M3NIZWthNkRmSFZPNllKd01paWhLV0JtNm9WbUVjdkRxY2hCLTd3UlBRdUdTdXEtc3BaTUt1TXM2VmpqbHFrdmYzM0Z1RkJkOVN0UTRNUHhoRWcxQXBRekVfRDNFcFZrUWttR2xLcV9IMGhrakxUZHFHeHRaVDhhbjFDZ2tNeTJxeWtET29iZl9McVgtWTRNVlBqMnNPTnJMSFFOcERXc2JhVWN5Zk5CTzhuclc2UU9TRUg1TDdJTE1LR2pWMWJZQ0xfSmV3cTUtc01ZQTVTYjEzdUFZYlRWY3NNbm1UMmE?oc=5"
+      "title": "輝達季報疑慮引爆AI股賣壓！美股四大指數全倒 台積電ADR摔逾4.6％ - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPVW9jUHZvVm5QZ2dsN3ZGME5EX1RRcVNXWnRsWlN1Y1lQeDVjV1JGRnc2LU91NUxJVUw3X0g4TTFsZ2xhb3RsOGpMYXJVRWRsRl9lLXF0aWpTRzlGUjJVR2pqbEljLUI1U1QtRjlpTkUySHR6ZTlJUG5lYWM3YjBzYlBfRWZ4ZkREcVZMd0NUTy1SbTlsNHZ6SVFuR2VGbUFHa3R0TnNpWGJURVlHbnliQ0xUejRQOVNhOTlpVmhmWVgtUWNidjl5MllzRFFFQXBjR2pNNFFPZks2RV9nenV1d0pLQndlYjB2Y3k3N0tUN1UyS3c1V20xT3V4aVhCZE52SzhYalNsalYzREI3MDNVNUJYbXYtSXJiMXc3RTU1b3pvUEo5NW9PUEZaWVdmMXN3UlRyS1NmRzFfb2JzaUpVeHBNS1B2cGIwU3ZpbXFZTHFXX3l1bGFxUVVHcmY4OERKeExTRW1BQTByV1JzX09BbV9EYmFTNE1yaGZTd2NhLXVfSExrdHk0Ng?oc=5"
     },
     {
       "title": "【美股盤前1204】費半逆勢大漲！資安類股大幅走強？｜豐雲學堂 2026 年 12 月 - 永豐金證券",
       "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPZWlpcE9FM2docmExSDVWeExGckFuS1I0SHIzZnJhT082RE11b2pMamRSMkZWUkc0clFwVzRsak0wQVVHc2JaNjZoUlNEeUtpdHJCUzJQVFpLcTdzZG00ZVNzMS1UVmtPc0VMemlaUmhTR1hPMDhuWWlSZDR6RlBYWGZfWUx4c1B0bmVRcUZCM2F4YmRobDFHS2RsdDBjUmFzWnJWc1VWa1c3QWNNMm1naklwNHdyOTA2X3JWVTJ3WWduUktPZXdNZlVYeU91UW9fZHU2NGFWLWgyRWo0eXNPaDZRMUVRUHFIX2R3YzJTV1JoR1ZyUnJVM3JzMXdfUDVXeHpCNVR1SnAzYmF4alhaN3JfMGowY251WDdZTXptOGpTTkE3ek1VN1kxQTZNUWRPWnY5blNSdzFDYU1RVC1CUEk0ajJreUxNZFd6VVZYb2dRbk5TRDlzNDRIQU9fSk4yd1BJVHNRdw?oc=5"
     },
     {
+      "title": "美股收盤》美股全收黑輝達重挫近8％ 台積電ADR跌4.69％ - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91eTFNT01PU0kzNUJNa1J4dEdTRExfY18yYllvRG40WDJROW1YYVoxUld5cUNsQ3dSd0UxWXdMTzRaWnJ6MG9CaE1ORTlyNjRIY3BycWI3OU5NTW1FRWUw?oc=5"
+    },
+    {
+      "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6% - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xOVFZS2h2ZjNzVGJDd3V5TkIzOUtCc2k4cFFiMk16V1cyVU5aTTNXa2pxa3ViTUFIYm5ZRXp6MnN3Y1Y3UVJ0VW5lby1BOUU?oc=5"
+    },
+    {
+      "title": "美股收盘Neocloud、光模块/高速互联集体重挫，Bitdeer Group跌超16% - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kN3FTeG5xYm85SGtmaVRYdHpvaFVOU0hJQ2JGRHZjNWgxSTBUTndCeGdKLTZzRTZHaE9RckpoTTBNMlNaQmtmenpKQmVqcmtLZVV2eC1hTXFYbFFjU0s3ME8yV2c4dw?oc=5"
+    },
+    {
       "title": "美股早盤／傳OpenAI成長不如預期…費半重挫5% 又一壞消息讓輝達跌更深| 全球財經| 全球 - UDN",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yakFsSkpkQ0RYQUFWZGlaeURGRFZna0xvVnV4UC00VnFtWnl1R0YyN2NCbnpxX21JRHB5SUlCb19GQXhsVmRfaG9yOXJ1bjBB?oc=5"
     },
     {
-      "title": "〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtUk04LTdnSE9sME9TUTJhX0JJZnFyVjdlR3JhQUg4ZXRVVkdpU2pLZnh4ejZzOFF6ZFo1SEVsb04tUGpWRUZfU2RpV25CYTg?oc=5"
+      "title": "輝達傳延後提交財報拖累美股大跌！三大指數全面收黑 - 民視財經網",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZlJzYXFqdzFRcC1yZXlmNWVBYnd5YTViVnhTVHlYTG9VZmVVZ2s1UHBfUEI3WVo2a2laMkY0eldxZVNoR283S0N1QVlUU1dmbzhael82dTFVdTB0TmFCZi1mMjFLUQ?oc=5"
     },
     {
-      "title": "輝達延後遞交10-Q報告拖累美股！開盤「暴跌逾7％」AI股倒一片 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZEVCanctb2dWWlhOOXdoVUo3YlZ0OG1CV0hLTXlHVG1pQi01VUpWOWVSb1hxQkZfM1JMNzR4Nk9zaUZXckkwcjNaZ0RTaXNBLVHSAVBBVV95cUxQa1Z6VFNCUjF0NWFSUTR5T3VPSXRGX0dvZ2V1U3VyZ2VRQWE0YkJCNS1DOFJGMVIzMVY0WW1LWF9iWWVFN0Z4c3B6WWw2R0FfYQ?oc=5"
-    },
-    {
-      "title": "比特幣最近跌幅有點大，5萬大關守得住嗎？ 我是覺得不要當作核心持股，也不建議長期持有，因為AI進步破解加密是一個隱憂！ 其它還有哪些重點呢？ - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMitwZBVV95cUxPYlJHVHNGWTRIRkJLVUhjejYyWkR5N1BnVHZ2SC1YS2R3TlZrbUxaUEVKNEo0bHp5eTNDYzJsY3ZEYV81YjYxb042MEE3SmtybllIWld0WXRRaDlVVXRxYmh0ZEdIY2lOQncwVFlINEgtNm1VRHFlUVl4NEFlLXFhYmxwQUlVd3hSU1NuMDUtMnFfUUpXaUEyVG9TR0llRUNvTVNWcjFMWG1mYVgzd3BWU0FDY09wVzBRWDBJS1VidC1ZVXV0RnRlMTg5UTUyR2VPNzVyNEZCZWpzM0J1cVlYX29ZNkdfSW9xbjV6RHpnZUNTcHNxd2p6cTAwMnJfR29KQWlwSEZ6ME0tOENTVmdsdWZBcTV0aTQwNkdpRVZLWktlZ1NnVlFTTDNHSDN6d1A2M0xySEt2eXNCc19jNUNSdHJUSHM2NW1CZDhQRkhySGlSaFh5bGNNVjlRR3FxOXdkdTJab3MwcTVoZmxOOU1DbTVMNEdrVTVscHM3QUpncXhSV1VIOE1jMU1wM0szWHphZ1BSUkdPRGdITjl4VHhtd09kdTA2eWJSSFprbFBTbGlKazBjS2QtMFExczlELUw3Ulg0QThldV90N1FsQzZLeE1jUGRwdVZKbWxHYWxxa1JaZlAtMTd0YndCTHRZU2RnaUd5TmMyRVJCRmJKaTVPeFFkejdTOFZUYTZrbWVkbjJzX2EwSDMyaEVJTGVQOG42ZmR3ZWlVQXptdHJaM0lNU2k1RHlkbGpoRENnUk5aaVdKQktydFdpNEhLcGN3RkdPTjdmVFlMQWFmUWNzTXg4Z3l3R2R3d1ZiMWJzazdlZlFYdG1xYS03ODVwclAxbEc3VEJRZW1Sd1dnRUxod0RSMGx4MGFHYW9aRlpOSzBJWGZHMTZFR1locVhMbXlZVVV2U0FZX245VGxEQjF2WktkM2NnSG5lTEV6U0N3M2Rmeml5VVlKaUREc3RtemY2a0t4OGhPM0JSSVk1S09IbXgzWWhNakxVRWRaZlJOZzUtOU1jVmJxQmlCTFlxai1CVk5hU2VDUExRUjJrQ241OWF1eVZ0cXl4MlcwS09Gb1RreWQwN1RRZ0hr?oc=5"
-    },
-    {
-      "title": "黃金又大漲！原因曝光 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OYm5OWXNNV05Kc2dURHY5N2JWVnVJSndWTW5qUUY5MlNSYi1LMmQtdEIxXzRSSlJJeVVHOThCV25ySDFLeXVxUkJlMmkzTkNLUVRhQWxGZWIzZUItZ3lz0gFkQVVfeXFMTWZfSDVNZG5ydmdmZERtbmhsMHNrcUYzQXVYdEIxUVQ1LXNsVXRrNDZTbEtiMlJmb1Ffc0diTEpxZXFmQjI2VlptT0dBeDE0cDFCNk91a2dRU25GaWlac0ltakpWbA?oc=5"
-    },
-    {
-      "title": "【鋒燦晶算師】黃仁勳聽證會遭圍剿、美股23小時交易將上路！專家示警台股「暴漲暴跌成常態」：套牢千萬別攤平！ - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMikwRBVV95cUxQYVlocGVjUzMxeEtQQl82Ry13dnZDZWZMY2EwbzQ3OF94Y1ZxQTdmMUFpV1hwUkJHT1BfZFR3eGRSZXo0Q09rYURmakY4aTVmcGFSZE5tUm13OVBLVFRTOW9BemhFcGN4bnBKeXBHMVgyU29DUGRQWVdlem1Ia3hJMUVVVzBldksxckVIRFFtNmZucC1NcGhWaVd1ZG52WHdYdjYyTi1sWHZnZEZPcEVqMVl2c0xXX3pNNk9mTkVtejZPR3h5czN5ZTUxc1FvSUxENE40cUtZSlkwaDh5UzNvelVicEduSWVLNlhMbG0xS2tmdkplaEdLX29jbU51MnZlTG5SNXpzeHgybnkza213R2diTFdPM2hrWS1fZ3hReEJHcG84NnpfRjNhMUQ0eHVuQnFxR0dZMnRaTk5aM0NIV09sMXJ3OGstUW1NemlJdlVBUEsxVjJ2UDdoaHlPM1QwM1BpVjVLYnY1Z0FRSkEzT1BUYTVxdDdSVDRLZGRDV2FvbklyZzFVSm03N1ZWZkU2ekpLY2tYby1GUVQ5b3JyQmprTUFBYS1QV1VVWFFxMzRMZnMzNE9sbVAtVmlEcFZrWG44VVkxUzlqUTNSaWY0Tzk2TDAxb2oxZDEzWVRYSll3VkVHUTU3ZUFEbGNFX0VOY1NBWVNhdzBoUG5adjdzZzRRQ3NBc3FBLWVqVWtOblk1dk0?oc=5"
+      "title": "AI投資回報疑慮再起！美股主指全跌 輝達重挫7.81%、台積電ADR跌4.69％ - Newtalk新聞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzM1ZQZVpaSnRrdHgwdGZpWlA5MUxGRXBVSVBxd2FiSTlfaDU3Q00zZkFnVVFYZ0xQaXFJb0wzWWtSYUlWNXBqeFdvVE5Ba2wtdzVKNTl1cW85THc?oc=5"
     }
   ]
 }
