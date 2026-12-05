@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/05 07:46",
+  "updated_tw": "12/05 14:11",
   "taiwan": {
     "2330": {
       "price": 2260.0,
@@ -72,14 +72,14 @@
   },
   "crypto": {
     "BTC": {
-      "price": 45664.81,
-      "change": -7096.0806,
-      "changePercent": -13.4495
+      "price": 44615.56,
+      "change": -8145.3306,
+      "changePercent": -15.4382
     },
     "ETH": {
-      "price": 1428.83,
-      "change": -182.125,
-      "changePercent": -11.3054
+      "price": 1404.77,
+      "change": -206.185,
+      "changePercent": -12.7989
     }
   },
   "fx": {
@@ -105,11 +105,11 @@
     }
   },
   "gold": {
-    "usd": 3820.1,
-    "twd": 4058.0,
-    "tael": 152168.0,
-    "twdTotal": 126212.0,
-    "changePercent": 1.3047
+    "usd": 3783.3,
+    "twd": 4019.0,
+    "tael": 150702.0,
+    "twdTotal": 124996.0,
+    "changePercent": 0.3288
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "輝達季報疑慮引爆AI股賣壓！美股四大指數全倒 台積電ADR摔逾4.6％ - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPVW9jUHZvVm5QZ2dsN3ZGME5EX1RRcVNXWnRsWlN1Y1lQeDVjV1JGRnc2LU91NUxJVUw3X0g4TTFsZ2xhb3RsOGpMYXJVRWRsRl9lLXF0aWpTRzlGUjJVR2pqbEljLUI1U1QtRjlpTkUySHR6ZTlJUG5lYWM3YjBzYlBfRWZ4ZkREcVZMd0NUTy1SbTlsNHZ6SVFuR2VGbUFHa3R0TnNpWGJURVlHbnliQ0xUejRQOVNhOTlpVmhmWVgtUWNidjl5MllzRFFFQXBjR2pNNFFPZks2RV9nenV1d0pLQndlYjB2Y3k3N0tUN1UyS3c1V20xT3V4aVhCZE52SzhYalNsalYzREI3MDNVNUJYbXYtSXJiMXc3RTU1b3pvUEo5NW9PUEZaWVdmMXN3UlRyS1NmRzFfb2JzaUpVeHBNS1B2cGIwU3ZpbXFZTHFXX3l1bGFxUVVHcmY4OERKeExTRW1BQTByV1JzX09BbV9EYmFTNE1yaGZTd2NhLXVfSExrdHk0Ng?oc=5"
+      "title": "黃金從高點回落三成：金價下跌原因、現況與後市展望｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPWXZMUVQ4dHF4OVBKcTJtYUp6bWhxaXBzVy1ybHFkNnlGbzZ5WEI5NF9mMjlaWWxHdm1fTUljVHFJSFpMZjFqeU5La1pUbVhpVGNMQUFyblJNMzNPYXgyRDhCMUhWdS1iT1lkZjBKODI0U0Z0V3lhdXZMY2tTY2pOZm9hYVNoamNyMFAxd09Qd2NlWkRiT3A2dC11cE9iTVVvcUQ3M19iMFNqSkFMRi1CS0FnOURlM3Q5N0o2Ny0ySm1RNkJSMU1VbVRFdDRpSGlXRzAwT0xCSTdWNEtRbms4MmRMRWlVZ0VWYTU2cU9zemo2NlZPbGRUMXFsUjJOSkFKZW93TFE0UFRMaG82VGRhUXV6UGtRall1VUh3ckluQmVlckUwN0haSV9nOGZJOTBsV2JKRTBUNTBrN2tid1I2WEg0TTRPV1ZMUE1kVnJkZUFpcHBhSDBNNXNDREZfSjlMdTlWc2FMNDVONmVRUDU1R0h1aE5aZ1p1R2xTSzFiaEJpWEgzQm5qZVJDR0xJZ1dZRXc?oc=5"
     },
     {
-      "title": "【美股盤前1204】費半逆勢大漲！資安類股大幅走強？｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPZWlpcE9FM2docmExSDVWeExGckFuS1I0SHIzZnJhT082RE11b2pMamRSMkZWUkc0clFwVzRsak0wQVVHc2JaNjZoUlNEeUtpdHJCUzJQVFpLcTdzZG00ZVNzMS1UVmtPc0VMemlaUmhTR1hPMDhuWWlSZDR6RlBYWGZfWUx4c1B0bmVRcUZCM2F4YmRobDFHS2RsdDBjUmFzWnJWc1VWa1c3QWNNMm1naklwNHdyOTA2X3JWVTJ3WWduUktPZXdNZlVYeU91UW9fZHU2NGFWLWgyRWo0eXNPaDZRMUVRUHFIX2R3YzJTV1JoR1ZyUnJVM3JzMXdfUDVXeHpCNVR1SnAzYmF4alhaN3JfMGowY251WDdZTXptOGpTTkE3ek1VN1kxQTZNUWRPWnY5blNSdzFDYU1RVC1CUEk0ajJreUxNZFd6VVZYb2dRbk5TRDlzNDRIQU9fSk4yd1BJVHNRdw?oc=5"
+      "title": "輝達延交季報重挫7.8%！美股四大指數全收黑、費半崩6.4% 台指期夜盤逆勢翻紅16點 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPTWZPR0FNRENDZzR5b2taQzN6MlhwcEI5S2lOQWxURk9BZFhLb1hYWUExMDg1RUQtNjNJc1FONFdpbnJoN2NVN0xhUnZ0WXV6cGF6VENTVzh3T3pySGo1dzdCZE5ualdwQmtTTGFIemxTVmtpUzYyQWtMelVuOXNsV1hUS1hkVFhMWGpLTDlhNVpWd0RjT2RMM19vLW05TEUwQ1RwcEZLVTlMVzFEbDNhczAtNS03cjNzd0licHRqRmphb0Q4UDdiVWNuNUdkNlJpWkYyVU01Z3JlR0U3X1JJNDlVTDdld0F3eUVuNngtMDMwQVBNS19abENUa005a0NHYzVSUWNqcVNSX1N0REZCVnREOUN0bktBQ1BrTVA0ZmZESDJidS1Bc3RSY0xHM3QtWkxzR1FpbXBwZ1ZjSDlMVldCOFJLMnVSLVhQZFpvdHRaOUdOeWc?oc=5"
     },
     {
-      "title": "美股收盤》美股全收黑輝達重挫近8％ 台積電ADR跌4.69％ - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91eTFNT01PU0kzNUJNa1J4dEdTRExfY18yYllvRG40WDJROW1YYVoxUld5cUNsQ3dSd0UxWXdMTzRaWnJ6MG9CaE1ORTlyNjRIY3BycWI3OU5NTW1FRWUw?oc=5"
+      "title": "黃金漲勢回來了！分析師一句話揭進場原因 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkUkg0UmJJLWNOdS1RNXEwdHpJNG9jRGFFcEY5MlM4T3pCb2RjeFBlQmtVWVRvUXJucXAtZDNKT0tzYXd4NEMtU29xVElKb2o5c3kxaGl1U2lxUkN0YmUw0gFkQVVfeXFMTzlRcFd0SzVGUFZCQmJwNVRLc3lKZTNtU2xBaHF1R1JyR1NDcXRMSU9zdEpFSFU5QmFubVdSdXNGUUxYdFFIRXk4dm1kX3VrSnFJNlpWY0pxa1Y2WER1aUJsR0VCSw?oc=5"
+    },
+    {
+      "title": "美股展望／費半重挫6.4%！輝達吐光復職行情 下周博通財報考驗AI信心 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qenA0cGlLU0ZWQ0NLQnFjN3lQRmZYNWl4TWgzaDlCX1k0YmhZXzhzbVllMElILVpXbUtibEFoSGcwank4dkJ2UUN5ZHZLUGNS?oc=5"
     },
     {
       "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6% - 鉅亨網",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xOVFZS2h2ZjNzVGJDd3V5TkIzOUtCc2k4cFFiMk16V1cyVU5aTTNXa2pxa3ViTUFIYm5ZRXp6MnN3Y1Y3UVJ0VW5lby1BOUU?oc=5"
     },
     {
-      "title": "美股收盘Neocloud、光模块/高速互联集体重挫，Bitdeer Group跌超16% - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kN3FTeG5xYm85SGtmaVRYdHpvaFVOU0hJQ2JGRHZjNWgxSTBUTndCeGdKLTZzRTZHaE9RckpoTTBNMlNaQmtmenpKQmVqcmtLZVV2eC1hTXFYbFFjU0s3ME8yV2c4dw?oc=5"
+      "title": "美股邁入23小時交易時代 那斯達克與紐交所旗下平台啟動夜盤 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNbmhIOU1XWUxvUkdvdGo0N0FyUEFPanNUdFBkVUZBTTNTU3FNZjI0WnFNM1YyYXAyMEh4YldJYXQ2dlJxdWdJRVJzdklkYVdfdE5OYkUzVUt2SmZPMDhQV2MzU1JpODBRNGI2LVNCTE9nVTRLYUJLSWFxYkVHamhPdTJtSWpZb2dJUkhrOW0wdDNxRkdaUWNYR2ozWFM3Z1VVTmtRMkQwVzVrZ0tVUjMzQWlaTlRqWkR2SnBpVFlsbWk4Mko3NEJZU3ItdGNFSHhZcGlVTU9YZmt3YXBHYTJuUmktTDZhNXNZaWZBYy0wOUdxVE8ydDVVM3dSenhPVnU2TUtiaFhrbEV5ZUwwNUZYNVdqbzBRZW12OUlLY2Rad01PUlB2Nk81RmQta2hVd012eWFYUXVJamRBR1NVal9fZVFNMW5CVmRGNFIyckpPOTNLQ2dnbC1jbGVTODJHSE9HSERVV3NnUW9PSXRMbnFEUXFqSWl0YXhHVGF0OTlyV18zeGwtQ3JrakFIYWRYWU9MMGYwdlVYbw?oc=5"
     },
     {
-      "title": "美股早盤／傳OpenAI成長不如預期…費半重挫5% 又一壞消息讓輝達跌更深| 全球財經| 全球 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yakFsSkpkQ0RYQUFWZGlaeURGRFZna0xvVnV4UC00VnFtWnl1R0YyN2NCbnpxX21JRHB5SUlCb19GQXhsVmRfaG9yOXJ1bjBB?oc=5"
+      "title": "美股收盤》美股全收黑輝達重挫近8％ 台積電ADR跌4.69％ - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91eTFNT01PU0kzNUJNa1J4dEdTRExfY18yYllvRG40WDJROW1YYVoxUld5cUNsQ3dSd0UxWXdMTzRaWnJ6MG9CaE1ORTlyNjRIY3BycWI3OU5NTW1FRWUw0gFkQVVfeXFMT2hNcG53TTA4d0FpZ2x1c0pZckZPRng2QmxVbHR5elpsdm9GeWFrT29qRmFxRmJUNGNkMXJfdVdQbjlMaEZEMzNXV0tlLWYzQ3VONUI5eFdvVHVSSDllWXo2cWFhNg?oc=5"
     },
     {
-      "title": "輝達傳延後提交財報拖累美股大跌！三大指數全面收黑 - 民視財經網",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZlJzYXFqdzFRcC1yZXlmNWVBYnd5YTViVnhTVHlYTG9VZmVVZ2s1UHBfUEI3WVo2a2laMkY0eldxZVNoR283S0N1QVlUU1dmbzhael82dTFVdTB0TmFCZi1mMjFLUQ?oc=5"
-    },
-    {
-      "title": "AI投資回報疑慮再起！美股主指全跌 輝達重挫7.81%、台積電ADR跌4.69％ - Newtalk新聞",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzM1ZQZVpaSnRrdHgwdGZpWlA5MUxGRXBVSVBxd2FiSTlfaDU3Q00zZkFnVVFYZ0xQaXFJb0wzWWtSYUlWNXBqeFdvVE5Ba2wtdzVKNTl1cW85THc?oc=5"
+      "title": "美國現貨比特幣ETF投資者浮虧達42.5%，創產品推出以來最大跌幅 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tZV82ODlQZDg4LU42dlFYTXE1VjY4QlZ4SmoxNVRwVFljcXNxS2NlSUVGbjRZbXd4UGRtcndXU1FySkJkR194R0FhNA?oc=5"
     }
   ]
 }
