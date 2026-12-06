@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/06 11:25",
+  "updated_tw": "12/06 20:23",
   "taiwan": {
     "2330": {
       "price": 2260.0,
@@ -72,14 +72,14 @@
   },
   "crypto": {
     "BTC": {
-      "price": 44418.8,
-      "change": -939.4891,
-      "changePercent": -2.0713
+      "price": 45323.21,
+      "change": 2304.8741,
+      "changePercent": 5.3579
     },
     "ETH": {
-      "price": 1400.68,
-      "change": -11.6703,
-      "changePercent": -0.8263
+      "price": 1411.71,
+      "change": 83.8241,
+      "changePercent": 6.3126
     }
   },
   "fx": {
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "AI威脅引爆市場恐慌！比特幣失守4.2萬美元 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQd0o0UzhLZHM3c1FTX2pmdFNnWjJiaDRlLVZkb3VHenQ5eUNROG1xX05WWTFzcUh6YVJQZVZPTDY4WGdrN2FBYTBVZWxPRGJhZWJ3MnlSelRwcm92QWZwQnFSYzdKaTNOWWdWTDhzc1AwdVVlNW1WeDdsc1JBUnI2Q2EwUFpaYVQtSjdvSzBTMXl4S1o0bWMwOTdXRkRaXzlJSnBxU0ZiMlYtb3ZtR0xnM0JROWsxZW1wZllQQVo5WXd6SGVtcERQMTFZTVRnUVVCN3NLMTdxM1BoSzg2MTNfblBmV0tjNHR4U2o2aHF6SjFGWUJNcjhfLUxaTWtfUlBwMWV1LUtpcy1KeWthaTdDYmR6UzZ5cmtkSTB6MUl3bC00cDA?oc=5"
-    },
-    {
-      "title": "鉅亨買幣速報 - 比特幣(BTC)24小時成交量超過48.56億美元，BETA(BETA)24小時漲幅達64% - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BY0NUTXgtV1F2S2EycTgwaUJCZTRqUkhWYXo2V29VYy1NRTNYaDEyZHZSWnJLMEdFbG5hRE1DN25xYmtPa25NcWNxVQ?oc=5"
+      "title": "澆亞洲散戶冷水 美股23小時交易明登場！花旗高層直言：期待爆量的人可能會相當失望 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxOa0RzTFZhaVdFYm1EeWVkV2o3SnhNWUpOUXFnODVtbFpUNG81SFFLb2VLNzRwaXFUZ0Y5MjVoektTYkVsMU5YejlzUE9mOVBRa3R1NmdQM3VDbkh6NTNTRXl3S090eE1yeExySmlKVHpBMlVMNGJudU9ZX2RNYldXTnp4czkyR0wyY1k2NzRnUEJPR251cDh2OGpQMzlNVy1BV2RYd05yaEo5cGRiTnBNcHFMeF9yeU1NSi15VmZIRE5fSENEaDZVMGdLZkxJSzVUS2c4WWtGT0N2T3dlN1JkM1pHV0EwRHFpSk4tc1Y0VlNoUTZRblBTQlk4Y3g1UjJXSExDVkVHWnNTOFhfNF8wTWp0V0h6RVdwclhZNGxIUnl2YU4xUzh2TFpQUzdabWhWY0VaSUdoaWNIaDI2UlhxMlJIX1h2OGNoc3I2cG15UXFyUlRkaUhHSWZwRl9wdXRfSHZfcmwwM0VPTHYtV1lmNExEdXN4a0NLZGtVbkszbFAyU1Z6bVp2T09JeXA2dV80Z01VaXJ4ci1ObE9QVThlaFktNEhjU1NjNVZ2cW5RRnhaRkl0c25BM2NneE1MWkhGemNVelVCN0I5bFc5R21scHFoNU5JQUZyU2RsenItMjlQM3Z3T04tNVQ5T0NpRnJaMTV3eEQzaVQxN1BCUmVDMXRDY1FWQQ?oc=5"
     },
     {
       "title": "黃金從高點回落三成：金價下跌原因、現況與後市展望｜豐雲學堂 2026 年 12 月 - 永豐金證券",
       "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPWXZMUVQ4dHF4OVBKcTJtYUp6bWhxaXBzVy1ybHFkNnlGbzZ5WEI5NF9mMjlaWWxHdm1fTUljVHFJSFpMZjFqeU5La1pUbVhpVGNMQUFyblJNMzNPYXgyRDhCMUhWdS1iT1lkZjBKODI0U0Z0V3lhdXZMY2tTY2pOZm9hYVNoamNyMFAxd09Qd2NlWkRiT3A2dC11cE9iTVVvcUQ3M19iMFNqSkFMRi1CS0FnOURlM3Q5N0o2Ny0ySm1RNkJSMU1VbVRFdDRpSGlXRzAwT0xCSTdWNEtRbms4MmRMRWlVZ0VWYTU2cU9zemo2NlZPbGRUMXFsUjJOSkFKZW93TFE0UFRMaG82VGRhUXV6UGtRall1VUh3ckluQmVlckUwN0haSV9nOGZJOTBsV2JKRTBUNTBrN2tid1I2WEg0TTRPV1ZMUE1kVnJkZUFpcHBhSDBNNXNDREZfSjlMdTlWc2FMNDVONmVRUDU1R0h1aE5aZ1p1R2xTSzFiaEJpWEgzQm5qZVJDR0xJZ1dZRXc?oc=5"
     },
     {
-      "title": "比特幣跳水、金價回暖 法人看中長線偏多格局不變 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MUWN2a3NGRzlWNkVid2xrNjU3NmM2RWNkYTJzRmxwRXd6VHRMM1c4TXg0Nk93cTd1Yzk4Y0xmUEZKTWdBMC1VWUkzWDdUMkFqNVdQb3BEWURSTDBPODJj0gFkQVVfeXFMTzZFMWhKUHhRb3kxenRuRzItaGtkQUVZbWdjR3FaZ0pCX21EeHZBVm54TlVjQk52NlZfYlU4OUlySDNrUmduM3JrdXVXWU9QVlpMWXhXcEd5VFp5R3FYSTB2blNpNA?oc=5"
-    },
-    {
-      "title": "沉睡17年比特幣錢包甦醒，50枚BTC轉出、早期挖礦獎勵再掀波瀾 - BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oSjRwVzlWS2c0RjUtUXJ4bjNROWt3UTA2NHFUNmxiVFgwbFRQRzBXQlNrSVJXLWZzS1padzlULTBxbFMwS1R4alR5S1lQMmxrWkdsc25Mak5FUzd0Q3FySzhicWt0RVZOUmI4QjF1dm5zMmtyQjZGZktR?oc=5"
+      "title": "美股明起23小時交易！台灣上午10點開盤 投資人免熬夜 - ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xM1lSc1hGRVlqdDNxcTlvb1VCbm9zd01QcjA2dWJwcEp6WWF6M0hhRm5IVGNkUjh1MWpHSlVzMHRwMGMtN1ZBdzJYVlViN1ZUWlE?oc=5"
     },
     {
       "title": "美股延長交易7日上路對台股、台灣投資人影響為何？重點一次看| 證券 - 中央社 CNA",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMTUZadms4MmduOG84cVFYS2xyQWgzQzM5MFJtR1BaZXJOXzkyNjl4d2xfc0NTRHpYWFJWeUtGWUNScnVVSjRIMk00WGFqZVF1eHVEaEs0T3c4Nm43SUE?oc=5"
     },
     {
-      "title": "輝達延交季報重挫7.8%！美股四大指數全收黑、費半崩6.4% 台指期夜盤逆勢翻紅16點 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPTWZPR0FNRENDZzR5b2taQzN6MlhwcEI5S2lOQWxURk9BZFhLb1hYWUExMDg1RUQtNjNJc1FONFdpbnJoN2NVN0xhUnZ0WXV6cGF6VENTVzh3T3pySGo1dzdCZE5ualdwQmtTTGFIemxTVmtpUzYyQWtMelVuOXNsV1hUS1hkVFhMWGpLTDlhNVpWd0RjT2RMM19vLW05TEUwQ1RwcEZLVTlMVzFEbDNhczAtNS03cjNzd0licHRqRmphb0Q4UDdiVWNuNUdkNlJpWkYyVU01Z3JlR0U3X1JJNDlVTDdld0F3eUVuNngtMDMwQVBNS19abENUa005a0NHYzVSUWNqcVNSX1N0REZCVnREOUN0bktBQ1BrTVA0ZmZESDJidS1Bc3RSY0xHM3QtWkxzR1FpbXBwZ1ZjSDlMVldCOFJLMnVSLVhQZFpvdHRaOUdOeWc?oc=5"
-    },
-    {
       "title": "美股交易時間大變革！那斯達克、紐交所12/6起開放23小時交易 - 自由財經",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RenRkcEpldFVyMzFmT0JnNS1FczJHVUpIM25jbE4xTDNFeFVGb09BYTYyd1ItY0puUnFkeENBSUNXUzZ0MUZBTU1xYUtVeUdIbTlISzN1eDZrTUo3elpn0gFkQVVfeXFMTUJNQjU2T3B0enF5VmJhLURaZXBfX2JLZm1ZUHVLRFRZZGZhTFkwY3hXb2xydXJrRmg4azVpeFhuZ0I1TG9oSW1uMk1TWFZtNXZmSTJBaXJtakVkc0t0R3BmUzlEXw?oc=5"
+    },
+    {
+      "title": "鉅亨買幣速報 - 比特幣(BTC)24小時成交量超過40.59億美元，BETA(BETA)24小時漲幅達64% - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sTG9CaUduWkpUNVpPVm91Q3ZWY3VYcGZEVWZVQUlReDJaZTZUMnFUUkJxdS1mcjlETGM2RjZyTzFqNnRtdEVHZzhQRQ?oc=5"
+    },
+    {
+      "title": "观点：比特币超额收益时代或已结束，ETF投资者浮亏约350亿美元 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mLTlBRFRhNFlRd2xfdUZzZVJDb1FMWHlVeGtnd2pybmNlVU5CZXk4TFV4S0hRbFMyNEF4Rm5CNkxZaDhJa01LVEJpcXdxY01ucmZEUGpRdUpQOG9hdEpkQ29fQTZPZw?oc=5"
+    },
+    {
+      "title": "白天買輝達不一定比較划算！美股23小時交易明上路 永豐金證總座揭3大風險 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQOThJbVlHVnJNV3YtVVNIakJPejItYTZVeFBPY3laTEtNTEZYMnZFX1BqRURMQ29Sbm1qOXM1dnUzb2RLa1FlVFNZUXdwQWEtVEMyUlFyQm9XZi1xb3V0R2wtbkNQS3hsa1JWQ2JHZlV0bFFjOVctanFUS3VSQVRYV1pweVhOWHVUR3h4cHJzZUFEVjVmOG1nemd2cHJNTnRmT0RwLUx0ZG13bVhrMzA4V1RPNVVhMGdpLXdwUUFMa0xRMl9BWERjZlNuTXB4REFuYUY2TkRRTnVSZVJiZHdwa1VweFZvNW9YNy00MU5OT0lCc3gwVDFfUHhDZkVBT01HZG54dVpscDBCVFZnQWI1VXBuLWl6RU9COFlqbjUza29TVnJkbDB5OHJLc0hjWW1seUhJNV9iai1xV3FLMDRlU1NaNVdFUzBZLTlXbjl4ZEtFM0ZRYUJ2eW54WkxSa3F6SmE2WnNXeFNraE13MDdPcElQR0xnejRieEF0ZTl1eEZpOF85OGdJSlRSWWJjbHBMWnRkRXlHNEZURnc0Ujh3ajl1QW5rMnA1Zl80YWFGTkZOdWpxWVVub2FrTVoxMEJSZjZkaUFPSktEZGs?oc=5"
     }
   ]
 }
