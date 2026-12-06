@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/06 20:23",
+  "updated_tw": "12/07 04:48",
   "taiwan": {
     "2330": {
       "price": 2260.0,
@@ -72,21 +72,21 @@
   },
   "crypto": {
     "BTC": {
-      "price": 45323.21,
-      "change": 2304.8741,
-      "changePercent": 5.3579
+      "price": 46669.06,
+      "change": 3650.7241,
+      "changePercent": 8.4864
     },
     "ETH": {
-      "price": 1411.71,
-      "change": 83.8241,
-      "changePercent": 6.3126
+      "price": 1451.25,
+      "change": 123.3641,
+      "changePercent": 9.2903
     }
   },
   "fx": {
     "USDTWD": {
       "price": 33.039,
-      "change": 0.0763,
-      "changePercent": 0.2315
+      "change": 0.121,
+      "changePercent": 0.3676
     },
     "JPYTWD": {
       "price": 0.2034,
@@ -94,9 +94,9 @@
       "changePercent": -0.8661
     },
     "EURTWD": {
-      "price": 35.813,
-      "change": 0.071,
-      "changePercent": 0.1987
+      "price": 35.777,
+      "change": 0.18,
+      "changePercent": 0.5056
     },
     "CNYTWD": {
       "price": 4.9603,
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "澆亞洲散戶冷水 美股23小時交易明登場！花旗高層直言：期待爆量的人可能會相當失望 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxOa0RzTFZhaVdFYm1EeWVkV2o3SnhNWUpOUXFnODVtbFpUNG81SFFLb2VLNzRwaXFUZ0Y5MjVoektTYkVsMU5YejlzUE9mOVBRa3R1NmdQM3VDbkh6NTNTRXl3S090eE1yeExySmlKVHpBMlVMNGJudU9ZX2RNYldXTnp4czkyR0wyY1k2NzRnUEJPR251cDh2OGpQMzlNVy1BV2RYd05yaEo5cGRiTnBNcHFMeF9yeU1NSi15VmZIRE5fSENEaDZVMGdLZkxJSzVUS2c4WWtGT0N2T3dlN1JkM1pHV0EwRHFpSk4tc1Y0VlNoUTZRblBTQlk4Y3g1UjJXSExDVkVHWnNTOFhfNF8wTWp0V0h6RVdwclhZNGxIUnl2YU4xUzh2TFpQUzdabWhWY0VaSUdoaWNIaDI2UlhxMlJIX1h2OGNoc3I2cG15UXFyUlRkaUhHSWZwRl9wdXRfSHZfcmwwM0VPTHYtV1lmNExEdXN4a0NLZGtVbkszbFAyU1Z6bVp2T09JeXA2dV80Z01VaXJ4ci1ObE9QVThlaFktNEhjU1NjNVZ2cW5RRnhaRkl0c25BM2NneE1MWkhGemNVelVCN0I5bFc5R21scHFoNU5JQUZyU2RsenItMjlQM3Z3T04tNVQ5T0NpRnJaMTV3eEQzaVQxN1BCUmVDMXRDY1FWQQ?oc=5"
+      "title": "美股交易時間拉長至23小時！游庭皓揭最大問題 網友苦笑：全天候虧錢 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQQjhuUzNPSU9wdFE3STJXQTlQUmhkYnB5dUNOWXViaEVpbldhVWxmZjVJXzdkbG9GMG1Tdy1IRE1LdkkxNUZ5eU16RlMyQng0cHhJYjVxY0xxQW5venl1aFhhUkVabXB4anFHOHdQXzI0a2JtNFRFaFpZVGEtemtZUDBkSDVuNUdZdWVtdlRnM3ZJUWMyUUltNGNfeUN5YTJVZElwTHRrbmVHRDhGWHhTckY5UElsVGZ3cFhFLTFKWFJVM3dBRjBRU3lkbEhmNGh0YkRmNzJKMEJCejR2OG8tZC1SZ0FFQ1ZkdFR4Q0xqTHJNRGZFOEtjNUJyLUlVRWd3UHMtakRESUtxdE9VMFNiZzVjeXdnTjJfeTRYTTd1TjMwOWMzQmVub0x0QnBoRm1KT2pzb0ZLVU5BMDNlMlJhTEpTb2twX3FPWlNEYW9QczlBeTVXT1FDS0g4bzZmT0dzVlE1ZnVaR3Z2dThMSVNta2VkbTdLdmVNd0xZQnlXdEhnZ0owQlpENXI5TU83MlRUTnJ5WWpNdEpuaG41b2ExS2h1cjJ1c184dGVjWG1mSUlPQQ?oc=5"
     },
     {
-      "title": "黃金從高點回落三成：金價下跌原因、現況與後市展望｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPWXZMUVQ4dHF4OVBKcTJtYUp6bWhxaXBzVy1ybHFkNnlGbzZ5WEI5NF9mMjlaWWxHdm1fTUljVHFJSFpMZjFqeU5La1pUbVhpVGNMQUFyblJNMzNPYXgyRDhCMUhWdS1iT1lkZjBKODI0U0Z0V3lhdXZMY2tTY2pOZm9hYVNoamNyMFAxd09Qd2NlWkRiT3A2dC11cE9iTVVvcUQ3M19iMFNqSkFMRi1CS0FnOURlM3Q5N0o2Ny0ySm1RNkJSMU1VbVRFdDRpSGlXRzAwT0xCSTdWNEtRbms4MmRMRWlVZ0VWYTU2cU9zemo2NlZPbGRUMXFsUjJOSkFKZW93TFE0UFRMaG82VGRhUXV6UGtRall1VUh3ckluQmVlckUwN0haSV9nOGZJOTBsV2JKRTBUNTBrN2tid1I2WEg0TTRPV1ZMUE1kVnJkZUFpcHBhSDBNNXNDREZfSjlMdTlWc2FMNDVONmVRUDU1R0h1aE5aZ1p1R2xTSzFiaEJpWEgzQm5qZVJDR0xJZ1dZRXc?oc=5"
-    },
-    {
-      "title": "美股明起23小時交易！台灣上午10點開盤 投資人免熬夜 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xM1lSc1hGRVlqdDNxcTlvb1VCbm9zd01QcjA2dWJwcEp6WWF6M0hhRm5IVGNkUjh1MWpHSlVzMHRwMGMtN1ZBdzJYVlViN1ZUWlE?oc=5"
+      "title": "整理包／美股23小時交易即將上路台灣周一上午10點開夜盤，交易時段、開戶一次看 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yd2NyWWFKQmlVMW1aelFXOTdEdUlTQ0Rvb2VtOVJhSEZxYlRvOXZXd0k3akx4NndMRW9ob0tLNEQ2LXhRS08zNmp4MTJnelU?oc=5"
     },
     {
       "title": "美股延長交易7日上路對台股、台灣投資人影響為何？重點一次看| 證券 - 中央社 CNA",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMTUZadms4MmduOG84cVFYS2xyQWgzQzM5MFJtR1BaZXJOXzkyNjl4d2xfc0NTRHpYWFJWeUtGWUNScnVVSjRIMk00WGFqZVF1eHVEaEs0T3c4Nm43SUE?oc=5"
     },
     {
+      "title": "美股明起23小時交易！台灣上午10點開盤　投資人免熬夜 - ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xM1lSc1hGRVlqdDNxcTlvb1VCbm9zd01QcjA2dWJwcEp6WWF6M0hhRm5IVGNkUjh1MWpHSlVzMHRwMGMtN1ZBdzJYVlViN1ZUWlHSAVBBVV95cUxQTmJXOGswbEE2R21mTkhHSUlvWTFRYXhQcEFiVDBMeHRZaTRMOWZHSzFxelRwMS1rWW1oTVBtR2YzMEFMWWM1VjlqWE0xVGVrNA?oc=5"
+    },
+    {
+      "title": "黃金從高點回落三成：金價下跌原因、現況與後市展望｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPWXZMUVQ4dHF4OVBKcTJtYUp6bWhxaXBzVy1ybHFkNnlGbzZ5WEI5NF9mMjlaWWxHdm1fTUljVHFJSFpMZjFqeU5La1pUbVhpVGNMQUFyblJNMzNPYXgyRDhCMUhWdS1iT1lkZjBKODI0U0Z0V3lhdXZMY2tTY2pOZm9hYVNoamNyMFAxd09Qd2NlWkRiT3A2dC11cE9iTVVvcUQ3M19iMFNqSkFMRi1CS0FnOURlM3Q5N0o2Ny0ySm1RNkJSMU1VbVRFdDRpSGlXRzAwT0xCSTdWNEtRbms4MmRMRWlVZ0VWYTU2cU9zemo2NlZPbGRUMXFsUjJOSkFKZW93TFE0UFRMaG82VGRhUXV6UGtRall1VUh3ckluQmVlckUwN0haSV9nOGZJOTBsV2JKRTBUNTBrN2tid1I2WEg0TTRPV1ZMUE1kVnJkZUFpcHBhSDBNNXNDREZfSjlMdTlWc2FMNDVONmVRUDU1R0h1aE5aZ1p1R2xTSzFiaEJpWEgzQm5qZVJDR0xJZ1dZRXc?oc=5"
+    },
+    {
+      "title": "黃金期 下檔有撐 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fUklRalppTlp1dHpGTnFzNFRpSnpUX00ycTNqcjFsWWh6S2VwdHhNTWtja1FBWW9UNnNWaFN6LTJDYjAtRVF4cjdxTllrR1Ni0gFWQVVfeXFMUDNqWncxc3hqT1NQNS16WENlMVloTEJqOUU0andPOGZiaktIbGUzbkZBVm03VWVORmJiWE5LbWhJamhCMjkycnRTcnRxb2s2UmlqQmJDOVE?oc=5"
+    },
+    {
       "title": "美股交易時間大變革！那斯達克、紐交所12/6起開放23小時交易 - 自由財經",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RenRkcEpldFVyMzFmT0JnNS1FczJHVUpIM25jbE4xTDNFeFVGb09BYTYyd1ItY0puUnFkeENBSUNXUzZ0MUZBTU1xYUtVeUdIbTlISzN1eDZrTUo3elpn0gFkQVVfeXFMTUJNQjU2T3B0enF5VmJhLURaZXBfX2JLZm1ZUHVLRFRZZGZhTFkwY3hXb2xydXJrRmg4azVpeFhuZ0I1TG9oSW1uMk1TWFZtNXZmSTJBaXJtakVkc0t0R3BmUzlEXw?oc=5"
     },
     {
-      "title": "鉅亨買幣速報 - 比特幣(BTC)24小時成交量超過40.59億美元，BETA(BETA)24小時漲幅達64% - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sTG9CaUduWkpUNVpPVm91Q3ZWY3VYcGZEVWZVQUlReDJaZTZUMnFUUkJxdS1mcjlETGM2RjZyTzFqNnRtdEVHZzhQRQ?oc=5"
-    },
-    {
-      "title": "观点：比特币超额收益时代或已结束，ETF投资者浮亏约350亿美元 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mLTlBRFRhNFlRd2xfdUZzZVJDb1FMWHlVeGtnd2pybmNlVU5CZXk4TFV4S0hRbFMyNEF4Rm5CNkxZaDhJa01LVEJpcXdxY01ucmZEUGpRdUpQOG9hdEpkQ29fQTZPZw?oc=5"
-    },
-    {
-      "title": "白天買輝達不一定比較划算！美股23小時交易明上路 永豐金證總座揭3大風險 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQOThJbVlHVnJNV3YtVVNIakJPejItYTZVeFBPY3laTEtNTEZYMnZFX1BqRURMQ29Sbm1qOXM1dnUzb2RLa1FlVFNZUXdwQWEtVEMyUlFyQm9XZi1xb3V0R2wtbkNQS3hsa1JWQ2JHZlV0bFFjOVctanFUS3VSQVRYV1pweVhOWHVUR3h4cHJzZUFEVjVmOG1nemd2cHJNTnRmT0RwLUx0ZG13bVhrMzA4V1RPNVVhMGdpLXdwUUFMa0xRMl9BWERjZlNuTXB4REFuYUY2TkRRTnVSZVJiZHdwa1VweFZvNW9YNy00MU5OT0lCc3gwVDFfUHhDZkVBT01HZG54dVpscDBCVFZnQWI1VXBuLWl6RU9COFlqbjUza29TVnJkbDB5OHJLc0hjWW1seUhJNV9iai1xV3FLMDRlU1NaNVdFUzBZLTlXbjl4ZEtFM0ZRYUJ2eW54WkxSa3F6SmE2WnNXeFNraE13MDdPcElQR0xnejRieEF0ZTl1eEZpOF85OGdJSlRSWWJjbHBMWnRkRXlHNEZURnc0Ujh3ajl1QW5rMnA1Zl80YWFGTkZOdWpxWVVub2FrTVoxMEJSZjZkaUFPSktEZGs?oc=5"
+      "title": "高雄聖誕生活節黃金週 市府公布首波演出卡司|藝文臺灣 - 僑新聞",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iamw0b1NsQmtKbndXQkM0WXpxUVAtNWhhYWFCcFNUSk5sVWJVaThleXlhZ1I2Z3gxMVVQbFlQdTFFN1hfSDBUa05uYw?oc=5"
     }
   ]
 }
