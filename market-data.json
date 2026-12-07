@@ -1,36 +1,36 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/07 04:48",
+  "updated_tw": "12/07 10:15",
   "taiwan": {
     "2330": {
-      "price": 2260.0,
-      "change": -55.0,
-      "changePercent": -2.3758
+      "price": 2185.0,
+      "change": -75.0,
+      "changePercent": -3.3186
     },
     "2454": {
-      "price": 3850.0,
-      "change": -145.0,
-      "changePercent": -3.6295
+      "price": 3685.0,
+      "change": -165.0,
+      "changePercent": -4.2857
     },
     "2317": {
-      "price": 223.0,
-      "change": -5.0,
-      "changePercent": -2.193
+      "price": 215.0,
+      "change": -8.0,
+      "changePercent": -3.5874
     },
     "0050": {
-      "price": 96.4,
-      "change": -2.8,
-      "changePercent": -2.8226
+      "price": 92.45,
+      "change": -3.95,
+      "changePercent": -4.0975
     },
     "00878": {
-      "price": 29.26,
-      "change": -0.51,
-      "changePercent": -1.7131
+      "price": 28.31,
+      "change": -0.95,
+      "changePercent": -3.2468
     },
     "00919": {
-      "price": 28.05,
-      "change": -0.6,
-      "changePercent": -2.0942
+      "price": 27.28,
+      "change": -0.77,
+      "changePercent": -2.7451
     }
   },
   "us": {
@@ -72,44 +72,44 @@
   },
   "crypto": {
     "BTC": {
-      "price": 46669.06,
-      "change": 3650.7241,
-      "changePercent": 8.4864
+      "price": 47024.11,
+      "change": 4005.7741,
+      "changePercent": 9.3118
     },
     "ETH": {
-      "price": 1451.25,
-      "change": 123.3641,
-      "changePercent": 9.2903
+      "price": 1456.56,
+      "change": 128.6741,
+      "changePercent": 9.6902
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.039,
-      "change": 0.121,
-      "changePercent": 0.3676
+      "price": 32.983,
+      "change": 0.065,
+      "changePercent": 0.1975
     },
     "JPYTWD": {
-      "price": 0.2034,
+      "price": 0.2028,
       "change": -0.0018,
-      "changePercent": -0.8661
+      "changePercent": -0.858
     },
     "EURTWD": {
-      "price": 35.777,
-      "change": 0.18,
-      "changePercent": 0.5056
+      "price": 35.719,
+      "change": 0.122,
+      "changePercent": 0.3426
     },
     "CNYTWD": {
-      "price": 4.9603,
+      "price": 4.9541,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3783.3,
-    "twd": 4019.0,
-    "tael": 150702.0,
-    "twdTotal": 124996.0,
-    "changePercent": 0.3288
+    "usd": 3798.8,
+    "twd": 4028.0,
+    "tael": 151063.0,
+    "twdTotal": 125296.0,
+    "changePercent": 0.4097
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "美股交易時間拉長至23小時！游庭皓揭最大問題 網友苦笑：全天候虧錢 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQQjhuUzNPSU9wdFE3STJXQTlQUmhkYnB5dUNOWXViaEVpbldhVWxmZjVJXzdkbG9GMG1Tdy1IRE1LdkkxNUZ5eU16RlMyQng0cHhJYjVxY0xxQW5venl1aFhhUkVabXB4anFHOHdQXzI0a2JtNFRFaFpZVGEtemtZUDBkSDVuNUdZdWVtdlRnM3ZJUWMyUUltNGNfeUN5YTJVZElwTHRrbmVHRDhGWHhTckY5UElsVGZ3cFhFLTFKWFJVM3dBRjBRU3lkbEhmNGh0YkRmNzJKMEJCejR2OG8tZC1SZ0FFQ1ZkdFR4Q0xqTHJNRGZFOEtjNUJyLUlVRWd3UHMtakRESUtxdE9VMFNiZzVjeXdnTjJfeTRYTTd1TjMwOWMzQmVub0x0QnBoRm1KT2pzb0ZLVU5BMDNlMlJhTEpTb2twX3FPWlNEYW9QczlBeTVXT1FDS0g4bzZmT0dzVlE1ZnVaR3Z2dThMSVNta2VkbTdLdmVNd0xZQnlXdEhnZ0owQlpENXI5TU83MlRUTnJ5WWpNdEpuaG41b2ExS2h1cjJ1c184dGVjWG1mSUlPQQ?oc=5"
+      "title": "美股「23小時交易」今上路！3大風險一次看 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNY3pRb0kyeWJMZnh2WV85MndUNi1QX09KSkVDVWtlT2lVZmh1ZXd4dTJMUDdWNjdmY19nU2w0OWlXRVh3Zmx4b1dXMF9mSWYtd3Fmek5tM3oycThMSVRYdFZrQlgtb3R0UnBFOXF0bGhpQXY2aE1Oc3RzWFl5QlN6QWdKUWkzLWhoNXVpT1ZQMS1rbnJHVU9YTUJHeU0zT1ZabS1mV0h6T0xvWGxRSlJRekdqR2hobmd0OWIwMklDOER1cEppZ2JBT1JxZUVKUGQwLW1XMzlGN2Y0NjBTMmRVVjJVOGIzeTNBWEN0aUZEN1g1RTFZSmJoNjNmOGozQk5uUUxiMGpDQndVV2tL?oc=5"
     },
     {
-      "title": "整理包／美股23小時交易即將上路台灣周一上午10點開夜盤，交易時段、開戶一次看 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yd2NyWWFKQmlVMW1aelFXOTdEdUlTQ0Rvb2VtOVJhSEZxYlRvOXZXd0k3akx4NndMRW9ob0tLNEQ2LXhRS08zNmp4MTJnelU?oc=5"
+      "title": "美股盤後｜OpenAI營收不及預期，AI投資疑慮再起，費半重挫逾6% 1207｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxQT2ZNZWNvMl81c0RTWENvbzJveHpEdlZjb0tVdGc4YVZFNzUyM1dEZ3FTdXBtVWp1S2ZlUk4wSnVHbWxnNlc5YnRfZFpUQ09GclhaZjBLM2txQldJZF9QcUpiazRqODczZGp1OG42XzZmUVF0d3FpOVdGbl9IMnY4VGlNQzdIVDNRY1RMMF9SRVo1dmlGbnJMblBfZWw0akRBZWhvd0ZaUTFybHFLVnlJYXFvTkI5U014MEF5aThpaWdLMzRhWXFMQ0RPelNLV0w1UFcyU2laNGo3ZTZpdjJiS2dSZUtOZEpqb2c1VkZxdzhRTzUzd2luUmRmTXQ4VTZBTUNveU55TGplWExRNlFTVTl0a0xPYXZaX3VMc0hGNFBFcExGTHdlTXpoRkpBc3pCLWRndVU5WjFENUxIdk9MM2s2dXpxMjNrR0pxNTBRRWRGUVY1dE85aDVWazRmUUc0bWVwWGFKTHBaaUlJSEg3T0wzRjNrMFVtWFdZZjFJeTRha0F3RURKR00tRVU0TExmdk95emZhNUM?oc=5"
     },
     {
-      "title": "美股延長交易7日上路對台股、台灣投資人影響為何？重點一次看| 證券 - 中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMTUZadms4MmduOG84cVFYS2xyQWgzQzM5MFJtR1BaZXJOXzkyNjl4d2xfc0NTRHpYWFJWeUtGWUNScnVVSjRIMk00WGFqZVF1eHVEaEs0T3c4Nm43SUE?oc=5"
+      "title": "美股不睡了！23小時交易搶亞洲資金台灣投資人今起10時起就能下單| 全球財經| 全球 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41aUE4MGprdmxCbUItMDdCU0ZpRVBEZDNlRTRkNnNNN1dpYllUMkttclZDUEJIbi0tLXZtVERnN1BmaDU0VnYycWNISVpfTnZt?oc=5"
     },
     {
-      "title": "美股明起23小時交易！台灣上午10點開盤　投資人免熬夜 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xM1lSc1hGRVlqdDNxcTlvb1VCbm9zd01QcjA2dWJwcEp6WWF6M0hhRm5IVGNkUjh1MWpHSlVzMHRwMGMtN1ZBdzJYVlViN1ZUWlHSAVBBVV95cUxQTmJXOGswbEE2R21mTkhHSUlvWTFRYXhQcEFiVDBMeHRZaTRMOWZHSzFxelRwMS1rWW1oTVBtR2YzMEFMWWM1VjlqWE0xVGVrNA?oc=5"
+      "title": "告別「朝九晚四」！美股開啟23小時交易時代但華爾街大型機構不捧場 流動性與夜盤考驗並行 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CWFVTOEp6OGZELUNqQklIeXRjNGpqR09rTm1ESjhxVnhjNmQyTXd5Z2dRSGhoUVIydUlMb2tELWRMMjlRR0J3R3FYNTRaQTA?oc=5"
     },
     {
-      "title": "黃金從高點回落三成：金價下跌原因、現況與後市展望｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPWXZMUVQ4dHF4OVBKcTJtYUp6bWhxaXBzVy1ybHFkNnlGbzZ5WEI5NF9mMjlaWWxHdm1fTUljVHFJSFpMZjFqeU5La1pUbVhpVGNMQUFyblJNMzNPYXgyRDhCMUhWdS1iT1lkZjBKODI0U0Z0V3lhdXZMY2tTY2pOZm9hYVNoamNyMFAxd09Qd2NlWkRiT3A2dC11cE9iTVVvcUQ3M19iMFNqSkFMRi1CS0FnOURlM3Q5N0o2Ny0ySm1RNkJSMU1VbVRFdDRpSGlXRzAwT0xCSTdWNEtRbms4MmRMRWlVZ0VWYTU2cU9zemo2NlZPbGRUMXFsUjJOSkFKZW93TFE0UFRMaG82VGRhUXV6UGtRall1VUh3ckluQmVlckUwN0haSV9nOGZJOTBsV2JKRTBUNTBrN2tid1I2WEg0TTRPV1ZMUE1kVnJkZUFpcHBhSDBNNXNDREZfSjlMdTlWc2FMNDVONmVRUDU1R0h1aE5aZ1p1R2xTSzFiaEJpWEgzQm5qZVJDR0xJZ1dZRXc?oc=5"
+      "title": "美股23小時交易啟動 交易時間、優缺點一次看 為何建議使用「限價單」？ - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45UjhHTjBRTmdvTVRBVG5jdWhkN0dQUFRNM0FPdFJxcl9jd0pwaEllWjFkY3ZZVmJ2bnNVZ0Vkcklxak42TnZFVnlvekJ5V2ZwdWsxZ082cUxDQl9Kcktr?oc=5"
     },
     {
-      "title": "黃金期 下檔有撐 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fUklRalppTlp1dHpGTnFzNFRpSnpUX00ycTNqcjFsWWh6S2VwdHhNTWtja1FBWW9UNnNWaFN6LTJDYjAtRVF4cjdxTllrR1Ni0gFWQVVfeXFMUDNqWncxc3hqT1NQNS16WENlMVloTEJqOUU0andPOGZiaktIbGUzbkZBVm03VWVORmJiWE5LbWhJamhCMjkycnRTcnRxb2s2UmlqQmJDOVE?oc=5"
+      "title": "美股期指週一走升 AI概念股領軍反彈 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOW0yR1RpaVlxMTdYVXctOXlyZEtZNGVlQ2loclNrd3hTc2tabFdONFJIRHNPTnNxRzZsOVZTNnM2d0hiMGlhRml6OFdIV2p1RnhXR3QtSmFzQXV2YWs1LS1BYVI2SkRJbzU1enVQdmJxckVYLVRNN3ViMTNnRXFpeFp5LV9qdEc2WjlOYjBhSmtoWkFVUklFMWRTNFE3UzllWmVzR2JUNFlVQkpHUUUxdWpicEJJZkFueE15bURVUXFHQlFoSHRENXF3ampxaVVNSmtzT24xcHd5Vko1MXpYc0JkMThTVDJvR0RvNzgxczA3cUZDY2tHNzNQRHJhRWM2bG1MVkxlQ1Y?oc=5"
     },
     {
-      "title": "美股交易時間大變革！那斯達克、紐交所12/6起開放23小時交易 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RenRkcEpldFVyMzFmT0JnNS1FczJHVUpIM25jbE4xTDNFeFVGb09BYTYyd1ItY0puUnFkeENBSUNXUzZ0MUZBTU1xYUtVeUdIbTlISzN1eDZrTUo3elpn0gFkQVVfeXFMTUJNQjU2T3B0enF5VmJhLURaZXBfX2JLZm1ZUHVLRFRZZGZhTFkwY3hXb2xydXJrRmg4azVpeFhuZ0I1TG9oSW1uMk1TWFZtNXZmSTJBaXJtakVkc0t0R3BmUzlEXw?oc=5"
+      "title": "整理包／美股即將23小時交易 五 QA 看懂對亞洲的影響 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYWEdqTUEzcVVoZS1uaHhTTFAyeFl3RkNuLWFvSmp4dk1zYlRMWm0zRWU1dGtsdVhBOFl6OUlnRWRmSm80VUxNTjZjdTF4dXlPTmZ2ZFNEeS1sai1U0gFiQVVfeXFMTm5yVGVPbEw1Y211eUVuREI5NGpVcnVMczlYdkhOckZGMVJyblJ2VHVkclV1OWt4VjBJUUJiczJISjdMYVpndl9FU3dzZWE3cUxINkxFSktmTnktcmVnOEkyb1E?oc=5"
     },
     {
-      "title": "高雄聖誕生活節黃金週 市府公布首波演出卡司|藝文臺灣 - 僑新聞",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iamw0b1NsQmtKbndXQkM0WXpxUVAtNWhhYWFCcFNUSk5sVWJVaThleXlhZ1I2Z3gxMVVQbFlQdTFFN1hfSDBUa05uYw?oc=5"
+      "title": "【1207台股盤前】台積電領跌重挫1080點失守4萬1！聚焦FOMC決議與AI變數，營收創高模範生鎖定【騰輝電子-KY】、【鴻海】、【事欣科】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiiwVBVV95cUxPeTZac1V0bTRmUTAwb0FyOGJ6bmNXNy1uZzYyZUIxN3pkMmZYSHB6M09lbTUxaWc2WkRyaEhSNU5PMktlUG1vYzh0V0ZwS2RIektlOEliMmV4YUJha0RWREp6SkN1SXlfTElOMjVsT3kxQmtPMnNDWm9vUWIzWGxkZzdESm10ZzZCNXdhYTQxejJuOF8tRVVoQTFaUlJvRk1mb3ZZbENjM3c3Skg0QTNrMHpiWmx4ZzZuNnJ6WV91UG53UVJqVUhETFlaOUd1ZWUtZmJEX3JkSkxLWmNrcWlTd2o1aWYwSVZ6Qk9KaTd0WktoLXZpNVFiN1lNTGNSZHUwSXNvVk5hTE1wR3Q1SFJsTndadjhWeW1mSVNWSTJ5UTVUaTlBR3RnZ0hFRDNuaG16Qy1PTGpFODhRLWdYNEh1VnkyckNWU21CNTc4V2R1ZEltTUl4NFVCWkVtdWFORWRIQ2Q0MWhFZnhmZnhqX3h3X2kya2NBbnh3S2k0bmlLTFZoU0VuVFNMZlZlWUUwczBSQm5uYkdwZEJfc084bTRUQnc2aTh6QTFHc3ZzbFQtcVVsNktfblAyS0xmNmFrV0gyWmlNd1VmaVJrM3NGZ0t3YVAyNkhLbEFfd0FjeFBSYU84LWFYTEswTjhibHRCOUJIUjZMTFAtODE0N1NLUVo3c1RPNmZzaW1ZMnU4SEtfMGFEaU5fTy1kaUlTbHhpMEU2ekhRdUFGZ0o4WmN6TE1JQnFZZi1SejRTTmlHbUVBQnlBNnFJRE1wd1BMQ3gxQlpFVVYyczdKT2x0cTN5YkNmQnZadmYwNEEySTZZWDdCa1gxSWxsVWJsRk1NYWlqb3NZeWY2VWozcVhxcTg?oc=5"
     }
   ]
 }
