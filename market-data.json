@@ -1,36 +1,36 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/07 10:15",
+  "updated_tw": "12/07 19:54",
   "taiwan": {
     "2330": {
-      "price": 2185.0,
-      "change": -75.0,
-      "changePercent": -3.3186
+      "price": 2140.0,
+      "change": -120.0,
+      "changePercent": -5.3097
     },
     "2454": {
-      "price": 3685.0,
-      "change": -165.0,
-      "changePercent": -4.2857
-    },
-    "2317": {
-      "price": 215.0,
-      "change": -8.0,
-      "changePercent": -3.5874
-    },
-    "0050": {
-      "price": 92.45,
-      "change": -3.95,
-      "changePercent": -4.0975
-    },
-    "00878": {
-      "price": 28.31,
-      "change": -0.95,
+      "price": 3725.0,
+      "change": -125.0,
       "changePercent": -3.2468
     },
+    "2317": {
+      "price": 214.0,
+      "change": -9.0,
+      "changePercent": -4.0359
+    },
+    "0050": {
+      "price": 91.65,
+      "change": -4.75,
+      "changePercent": -4.9274
+    },
+    "00878": {
+      "price": 28.38,
+      "change": -0.88,
+      "changePercent": -3.0075
+    },
     "00919": {
-      "price": 27.28,
-      "change": -0.77,
-      "changePercent": -2.7451
+      "price": 27.19,
+      "change": -0.86,
+      "changePercent": -3.066
     }
   },
   "us": {
@@ -72,44 +72,44 @@
   },
   "crypto": {
     "BTC": {
-      "price": 47024.11,
-      "change": 4005.7741,
-      "changePercent": 9.3118
+      "price": 47488.03,
+      "change": 1079.0808,
+      "changePercent": 2.3252
     },
     "ETH": {
-      "price": 1456.56,
-      "change": 128.6741,
-      "changePercent": 9.6902
+      "price": 1476.59,
+      "change": 45.3177,
+      "changePercent": 3.1663
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 32.983,
-      "change": 0.065,
-      "changePercent": 0.1975
+      "price": 32.951,
+      "change": 0.033,
+      "changePercent": 0.1003
     },
     "JPYTWD": {
-      "price": 0.2028,
-      "change": -0.0018,
-      "changePercent": -0.858
+      "price": 0.2032,
+      "change": -0.0014,
+      "changePercent": -0.6624
     },
     "EURTWD": {
-      "price": 35.719,
-      "change": 0.122,
-      "changePercent": 0.3426
+      "price": 35.867,
+      "change": 0.27,
+      "changePercent": 0.7584
     },
     "CNYTWD": {
-      "price": 4.9541,
+      "price": 4.9492,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3798.8,
-    "twd": 4028.0,
-    "tael": 151063.0,
-    "twdTotal": 125296.0,
-    "changePercent": 0.4097
+    "usd": 3796.4,
+    "twd": 4022.0,
+    "tael": 150821.0,
+    "twdTotal": 125095.0,
+    "changePercent": 0.3463
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "美股「23小時交易」今上路！3大風險一次看 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNY3pRb0kyeWJMZnh2WV85MndUNi1QX09KSkVDVWtlT2lVZmh1ZXd4dTJMUDdWNjdmY19nU2w0OWlXRVh3Zmx4b1dXMF9mSWYtd3Fmek5tM3oycThMSVRYdFZrQlgtb3R0UnBFOXF0bGhpQXY2aE1Oc3RzWFl5QlN6QWdKUWkzLWhoNXVpT1ZQMS1rbnJHVU9YTUJHeU0zT1ZabS1mV0h6T0xvWGxRSlJRekdqR2hobmd0OWIwMklDOER1cEppZ2JBT1JxZUVKUGQwLW1XMzlGN2Y0NjBTMmRVVjJVOGIzeTNBWEN0aUZEN1g1RTFZSmJoNjNmOGozQk5uUUxiMGpDQndVV2tL?oc=5"
+      "title": "美股延長交易至 23 小時 台灣券商搶推日間下單與風險提醒 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNUWotNEc1LUs4VDdJTng5SC1FaTVmN0hjNHZMRzdWc3VDdzNaTk9zM2FQMWJMbkUtTlhjUU5UbHFSTkk2U3VxTzUwcnZ6QnZOVUhDeUJxQ0FRY0YyeG0xSGdKTVgtUU1YV1N3RE4zeEJwaFpjcUh5N05FUnN2TC1iZHhiSGxRLUUzZkxmWlJQQ1pyQVpMVkpDcTFiMGllaHA0LTZoSzJBMFI2Z3N3SzBxbjVBQTF5ZDhhWmE0SERxY1pyZ1ZVX3RkTmhmNFJacDBhZFRrQkNTcXJpRkFFQkNyUzc0QlNrM0QtM2MtRlYwTHQ1ZEVSWDY5MXJLVDBsOXdFOXhaM2pxWW00dllNTmtNY1U5ZTV3SFpxMjFScDV6WUd2VlVlOHJpLVpobWYxdnhNMzVoSmdNV0VxYzRvUDVQb1kyMmxmMXlfZWs0X1hFS3E4MnVkRGNWb0xHM3dwWElGNm1jaDJRX08zc2c0em9LMS1wNFBaT0xWZnNEX0l6bEdnUQ?oc=5"
     },
     {
-      "title": "美股盤後｜OpenAI營收不及預期，AI投資疑慮再起，費半重挫逾6% 1207｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxQT2ZNZWNvMl81c0RTWENvbzJveHpEdlZjb0tVdGc4YVZFNzUyM1dEZ3FTdXBtVWp1S2ZlUk4wSnVHbWxnNlc5YnRfZFpUQ09GclhaZjBLM2txQldJZF9QcUpiazRqODczZGp1OG42XzZmUVF0d3FpOVdGbl9IMnY4VGlNQzdIVDNRY1RMMF9SRVo1dmlGbnJMblBfZWw0akRBZWhvd0ZaUTFybHFLVnlJYXFvTkI5U014MEF5aThpaWdLMzRhWXFMQ0RPelNLV0w1UFcyU2laNGo3ZTZpdjJiS2dSZUtOZEpqb2c1VkZxdzhRTzUzd2luUmRmTXQ4VTZBTUNveU55TGplWExRNlFTVTl0a0xPYXZaX3VMc0hGNFBFcExGTHdlTXpoRkpBc3pCLWRndVU5WjFENUxIdk9MM2s2dXpxMjNrR0pxNTBRRWRGUVY1dE85aDVWazRmUUc0bWVwWGFKTHBaaUlJSEg3T0wzRjNrMFVtWFdZZjFJeTRha0F3RURKR00tRVU0TExmdk95emZhNUM?oc=5"
+      "title": "美股啟動「23/5交易」新模式 對台灣投資人可能有何影響？ - 公視新聞",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZV2RCNEVaYXkxLVZGeVlrWkE2SnhtTmU5OWFpNDhiYmdzeFl0c3dRRTBTOTdjcXdiZ3BuMk1zSVJ4MXItM2E4Y2t6eG9BX1E?oc=5"
     },
     {
-      "title": "美股不睡了！23小時交易搶亞洲資金台灣投資人今起10時起就能下單| 全球財經| 全球 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41aUE4MGprdmxCbUItMDdCU0ZpRVBEZDNlRTRkNnNNN1dpYllUMkttclZDUEJIbi0tLXZtVERnN1BmaDU0VnYycWNISVpfTnZt?oc=5"
+      "title": "正常開收盤不變…解答美股23小時交易的五個疑問 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tOUVaaWlxQm5HX2RsZFJaSXNLYjcwVVBWcHkybkl0T0dMSzJlSjZJOGlvZWZhVlpTSGM0dzZkQlJkSXV6UzN0emE1Q2w0S18yQTJqajZfVG43cFRB0gFiQVVfeXFMTk5jNm9FZ0FhNG10T2g2Mm90UDBNamd0ODh5UzV6eWRGdDZXTTdBSXVRTXFIRXJMY3hZaC16aWFTMlpuVjBGZ3lENS00SkdoZnBKenp4NWduQkJSU3puUGNZNWc?oc=5"
+    },
+    {
+      "title": "【1207台股盤後】輝達延後財報與費半重挫衝擊暴跌2077點失守3萬9！本周緊盯FOMC會議，投本比強勢股鎖定【浩鼎】、【大世科】、【旭隼】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMitAVBVV95cUxNNVhrSGZsbHVLcXRkV0ZjVk1DVHRtMGlveWR0TmU0cmpVa2JOUUx5WEg3TE9mTXRLQXFCSFZmM1Q2MURTWXpFQ1d6WmZxQ1d3UlRLejBjSlkyNGdMVnZwbXpYY2JDNHpfYUQ3clBJTmVhTUUtY0h1UXpPSVlnRnA4dEJ5OE5uOW4xZTA1SE5BT05tRTMwQndqY24zZzg1Q0hKUDRsOFpiZ0NodmhscnFWNHBEdEVVMmd6S1FHOFNCRnZpTEFqcVB2ek9fNUZ2M0E3dllnRW1RalBHQ1NlQWNzS3hZWTJ4cHljRFk5ajY5amxkQVpvc1N4Wm1acmQ3VWtxY2ZkblB4aXpBYUVKSV9sa3RtZkJTNGJtY1ZpRGJoMmdRdmFySktURDVtcDloUXBPTTF2MHdqUWN4WUFpT0ZDRldTLVBINHVIMkZLNEFic3lMRUdqa1lTdFR6Y3c4eDA5OHdkYXRWMmZzaVRhSGFkQlllQTZiYTRuUWVpOFFqMHhWMXlEWFJnc2ZnbHRoNlhUeDNlakNVUzlmQ3dPcmZyV1hUSTlYVjJkWmJNQTRHNmVObGVwc2VzRHNINTM3R3FUaGJoMVNXSVVFbnREMTJ1VUtGRVk1NU9aQm8wQmpJSnRYNDhVdjRBa1hFNE9SS2VUZV9JRDJ2YVJRR0NaMjFad2x2RkRvRDF0dGVxcnVWdnZFSXRFNXkxMTE4c0l5ZzRqVEt5UGdvMU1wMFVZcjE2dU9hb0ZhbFpBWW1UbTU3Z2tnZURvaFdXU0w5ZUZ1V2p5Zlo0dGs2UHc1U1JlN2Itc0NwNHdrSWFtdWE2ZWtxNHp2cDRIN2JuYV94WVBrLW4xSVg0RDJxaUhzOUlsWEM3QV9vSGxWQjRUWUoyRUZ6cG9JVzB5cDBiTTRmV2t6cjNHYkdzYg?oc=5"
+    },
+    {
+      "title": "台股大漲又急跌，資金該怎麼分？ - 鉅亨買基金",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQm9FcUNqbWpEUFEtT1BiZnkzNzdmeUtBRFBGRmVxUDhaU0QyWkRvZXRfZ1daWk1Xc1hJeHg5bHROSDF1aWxKMUdKWnhMNlI1c1VWYjhFMlg1T1JaaWVrV0toZzFzaThPSTdWWlZtYzEwNU9ZZ2l2Njd6Ulk0Wm50dGdLeXhDUWt4ZGVZZU52eXlhMmEzZjJRcHRB?oc=5"
     },
     {
       "title": "告別「朝九晚四」！美股開啟23小時交易時代但華爾街大型機構不捧場 流動性與夜盤考驗並行 - 鉅亨網",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CWFVTOEp6OGZELUNqQklIeXRjNGpqR09rTm1ESjhxVnhjNmQyTXd5Z2dRSGhoUVIydUlMb2tELWRMMjlRR0J3R3FYNTRaQTA?oc=5"
     },
     {
-      "title": "美股23小時交易啟動 交易時間、優缺點一次看 為何建議使用「限價單」？ - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45UjhHTjBRTmdvTVRBVG5jdWhkN0dQUFRNM0FPdFJxcl9jd0pwaEllWjFkY3ZZVmJ2bnNVZ0Vkcklxak42TnZFVnlvekJ5V2ZwdWsxZ082cUxDQl9Kcktr?oc=5"
+      "title": "美股「23小時交易」今上路！3大風險一次看 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNY3pRb0kyeWJMZnh2WV85MndUNi1QX09KSkVDVWtlT2lVZmh1ZXd4dTJMUDdWNjdmY19nU2w0OWlXRVh3Zmx4b1dXMF9mSWYtd3Fmek5tM3oycThMSVRYdFZrQlgtb3R0UnBFOXF0bGhpQXY2aE1Oc3RzWFl5QlN6QWdKUWkzLWhoNXVpT1ZQMS1rbnJHVU9YTUJHeU0zT1ZabS1mV0h6T0xvWGxRSlJRekdqR2hobmd0OWIwMklDOER1cEppZ2JBT1JxZUVKUGQwLW1XMzlGN2Y0NjBTMmRVVjJVOGIzeTNBWEN0aUZEN1g1RTFZSmJoNjNmOGozQk5uUUxiMGpDQndVV2tL?oc=5"
     },
     {
-      "title": "美股期指週一走升 AI概念股領軍反彈 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOW0yR1RpaVlxMTdYVXctOXlyZEtZNGVlQ2loclNrd3hTc2tabFdONFJIRHNPTnNxRzZsOVZTNnM2d0hiMGlhRml6OFdIV2p1RnhXR3QtSmFzQXV2YWs1LS1BYVI2SkRJbzU1enVQdmJxckVYLVRNN3ViMTNnRXFpeFp5LV9qdEc2WjlOYjBhSmtoWkFVUklFMWRTNFE3UzllWmVzR2JUNFlVQkpHUUUxdWpicEJJZkFueE15bURVUXFHQlFoSHRENXF3ampxaVVNSmtzT24xcHd5Vko1MXpYc0JkMThTVDJvR0RvNzgxczA3cUZDY2tHNzNQRHJhRWM2bG1MVkxlQ1Y?oc=5"
-    },
-    {
-      "title": "整理包／美股即將23小時交易 五 QA 看懂對亞洲的影響 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYWEdqTUEzcVVoZS1uaHhTTFAyeFl3RkNuLWFvSmp4dk1zYlRMWm0zRWU1dGtsdVhBOFl6OUlnRWRmSm80VUxNTjZjdTF4dXlPTmZ2ZFNEeS1sai1U0gFiQVVfeXFMTm5yVGVPbEw1Y211eUVuREI5NGpVcnVMczlYdkhOckZGMVJyblJ2VHVkclV1OWt4VjBJUUJiczJISjdMYVpndl9FU3dzZWE3cUxINkxFSktmTnktcmVnOEkyb1E?oc=5"
-    },
-    {
-      "title": "【1207台股盤前】台積電領跌重挫1080點失守4萬1！聚焦FOMC決議與AI變數，營收創高模範生鎖定【騰輝電子-KY】、【鴻海】、【事欣科】｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMiiwVBVV95cUxPeTZac1V0bTRmUTAwb0FyOGJ6bmNXNy1uZzYyZUIxN3pkMmZYSHB6M09lbTUxaWc2WkRyaEhSNU5PMktlUG1vYzh0V0ZwS2RIektlOEliMmV4YUJha0RWREp6SkN1SXlfTElOMjVsT3kxQmtPMnNDWm9vUWIzWGxkZzdESm10ZzZCNXdhYTQxejJuOF8tRVVoQTFaUlJvRk1mb3ZZbENjM3c3Skg0QTNrMHpiWmx4ZzZuNnJ6WV91UG53UVJqVUhETFlaOUd1ZWUtZmJEX3JkSkxLWmNrcWlTd2o1aWYwSVZ6Qk9KaTd0WktoLXZpNVFiN1lNTGNSZHUwSXNvVk5hTE1wR3Q1SFJsTndadjhWeW1mSVNWSTJ5UTVUaTlBR3RnZ0hFRDNuaG16Qy1PTGpFODhRLWdYNEh1VnkyckNWU21CNTc4V2R1ZEltTUl4NFVCWkVtdWFORWRIQ2Q0MWhFZnhmZnhqX3h3X2kya2NBbnh3S2k0bmlLTFZoU0VuVFNMZlZlWUUwczBSQm5uYkdwZEJfc084bTRUQnc2aTh6QTFHc3ZzbFQtcVVsNktfblAyS0xmNmFrV0gyWmlNd1VmaVJrM3NGZ0t3YVAyNkhLbEFfd0FjeFBSYU84LWFYTEswTjhibHRCOUJIUjZMTFAtODE0N1NLUVo3c1RPNmZzaW1ZMnU4SEtfMGFEaU5fTy1kaUlTbHhpMEU2ekhRdUFGZ0o4WmN6TE1JQnFZZi1SejRTTmlHbUVBQnlBNnFJRE1wd1BMQ3gxQlpFVVYyczdKT2x0cTN5YkNmQnZadmYwNEEySTZZWDdCa1gxSWxsVWJsRk1NYWlqb3NZeWY2VWozcVhxcTg?oc=5"
+      "title": "美股「23 小時交易」上路！白天就能買賣美股，規則限制與台灣投資人3 大影響｜美股觀察｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxObi1nbk1UQjVDcmtIdXNNT0RuanVFb2puMjAzeFpQZ1hOVXUtMUdsLWJ2UkRSMFJ4MkFBOVhSay0wdmd5ckpmMElaY28zVnVTNDZwa0JNNzctZDgzTWZ3X2dBazM2SHFfZUZUVXcyUGRXcnFJdGJHeW01WnJmZ29KNWRuUDd5VmhTLXhmclZqbV9XbmpHZ3JzbUdlU1JseEYxRDFrZG5yLUJOUHYzdUprdlMyUVBfYmo2ZENWV3htQjdpT0N1c2NlSmdFczJWMFVObFMwaTZQOXJra29XdnBVN0tUenVPNllLVkxFWGRnbVZ5cFhuTTA3N1pDMmZZWjRNX0RMWW5nWEF6WERiZFlBdWRxZ2t6QjBZVmx1SFBHdFkyZkw4RlN2WldZaTNmbFBkSEtXdUpJa3BINXFEc3hRS3UtSDJnbUpYT1RFUVl5TzNXQlJrVVY4ODZuMks4bi1NbS0xc3V0QTl6X3JQX3BpVDdjREZCcFZqNTV0TDlJSXBsLXE2QXozOW9aVVlJZG83d2VXajdySTlPcmJFWnlMVDFDd1BGTDJpaHBCeUFfbnZZRWNCbnNMeWFQYWIzdXRhU1FkUkp5d3Jtdi1qTWMyOXNVOThlaVZWVXEtQ1FmUWRqamF5bzktWExhV0ZISFctUjA4Qzh6cXd2WFI2V1YwMTk5X0R5RXBFcGhSOTVhR1Ztanh3VVd3?oc=5"
     }
   ]
 }
