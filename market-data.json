@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/07 19:54",
+  "updated_tw": "12/08 09:19",
   "taiwan": {
     "2330": {
       "price": 2140.0,
@@ -35,81 +35,81 @@
   },
   "us": {
     "NVDA": {
-      "price": 138.81,
-      "change": -11.76,
-      "changePercent": -7.8103
+      "price": 130.87,
+      "change": -19.7,
+      "changePercent": -13.0836
     },
     "AAPL": {
-      "price": 345.87,
-      "change": -0.98,
-      "changePercent": -0.2825
+      "price": 349.46,
+      "change": 2.61,
+      "changePercent": 0.7525
     },
     "TSLA": {
-      "price": 410.65,
-      "change": -14.11,
-      "changePercent": -3.3219
+      "price": 368.12,
+      "change": -56.64,
+      "changePercent": -13.3346
     },
     "QQQ": {
-      "price": 654.41,
-      "change": -17.75,
-      "changePercent": -2.6407
+      "price": 644.16,
+      "change": -28.0,
+      "changePercent": -4.1657
     },
     "SPY": {
-      "price": 728.08,
-      "change": -11.1,
-      "changePercent": -1.5017
+      "price": 721.14,
+      "change": -18.04,
+      "changePercent": -2.4405
     },
     "SCHD": {
-      "price": 35.71,
-      "change": 0.12,
-      "changePercent": 0.3372
+      "price": 35.47,
+      "change": -0.12,
+      "changePercent": -0.3372
     },
     "VOO": {
-      "price": 669.37,
-      "change": -10.11,
-      "changePercent": -1.4879
+      "price": 662.89,
+      "change": -16.59,
+      "changePercent": -2.4416
     }
   },
   "crypto": {
     "BTC": {
-      "price": 47488.03,
-      "change": 1079.0808,
-      "changePercent": 2.3252
+      "price": 46966.62,
+      "change": 557.6708,
+      "changePercent": 1.2016
     },
     "ETH": {
-      "price": 1476.59,
-      "change": 45.3177,
-      "changePercent": 3.1663
+      "price": 1434.97,
+      "change": 3.6977,
+      "changePercent": 0.2583
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 32.951,
-      "change": 0.033,
-      "changePercent": 0.1003
+      "price": 32.974,
+      "change": -0.0658,
+      "changePercent": -0.1991
     },
     "JPYTWD": {
-      "price": 0.2032,
-      "change": -0.0014,
-      "changePercent": -0.6624
+      "price": 0.2034,
+      "change": -0.0022,
+      "changePercent": -1.0503
     },
     "EURTWD": {
-      "price": 35.867,
-      "change": 0.27,
-      "changePercent": 0.7584
+      "price": 35.882,
+      "change": 1.297,
+      "changePercent": 3.7502
     },
     "CNYTWD": {
-      "price": 4.9492,
+      "price": 4.95,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3796.4,
-    "twd": 4022.0,
-    "tael": 150821.0,
-    "twdTotal": 125095.0,
-    "changePercent": 0.3463
+    "usd": 3797.7,
+    "twd": 4026.0,
+    "tael": 150978.0,
+    "twdTotal": 125225.0,
+    "changePercent": 0.3806
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "美股延長交易至 23 小時 台灣券商搶推日間下單與風險提醒 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNUWotNEc1LUs4VDdJTng5SC1FaTVmN0hjNHZMRzdWc3VDdzNaTk9zM2FQMWJMbkUtTlhjUU5UbHFSTkk2U3VxTzUwcnZ6QnZOVUhDeUJxQ0FRY0YyeG0xSGdKTVgtUU1YV1N3RE4zeEJwaFpjcUh5N05FUnN2TC1iZHhiSGxRLUUzZkxmWlJQQ1pyQVpMVkpDcTFiMGllaHA0LTZoSzJBMFI2Z3N3SzBxbjVBQTF5ZDhhWmE0SERxY1pyZ1ZVX3RkTmhmNFJacDBhZFRrQkNTcXJpRkFFQkNyUzc0QlNrM0QtM2MtRlYwTHQ1ZEVSWDY5MXJLVDBsOXdFOXhaM2pxWW00dllNTmtNY1U5ZTV3SFpxMjFScDV6WUd2VlVlOHJpLVpobWYxdnhNMzVoSmdNV0VxYzRvUDVQb1kyMmxmMXlfZWs0X1hFS3E4MnVkRGNWb0xHM3dwWElGNm1jaDJRX08zc2c0em9LMS1wNFBaT0xWZnNEX0l6bEdnUQ?oc=5"
+      "title": "科技巨頭利空連環爆！美股四大指數齊挫 費半摔近4％ - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPM3E3THhqR3E1NVV1aE41Ri1UYTJUemJycmJlQ2dnYkZqenRudW1PRXVETG1hWkRveC1GMUR6elZWWHktMm9TZ2dnUjlFd0tGdmViSnE5RXpMcVZXcnBUaTN2YWlLcUpnQnRWYjVpdUxlZmdBTjdIR2E3LWkwNV9Od3NsOHYyTUNjTDM2cThqYUpla0xOZnJtZkhISkxFNGVZZjcwUWxyV0c1c2dMazh3SzFyOGlISEF1MmRqX3lkOVQ0SFNoMFdsNzZtQ0FzT0RTamlTTDNhcGpxTk42MHZpX3dPQ0dvMXhCSmJZaG9HcVRyUTdJcURLLXVUZ0piR1ctWlNnbGFfV2VMS002MlFHcDBfcjVXTk1zOG0tZzU4V0pPdFNQUzJidW9yeDZOdFpmZ1doY1BvaW96UlhyazBSYUJES0E4RFJuWmd6aDg4Q2hEdnFfVjdCd1NWZw?oc=5"
     },
     {
-      "title": "美股啟動「23/5交易」新模式 對台灣投資人可能有何影響？ - 公視新聞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZV2RCNEVaYXkxLVZGeVlrWkE2SnhtTmU5OWFpNDhiYmdzeFl0c3dRRTBTOTdjcXdiZ3BuMk1zSVJ4MXItM2E4Y2t6eG9BX1E?oc=5"
+      "title": "美股早盤／特斯拉、SpaceX合併破局…費半重挫4% 耶誕行情機會渺茫| 全球財經| 全球 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcEQ3dUFkZms0VXNjY09UNHNZUXU0OHFFQ1g3UEdjRG0wRjJzOHNkTlhFYU5yLW5hdG5sSjZ5T0JzLTlmNXVERnVWTDhLUDhH?oc=5"
     },
     {
-      "title": "正常開收盤不變…解答美股23小時交易的五個疑問 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tOUVaaWlxQm5HX2RsZFJaSXNLYjcwVVBWcHkybkl0T0dMSzJlSjZJOGlvZWZhVlpTSGM0dzZkQlJkSXV6UzN0emE1Q2w0S18yQTJqajZfVG43cFRB0gFiQVVfeXFMTk5jNm9FZ0FhNG10T2g2Mm90UDBNamd0ODh5UzV6eWRGdDZXTTdBSXVRTXFIRXJMY3hZaC16aWFTMlpuVjBGZ3lENS00SkdoZnBKenp4NWduQkJSU3puUGNZNWc?oc=5"
+      "title": "美股收盤》全收黑！輝達重挫5.72％ 台積電ADR跌4.91％ - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zMVZrY3hTYUlibnpDLTRLU1BCQVMtNHIwa1NNejhIMEJOeGc4dnA5aHhuZWRWZzdfY0hZSUJnblZpdlY1VXBHRlU4d3lYMWdtVWY2bFIwcWFkSVpQUnFB0gFkQVVfeXFMTnlGaW45R3B1R2VUZlgyTDdlLXNLR3h5QmQ3LUlrTjZKRzFDbXJXQTBZZkp6U191bDU3Y3RZNkF4RUJ5S0hsYW1uSzEtR1hnS2RMdC1ib2pXdXdyZWgtVlktSnVZdg?oc=5"
     },
     {
-      "title": "【1207台股盤後】輝達延後財報與費半重挫衝擊暴跌2077點失守3萬9！本周緊盯FOMC會議，投本比強勢股鎖定【浩鼎】、【大世科】、【旭隼】｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMitAVBVV95cUxNNVhrSGZsbHVLcXRkV0ZjVk1DVHRtMGlveWR0TmU0cmpVa2JOUUx5WEg3TE9mTXRLQXFCSFZmM1Q2MURTWXpFQ1d6WmZxQ1d3UlRLejBjSlkyNGdMVnZwbXpYY2JDNHpfYUQ3clBJTmVhTUUtY0h1UXpPSVlnRnA4dEJ5OE5uOW4xZTA1SE5BT05tRTMwQndqY24zZzg1Q0hKUDRsOFpiZ0NodmhscnFWNHBEdEVVMmd6S1FHOFNCRnZpTEFqcVB2ek9fNUZ2M0E3dllnRW1RalBHQ1NlQWNzS3hZWTJ4cHljRFk5ajY5amxkQVpvc1N4Wm1acmQ3VWtxY2ZkblB4aXpBYUVKSV9sa3RtZkJTNGJtY1ZpRGJoMmdRdmFySktURDVtcDloUXBPTTF2MHdqUWN4WUFpT0ZDRldTLVBINHVIMkZLNEFic3lMRUdqa1lTdFR6Y3c4eDA5OHdkYXRWMmZzaVRhSGFkQlllQTZiYTRuUWVpOFFqMHhWMXlEWFJnc2ZnbHRoNlhUeDNlakNVUzlmQ3dPcmZyV1hUSTlYVjJkWmJNQTRHNmVObGVwc2VzRHNINTM3R3FUaGJoMVNXSVVFbnREMTJ1VUtGRVk1NU9aQm8wQmpJSnRYNDhVdjRBa1hFNE9SS2VUZV9JRDJ2YVJRR0NaMjFad2x2RkRvRDF0dGVxcnVWdnZFSXRFNXkxMTE4c0l5ZzRqVEt5UGdvMU1wMFVZcjE2dU9hb0ZhbFpBWW1UbTU3Z2tnZURvaFdXU0w5ZUZ1V2p5Zlo0dGs2UHc1U1JlN2Itc0NwNHdrSWFtdWE2ZWtxNHp2cDRIN2JuYV94WVBrLW4xSVg0RDJxaUhzOUlsWEM3QV9vSGxWQjRUWUoyRUZ6cG9JVzB5cDBiTTRmV2t6cjNHYkdzYg?oc=5"
+      "title": "美股收盘Neocloud、光模块/高速互联普跌，闪迪跌超11% - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vN2hOcHBUVVdBOE5BTU9TVjgtNS1lcWlKR0ZMU0J3cTBXMlJqVUhZTFJyUHZLWEZOazJ3NmYzQTU2YUtDaGNRSEZqelo1SU4wT3N1ZjJHUVZiam9mV0RfMzZacEtVUQ?oc=5"
     },
     {
       "title": "台股大漲又急跌，資金該怎麼分？ - 鉅亨買基金",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQm9FcUNqbWpEUFEtT1BiZnkzNzdmeUtBRFBGRmVxUDhaU0QyWkRvZXRfZ1daWk1Xc1hJeHg5bHROSDF1aWxKMUdKWnhMNlI1c1VWYjhFMlg1T1JaaWVrV0toZzFzaThPSTdWWlZtYzEwNU9ZZ2l2Njd6Ulk0Wm50dGdLeXhDUWt4ZGVZZU52eXlhMmEzZjJRcHRB?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTUJjdXo2TTh0b1BsVWw0WFh6Rm91STc0MmlnQkpEQVRBM2tNcnV5bkYtTHp1VVdIRmNjMDRLTVlRNnRmY0hjREswRmplVWlqU08xNUtBMVExSUVwRjV4b0NvWjcwNVdlNk9jUUxSOW9ycFBhOEJkY0xyMGJHY2JlS2xNRHRiZEZDS2pSWmlMcG5uZGctbWdmRWduTHVfOHc?oc=5"
     },
     {
-      "title": "告別「朝九晚四」！美股開啟23小時交易時代但華爾街大型機構不捧場 流動性與夜盤考驗並行 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CWFVTOEp6OGZELUNqQklIeXRjNGpqR09rTm1ESjhxVnhjNmQyTXd5Z2dRSGhoUVIydUlMb2tELWRMMjlRR0J3R3FYNTRaQTA?oc=5"
+      "title": "〈美股盤後〉特斯拉崩10% 輝達再挫近6% 費半摔約4% 台積ADR失守350美元 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uYk9QekRHbmowdkhVQzhYTEZDMXRMSk5hY2NpUWxqcW9uZDR5cmhvZE5PcndlbnNkR3dNMVNlaVdUeWlMYXk5MG5mUW01RkE?oc=5"
     },
     {
-      "title": "美股「23小時交易」今上路！3大風險一次看 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNY3pRb0kyeWJMZnh2WV85MndUNi1QX09KSkVDVWtlT2lVZmh1ZXd4dTJMUDdWNjdmY19nU2w0OWlXRVh3Zmx4b1dXMF9mSWYtd3Fmek5tM3oycThMSVRYdFZrQlgtb3R0UnBFOXF0bGhpQXY2aE1Oc3RzWFl5QlN6QWdKUWkzLWhoNXVpT1ZQMS1rbnJHVU9YTUJHeU0zT1ZabS1mV0h6T0xvWGxRSlJRekdqR2hobmd0OWIwMklDOER1cEppZ2JBT1JxZUVKUGQwLW1XMzlGN2Y0NjBTMmRVVjJVOGIzeTNBWEN0aUZEN1g1RTFZSmJoNjNmOGozQk5uUUxiMGpDQndVV2tL?oc=5"
+      "title": "【1208台股盤前】輝達延後財報與費半重挫衝擊暴跌2077點失守3萬9！本周緊盯FOMC會議，投本比強勢股鎖定【浩鼎】、【大世科】、【旭隼】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMitAVBVV95cUxPZ2NVS05tNlBqY0k0bDdyZFhEMmRadHZWN0oyLXplQ3dYc3VUU3VIWmREUFlINktRbk4zY1F4Wk03R2dqdEgwbFBaMHk5NE1XbXJUc3Y0SGxnZktHN1hIRlZDQ1BRV0VtQjZvYnlscC14cWUyOGJQSHR5Mno4WlFCbzZpdDY2bks1Yy0tdTlSemN2cGt0QkZ1eE5ZcGlIdEdHQVg3c2g4Znd3NjMwY2xPQnhQcFRqLXo3YkVpelZsOHBMendwclpTeUtpQnQ5X1JURGthMWhhZGhRS2t2T05MNU51aEEtcEkyMG9GS3NNamZHaVF4aXg2TkY5Uk1SWWM0QjZLZ2xPaWNqVVRPY3BNX25Cc252cGxLZTZCS2NjOEp4QlZoczQtUDNNWnBjNV9HOGR5aDlaWHpvY3dWYjZlU0lscUtBeGVmU0oyLW1kLXZ2NC1idV9Zd0tKcUhKTGt5ZzBCUkJXUlJWVWhnNnkySXFqOFZsOTRBdHdhUU1ZM2RudE54bTdCYmE5VXlfcDJRVl9lemZsSlBqSnJreU5zMWNYaGIzZ2RJRXFiaTMwUDcwcnRZUy1yT2JDMlJvamVjMUh3czdadjdZbFFvbVdBNG9tN05ISEhWbXIydERzTmJxRjRSTElfWWQ2X2g4eEZldVc4X2JFc2JqZXIwNnFYemx4a0dUWXNiLWZFUlZGYlVPSmRTR3h1N1JwOURFWFNTb1QyMlRmUTJiQmRROHctUUpwZ0lrb050dTlrbHlTWTBuQkRDTnpmUElJTTdDbUxKTzAtSVhBbVRNZFE1U1JCLVZHVk42R0pIdUw0eW1LV3F2cmVoUDhkQmFSVlEzUmMxRENMRnNsdmg4RFdvU0Y4QUVvYk44V0hnaGk4SXNZemhVZkRZc2ZxNWR5eFVYdk1LdE03Ug?oc=5"
     },
     {
-      "title": "美股「23 小時交易」上路！白天就能買賣美股，規則限制與台灣投資人3 大影響｜美股觀察｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxObi1nbk1UQjVDcmtIdXNNT0RuanVFb2puMjAzeFpQZ1hOVXUtMUdsLWJ2UkRSMFJ4MkFBOVhSay0wdmd5ckpmMElaY28zVnVTNDZwa0JNNzctZDgzTWZ3X2dBazM2SHFfZUZUVXcyUGRXcnFJdGJHeW01WnJmZ29KNWRuUDd5VmhTLXhmclZqbV9XbmpHZ3JzbUdlU1JseEYxRDFrZG5yLUJOUHYzdUprdlMyUVBfYmo2ZENWV3htQjdpT0N1c2NlSmdFczJWMFVObFMwaTZQOXJra29XdnBVN0tUenVPNllLVkxFWGRnbVZ5cFhuTTA3N1pDMmZZWjRNX0RMWW5nWEF6WERiZFlBdWRxZ2t6QjBZVmx1SFBHdFkyZkw4RlN2WldZaTNmbFBkSEtXdUpJa3BINXFEc3hRS3UtSDJnbUpYT1RFUVl5TzNXQlJrVVY4ODZuMks4bi1NbS0xc3V0QTl6X3JQX3BpVDdjREZCcFZqNTV0TDlJSXBsLXE2QXozOW9aVVlJZG83d2VXajdySTlPcmJFWnlMVDFDd1BGTDJpaHBCeUFfbnZZRWNCbnNMeWFQYWIzdXRhU1FkUkp5d3Jtdi1qTWMyOXNVOThlaVZWVXEtQ1FmUWRqamF5bzktWExhV0ZISFctUjA4Qzh6cXd2WFI2V1YwMTk5X0R5RXBFcGhSOTVhR1Ztanh3VVd3?oc=5"
+      "title": "美股四大指數全數走低！與SpaceX合併案告吹「特斯拉崩12%」 輝達續挫8%、台積電ADR跌5% - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxPQjFuaEJqcVJybEc4WXktOG40aXUwVnJ5MjNBeDVhSWJneVk0MlRZNnNDQmxMQjR6UmQ5Z1phN01KTjczQTdSazNwRjVLV2FrLTB1U3BXbmd3MEo3MEIyLVVvT2tTc1BJT1hoWV92NlJwY2NGS3hsVTB0b0tBbUJJU25BYlRLYkk4Tmx6MUlQaVlXeVMwVDJfRk80UmhMcGpxVDdZNnVtUUgxV3BHeFc0UDhIQ1IxNC1xTUdtVmxFN0N0aV9LdnpmeGhuR1hJaHo3Z1NJR0k3VXJCZHN0aWFTWloxekxEVUYwanFGUG5fcFlZQUJmTmRLNVZZdEN5ZW9MN3ZEaTViOHRUVWpwTDBWM1pUT3BSQmdBQnl1MF8xQksteFZrVHZQdmIyVFI0YVJGYnlnUTM3MGdGUy1qa3hkMklkRVJaRy1HWTVkbWQ3UWk4R2tmWU5GUHdZY2RVZ0hIZlBOVVJ4anNUVkVseUVieDRZMERYZ2pGYlRPQ09WeU01eXNDYVBMelFDX3Y3VXB4UmtEUlFNRnY0Ul9ueXlZMXhia3gtYUJTczVJU3ktM1h4TjItY0pyOTlicnNsMVRZbWc?oc=5"
     }
   ]
 }
