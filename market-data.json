@@ -1,36 +1,36 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/09 07:32",
+  "updated_tw": "12/09 15:57",
   "taiwan": {
     "2330": {
-      "price": 2130.0,
+      "price": 2120.0,
       "change": -10.0,
-      "changePercent": -0.4673
+      "changePercent": -0.4695
     },
     "2454": {
-      "price": 3775.0,
-      "change": 50.0,
-      "changePercent": 1.3423
+      "price": 3605.0,
+      "change": -170.0,
+      "changePercent": -4.5033
     },
     "2317": {
-      "price": 217.0,
-      "change": 3.0,
-      "changePercent": 1.4019
+      "price": 215.5,
+      "change": -1.5,
+      "changePercent": -0.6912
     },
     "0050": {
-      "price": 91.3,
-      "change": -5.1,
-      "changePercent": -5.2905
+      "price": 90.45,
+      "change": -1.2,
+      "changePercent": -1.3093
     },
     "00878": {
-      "price": 28.5,
-      "change": -0.76,
-      "changePercent": -2.5974
+      "price": 28.2,
+      "change": -0.18,
+      "changePercent": -0.6342
     },
     "00919": {
-      "price": 27.4,
-      "change": -0.65,
-      "changePercent": -2.3173
+      "price": 27.13,
+      "change": -0.06,
+      "changePercent": -0.2207
     }
   },
   "us": {
@@ -72,44 +72,44 @@
   },
   "crypto": {
     "BTC": {
-      "price": 47456.21,
-      "change": 52.7764,
-      "changePercent": 0.1113
+      "price": 48260.75,
+      "change": 963.2305,
+      "changePercent": 2.0365
     },
     "ETH": {
-      "price": 1433.46,
-      "change": -8.6401,
-      "changePercent": -0.5991
+      "price": 1438.44,
+      "change": 9.6086,
+      "changePercent": 0.6725
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 32.959,
-      "change": -0.0808,
-      "changePercent": -0.2445
+      "price": 33.025,
+      "change": 0.0602,
+      "changePercent": 0.1826
     },
     "JPYTWD": {
-      "price": 0.2029,
-      "change": -0.0027,
-      "changePercent": -1.2935
+      "price": 0.2026,
+      "change": -0.003,
+      "changePercent": -1.4496
     },
     "EURTWD": {
-      "price": 35.848,
-      "change": 1.263,
-      "changePercent": 3.6519
+      "price": 35.918,
+      "change": 0.0956,
+      "changePercent": 0.2668
     },
     "CNYTWD": {
-      "price": 4.9434,
+      "price": 4.9541,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3781.2,
-    "twd": 4007.0,
-    "tael": 150254.0,
-    "twdTotal": 124625.0,
-    "changePercent": -0.0951
+    "usd": 3790.8,
+    "twd": 4025.0,
+    "tael": 150937.0,
+    "twdTotal": 125191.0,
+    "changePercent": -0.1659
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "美股「23 小時交易」上路！白天就能買賣美股，規則限制與台灣投資人3 大影響｜美股觀察｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxObi1nbk1UQjVDcmtIdXNNT0RuanVFb2puMjAzeFpQZ1hOVXUtMUdsLWJ2UkRSMFJ4MkFBOVhSay0wdmd5ckpmMElaY28zVnVTNDZwa0JNNzctZDgzTWZ3X2dBazM2SHFfZUZUVXcyUGRXcnFJdGJHeW01WnJmZ29KNWRuUDd5VmhTLXhmclZqbV9XbmpHZ3JzbUdlU1JseEYxRDFrZG5yLUJOUHYzdUprdlMyUVBfYmo2ZENWV3htQjdpT0N1c2NlSmdFczJWMFVObFMwaTZQOXJra29XdnBVN0tUenVPNllLVkxFWGRnbVZ5cFhuTTA3N1pDMmZZWjRNX0RMWW5nWEF6WERiZFlBdWRxZ2t6QjBZVmx1SFBHdFkyZkw4RlN2WldZaTNmbFBkSEtXdUpJa3BINXFEc3hRS3UtSDJnbUpYT1RFUVl5TzNXQlJrVVY4ODZuMks4bi1NbS0xc3V0QTl6X3JQX3BpVDdjREZCcFZqNTV0TDlJSXBsLXE2QXozOW9aVVlJZG83d2VXajdySTlPcmJFWnlMVDFDd1BGTDJpaHBCeUFfbnZZRWNCbnNMeWFQYWIzdXRhU1FkUkp5d3Jtdi1qTWMyOXNVOThlaVZWVXEtQ1FmUWRqamF5bzktWExhV0ZISFctUjA4Qzh6cXd2WFI2V1YwMTk5X0R5RXBFcGhSOTVhR1Ztanh3VVd3?oc=5"
+      "title": "升息預期助美股反攻！IBM飆6.76%、道瓊漲318點 輝達連5黑、台積電ADR續跌 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOVkFCWFNYRTlySUJTdVFzLU56VkFYN1Y2a0c0LU5aNFNOb2U1eGpuQzc2NmdVa0ZkR25NRFZKQmluZ0t6d1liYjRVcUN2dFZGWHhlZXFUUmRPY04zeEJNUVFqYXdUaVVqdXFvSzZmZXNmSk9FaVVHaWdKaGhoUmZUUUFCajJlR1B4V2Z1R25OOHZoWkQ1aUpFZEctWkFnVlpYZkh2Z1BoeXN2dzZmNGNRSG9FclFod1NkYXVYdVIxRlFXRExiUXR1UUZlX2steXJLak1rMDcxS2hGNFRxMktaZFluUW1ZVlJ2clljY3d1ZkZFSmh6U2gzVmpBQkVUbjZNc2QzTW9DWm1NNGtqTmRJTU5pRldHY05MR0QtVjhhd01XVFB6VzE3WE9hbC1ldXJDN283S3JvMFQxdzRqWmUyQlZYb1hZdw?oc=5"
     },
     {
-      "title": "美股開盤後風雲變色！台指期夜盤由紅翻黑 終場跌101點 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPN1RIWmhteThyTmRxLWQyNGM0a2ZoU3N1WU9neGxYM1Y4RHJyRmxuZzM5MGppbkpXc2YtLTNaNVdMRG9adWFCOWM4MEhJSHFxTVhZT2NOZTVkWWZ0blYyQ1ZhMlRwSTZ1NjhZaHo2ZlR5cWxKbHpnRHhFRWhqQU00bVVQUURTd2lVNy1RVllEb0NMRFBrSGJVSDFvajJsN0hHVFdvTFQ1UzVDWWZCNWhWMVkweEV6RWNuLTBIeHhPNmNvTWN2WG1BZnpzVV93emJONzZFWXF1Rmx2R1JtMlpiTE92dVR3R1ZzQl9namlBa003Wm9Kdk1ZUFRlU19MWURxRGFHbHl3Z3c5bnc3a0g4YzNCN3VaRlZvekhYSW1ZOTUzRmx2ckFrc0J1ZWNwblhlT21ORXNkLXNIRVhpNVVWYVNjSWJ1R2w4R0pha25rTHZrZTF3NkdQTGFGcGhOQlFfUG5kRXRXdWk5UQ?oc=5"
+      "title": "美股資安ETF有哪些？CIBR、HACK、BUG三檔ETF差異與四大龍頭一次看｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOVW5OYmpHeVNod0NIUWR3WTFFeExNYXBzb0Z1U21MblR5YnB5RU1VUTB4dHlPdTMzNnVwTTVIOUZ1d2s5alBBam82UHc5N1UySGowTjFsZzVEV09QOTE2UldHUEJCQ1JrTUtBT29FbDY0QkQycEl3RW9rNF9CU3RDbTJQWFI3cWpIWHZjaUZINU1wcFJmeklRaEpnbEtOM0FUMzlYeWczREhnOEdhTlJJS001N1VBeVhNc015Z2pzQmtnV1BGWlJEWEVJT2RqR1NHYTZSd3Mtd3NyQjBLLTJibWxaWGM1cGhGekpoZXJXRkhXODZsWnZSRExhTVR5b2x5dWFscFdpQktEUnNkRzY3cTY3OUNBeXc4Q0tseC11Y0dLM2pXN0kta3F0Q0NVcllJTlBhSnhFTGVxSlhhcXFGa3RIN1B1X1YwUDk4ZmpaSVBhdUpGdnpEZmVqMVRsbkJpSmVSTkdXWjMtc3AxRk4yZXFCWmhiRnRNZVE?oc=5"
     },
     {
       "title": "美股收盤》科技股領漲！ 美股多收紅 台積電ADR跌0.93％ - 自由財經",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13YW96aTViVXNTQ0JFcU8tSXRIU01aVE40c281TXFKN2RkcFVXQ19jeHh5RnVqU0xjdlNKSlE1Z0JScG44U2dONHAybmliNEdIZ2tOaWRPRkhQLWZjQWRZ0gFkQVVfeXFMTjZMdHprMWlGczhTZ09zUGVIOWRRYTJlTU5uQnZrbWZ2clBkcXQtdXF5MmtNUWFheVJJSlJwazF6aGR4aW83OVc2bFNuTDdJampiOHpnOVl4Tk5zU2lldnhjVFNLSA?oc=5"
     },
     {
-      "title": "美股收盘AI软件应用、光模块/高速互联走势分化，AppLovin涨超11% - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aR05qMG5LSmlLa3V5UFdzU3ZPNUdrTVhxOXdnbExBUXlKdElsa2xfaHdfYkFsYkRhMFpQc1FuUlRTTHNwcFh3ZEF1VFpFTE9CMktGcGR0cDMxT25ENG9aR0t4aThBUQ?oc=5"
+      "title": "美股持續震盪 市場聚焦這「兩項」！ - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVVtZlhHVmpOeHVlT1NzMlVKWXpITER2NmZVXzNfNFhTeFZfSjI1QUZiN1JXVnhpT29BYy1oSklndlZDQ3l6SXdjb3NuVGN1OGYtUG5EZHNNTm5pbHFjR1pJRE1FZzhlLU5URWFFMW5sUHM4UzZuOHIwRGhuem9ZM01LdzcyVUw5VDJUSUk5dVlZc1BRLXlmY2t2WWdrZ2h4Y0VHZ1o2T0NzUktoZVd4T3IwZGozRnY0b3k5SDhUa1VGbExuTnpvaUFkZnFJR211cWx4Qk1KTF83NU9iMDdKbjZJTkNnTzRnWHlzcWRrY29iRERlZF85TFVR?oc=5"
     },
     {
-      "title": "摩根士丹利策略師看好美股年底反彈 預計聯準會會議將提振市場 | 美股動態 | 國際 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPYXYwb3NJVTdrOGQ0eGVvQ2RVS01QR2RwaGNTVFh2c1I1SFh0dFJZdEpqZTRmTlNrczVJcWdkd08yeXhMTkltQnh6cUJfQ2FXcTk0c05HTWFWRkR4?oc=5"
+      "title": "【1209台股盤前】量縮6246億無量反彈守3萬8千9！外資投信持續賣超、靜待FOMC決議，營收創高模範生鎖定【聯亞】、【彰源】、【穩懋】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMikwVBVV95cUxPc0Qyc2Q2dnlqZzlEUElLNTd1RzV2b2c5TUhiRjJJc3hLZ2JoMHYzY1EycUFxYTkzRmw3ODF3NW9tbFVEbDl5bTFDd3FMMENsY2xyZDVfdnE5RThYNmg0eExCNTY1cmd2NG4xclFOWHV2azBYaUJldWY3ZndtUGt6aVZkUXZTTGlWZUlpekRpR0p5Si0wUXhwdVBISHE5VnVYUFRMY1Vwb0pXWXYzc1RhWnE4TVhXc3VNYVdhR1p6eEtQUUQ0enp2Z2lFdFJBWjAyTmdKYTNUZ0U5SXZUOTJuVFpBZTRUNTF2YTFOeEtwV2I3elR6c2RJeTJIZWhKRER6R3FoQ3NXX1lkOE04RGVsNFN1Mi10VXp2SHAtZUVjRHdPOTNQdjF1bHA4U1hrTXB4U0d1V1VqdGV4MTFvbDBmVzdXZ2U1cTVWMW9GR1RhZGJ1YjNNZ2xXVFowN3JzN3NJeDl5LUwwVkRBWU5rZ19pYjRyUjhfMGJrNnViT2hLc2d6Rjl3bGlTMkVTcUhveEptaDJyOElBazNtSHowREZDMlNYZUhfUWViSFAzUDF5UDRXcFlCU3R6QUI4UW1aUHVZMFROWF8wSl95YThoN29LWi1UVldReDBWMW83b1BVUmp1alZhd3Z1M2VQOXVvZ2hFZFZWUHdJQXRiSU1QUUxVOGhLd1dWZWhyRXVydk01UkgzeVk2V0VVWDBOdk53X0lKMTVLUjh3c09OWGc2SEpNeV90TUY2N2VKLWd6NmxodmNYZHNiZWtxMU9iOGZuWmswQ3lJRm5ZeFVDZXVVdUJuaWFmY0lESnFDZHFVXzZ4eUQ2NkN3Y29kd1ZCVzZ1NnY2Nk85S1JNUGFiM0N1aEtjNXVIVQ?oc=5"
     },
     {
-      "title": "〈美股盤後〉科技股反彈助攻 道瓊漲300點終結連三跌 市場等待Fed決策 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FdXNsSW5KdWFDaDhnR0ZhajhuVmdwVWtRejhjUm1SdTJXcFlnN3pkU2FhVXhwWS04c3A4dVhDb2pPaTl1RHA0dlN6ZndreEk?oc=5"
+      "title": "美股開盤後風雲變色！台指期夜盤由紅翻黑 終場跌101點 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPN1RIWmhteThyTmRxLWQyNGM0a2ZoU3N1WU9neGxYM1Y4RHJyRmxuZzM5MGppbkpXc2YtLTNaNVdMRG9adWFCOWM4MEhJSHFxTVhZT2NOZTVkWWZ0blYyQ1ZhMlRwSTZ1NjhZaHo2ZlR5cWxKbHpnRHhFRWhqQU00bVVQUURTd2lVNy1RVllEb0NMRFBrSGJVSDFvajJsN0hHVFdvTFQ1UzVDWWZCNWhWMVkweEV6RWNuLTBIeHhPNmNvTWN2WG1BZnpzVV93emJONzZFWXF1Rmx2R1JtMlpiTE92dVR3R1ZzQl9namlBa003Wm9Kdk1ZUFRlU19MWURxRGFHbHl3Z3c5bnc3a0g4YzNCN3VaRlZvekhYSW1ZOTUzRmx2ckFrc0J1ZWNwblhlT21ORXNkLXNIRVhpNVVWYVNjSWJ1R2w4R0pha25rTHZrZTF3NkdQTGFGcGhOQlFfUG5kRXRXdWk5UQ?oc=5"
     },
     {
-      "title": "【美股盤前1208】費半再跌！Meta傳出利多消息、股價逆勢走強？｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOUjhueU04clhkLXJUWW1zT01NWlJGMkg3OGhXQ1lCR3ZzVkcwU3lJU3J2aHBiR2JQa3czUEFxMkp2eHJ6b0VuQ3JuaUFELWM4Y2p4aWJmQTNibTdiTkJWa2NoMmxDR3VlMG03bUU2UjNSc2wySUxuc1dKeWF1dnFvNkVEaWVjajFVUjJGWGxzUWxHR0RyQTdudDMwbUV6b0E1MGs5cGdEUlA4WU1HMVpydE9fN05BakdfSzMyT0JrTlI2VEFqUTl3RjlxV2Y1UEpPZGs1TUExRGpqdmdvVi0wOHVQY1VKQ0FwSUpqNXZWS0lkc3FuN25kSjBHc0JDMWVFNXh5MVIwT3o2cUo0ZWFRcnBDTDR1bWNzQXFSaml6TXVxbUlLck5SV0xzOGtoZk9UZGhkZS1ZQVBGS3VZMGlpbUNTZ1BmbWt2M1M0d3pSb0REYUJpaVN6RGNTT2FpWGMyX1VIUTVBazJxVzZWX0l4OHozWXM0RkpwcEtLRjE0YWhFZS14Y1E?oc=5"
+      "title": "黃金從高點回落三成：金價下跌原因、現況與後市展望【2026年度回顧】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOTlliSm5tRGxyT1JvcG1RRlRLZ2FEQjVsRjRObEhPcnoyYjd4R0hMSHlYSlFrSDZWa3ZkQWlYQm16Znp1YnhWWWluM0NGcUpIamRTZXpNY1NLa3JIYXdWclZzSkhMQUhxc0s3M2l1ZkxsMU1aRzdzSF9SS2xTSUJYeTFBRjdONTI0WnNWa04zZEZ6bS11SWdRX3h2eXg4N0Etbmthdm5uMllkb0lnNkV6SkNZSDBmTnhQMDEzVlFpOTdaNU1HaGN1YTExRUxCNlVmS0c5clFvNjFKeTQ4Y2Z4dDY4Smx0VlZwdlZBZ00xV2JKcWpxR3hvaEk0RFBmSFdXLTdRNExRQ3RQemQ4OFRWRnNOSHVhSkMzZktmQkN6Y1VYR09OcDhRQnlyUGl5bllKeUM0Q2pMbTNoZUJqYVBSSHAzOUxMcHRBMk1GUjhsSkZGMHUwRlpMQTl4cUN4ek1pWEZFbkR4Mk1BdUtJaGlLTHVMWU5iSzZTZnkzR0trQ1ZhMWkzdGE4dnhSQ1E1UmE0QzFRam9YSFNybXpGOGdrSVRVanZNSjNJcjFVR05xWWdodU5DcWg0aWp6MFR2REd2Q3dlSjdFd0RzQQ?oc=5"
     },
     {
-      "title": "台股遭刻意狙擊？他不解「沒利空跌比日韓慘」 網揭2大原因：今年漲太多 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOc0xQV0s5bGVrN1MzMm9namF0UnNjcWJaeXdJRjJTeXRON3RvN0hxS0VmQjQweDVOVC1HTzdVYm1BbkxJSDZhdE1nX1pSVFlPaTlUUWNNcmgwN3lfMms2QV9fbUdwQ2dTaXJIWVVaMDhsTUlkSWZneloyN1VvcDZDNkp5dkphb1dwMU5LUFRTYk14TS1EZjBXVVRVQTVfMWVSRHpqQURkbjBuUF9tUDhDakxfNW1pcEhUeEphYm1CS05tLXlrNUhUZ1h1QkhRenNUa1FaZDBnelhrcDh0VU9KeDkxS0JkMFhNT3NqamtSdnpncHNQQUxxbkt0eEd4b3NfV0lGTlh4OVRmbXpGdnhONG94dTlWTnBLS3BpTDFrT0pKS3Ria0UwWkc0dW1PMnhZUkllc184R2VhSmZZSXprU2pEUW0teV9VUGdrMkFfcVBndGRUZ0tuX0JxS1VJaEpYa3VLMGZGM2IxUEY2TUlXY205SlJaSy1fWkNFdmFySDRWb2txM09YWndTakw5MzRMbHVVUnZUaHlMeWlkVE92THBucHFyMGJaR25LbjAyWUEzQQ?oc=5"
+      "title": "美股邁入「23小時交易」時代！台股會跟進嗎？ 金管會：沒共識不會做 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPbGRYMVp1dzFoYk1hQi1QXzZrazhNM1JPQmY0MG5Wcm9GT3VvZWU5cFhHN1dPZGIyODJmcWtMYkNhQVZrZ2ZSSW5lZkxIa3drU1pPMGU1UWYwbl9WakIzT3JIRGlHQnFQb3VBc1MtTW9MbXlsWDlXWHpKWTUwblVGOEdVR2ptOWlHMGNRMFQ0dlpLVTR6ZnduWWtmMEx2ZGdSbXhrNVdDNUdRdUpuU19ERWltWE00UDlNM0pwQ29CbUY3b3ljek5PclBMX3ZSRkJ1YVBFWmRmZWtqb2V5aWY2eVN4d0pFd2JfbnMtMnNCSEhOSFk4TzlaaXBqVUh4blBkYkZ1b2JqMENoV2FWU0NXUnh2dVRtanh3SDdNY2lwUmgxQlJqNVpIY2dOWFd1U19QaDl0STBVNlUteW51Nmc3TVQyNUJiODg?oc=5"
     }
   ]
 }
