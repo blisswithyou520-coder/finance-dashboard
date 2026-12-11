@@ -1,152 +1,119 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/10 19:19",
+  "updated_tw": "12/11 12:34",
   "taiwan": {
     "2330": {
-      "price": 2110.0,
-      "change": -10.0,
-      "changePercent": -0.4717
+      "price": 2020.0,
+      "change": -90.0,
+      "changePercent": -4.2654
     },
     "2454": {
-      "price": 3795.0,
-      "change": 190.0,
-      "changePercent": 5.2705
+      "price": 3540.0,
+      "change": -255.0,
+      "changePercent": -6.7194
     },
     "2317": {
-      "price": 213.0,
-      "change": -2.5,
-      "changePercent": -1.1601
+      "price": 207.5,
+      "change": -5.5,
+      "changePercent": -2.5822
     },
     "0050": {
-      "price": 91.1,
-      "change": 0.65,
-      "changePercent": 0.7186
+      "price": 86.5,
+      "change": -3.95,
+      "changePercent": -4.3671
     },
     "00878": {
-      "price": 28.45,
-      "change": 0.25,
-      "changePercent": 0.8865
+      "price": 27.57,
+      "change": -0.63,
+      "changePercent": -2.234
     },
     "00919": {
-      "price": 27.31,
-      "change": 0.18,
-      "changePercent": 0.6635
+      "price": 26.52,
+      "change": -0.61,
+      "changePercent": -2.2484
     }
   },
   "us": {
     "NVDA": {
-      "price": 132.82,
-      "change": 2.96,
-      "changePercent": 2.2794
+      "price": 125.57,
+      "change": -7.25,
+      "changePercent": -5.4585
     },
     "AAPL": {
-      "price": 352.27,
-      "change": -1.78,
-      "changePercent": -0.5028
+      "price": 341.43,
+      "change": -10.84,
+      "changePercent": -3.0772
     },
     "TSLA": {
-      "price": 349.02,
-      "change": -15.68,
-      "changePercent": -4.2994
+      "price": 347.87,
+      "change": -1.15,
+      "changePercent": -0.3295
     },
     "QQQ": {
-      "price": 653.69,
-      "change": 3.96,
-      "changePercent": 0.6095
+      "price": 632.6,
+      "change": -21.09,
+      "changePercent": -3.2263
     },
     "SPY": {
-      "price": 724.75,
-      "change": 0.39,
-      "changePercent": 0.0538
+      "price": 703.5,
+      "change": -21.25,
+      "changePercent": -2.932
     },
     "SCHD": {
-      "price": 35.18,
-      "change": -0.39,
-      "changePercent": -1.0964
+      "price": 34.35,
+      "change": -0.83,
+      "changePercent": -2.3593
     },
     "VOO": {
-      "price": 666.08,
-      "change": 0.2,
-      "changePercent": 0.03
+      "price": 646.73,
+      "change": -19.35,
+      "changePercent": -2.9051
     }
   },
   "crypto": {
     "BTC": {
-      "price": 48092.59,
-      "change": -2327.5389,
-      "changePercent": -4.6163
+      "price": 46920.31,
+      "change": -3499.8189,
+      "changePercent": -6.9413
     },
     "ETH": {
-      "price": 1470.29,
-      "change": -39.3172,
-      "changePercent": -2.6045
+      "price": 1457.87,
+      "change": -51.7372,
+      "changePercent": -3.4272
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.036,
-      "change": 0.0753,
-      "changePercent": 0.2285
+      "price": 33.087,
+      "change": 0.088,
+      "changePercent": 0.2667
     },
     "JPYTWD": {
-      "price": 0.2028,
-      "change": -0.0023,
-      "changePercent": -1.0973
+      "price": 0.2024,
+      "change": -0.0024,
+      "changePercent": -1.195
     },
     "EURTWD": {
-      "price": 35.958,
-      "change": 0.1467,
-      "changePercent": 0.4097
+      "price": 35.669,
+      "change": -0.2733,
+      "changePercent": -0.7604
     },
     "CNYTWD": {
-      "price": 4.9559,
+      "price": 4.9589,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3799.7,
-    "twd": 4036.0,
-    "tael": 151342.0,
-    "twdTotal": 125527.0,
-    "changePercent": -0.0552
+    "usd": 3666.5,
+    "twd": 3900.0,
+    "tael": 146262.0,
+    "twdTotal": 121313.0,
+    "changePercent": -2.117
   },
   "fed": {
     "rate": "請依最新官方公告",
     "direction": "觀望"
   },
-  "news": [
-    {
-      "title": "幣安研究報告警示 逾35%比特幣公鑰已暴露 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPOWJqSHE4LU14bk4ta1hjampKeUZ2WU5hNkRIZ1h0QlFpdjVZRlJzR0NkeDZ2akIyWHYzVmkzRDZkc2tmUUhiUXZ2Z2lwNnZiZUNBVHVuN3loV0FIdW1OSkE0bWlGb3EyUnBtQUtWWmF2MXZMelVfVkZ5M0IwTEx5R2I3M1gtSXpOdW4xWEhEZl9JVzVZdkhYaXBYNkk4NUNIZnd0OFFMQmRkSmVpVXV5cjNCd1duTzJ2aFl6R3QzX3J5VGg5VFExelRXbFo2MUFPR3VBLTRxUEVLZ2FFV3pRQm40SmpLVVNLRldsNWRfeEtNS3NUVTFLYnF5amwyaExOUVQzekZBNnV6ODN6QzdxTzFydFNjVXZUVE5YZWdBWENwWEFMcG9RbTd5NDY?oc=5"
-    },
-    {
-      "title": "【1211台股盤前】輝達與FOMC不確定是暫時消除，費半大漲3.29%、台股開高震盪逾862點收3萬8！櫃買強彈2.69%，投本比鎖定【穩懋】、【矽格】、【智邦】｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMivAVBVV95cUxQTU5rRl93NHl6cG00TmQ5MmRLR0R0MjJ5NmZVZFpqeGdQWjlJaEpEcjhTVWxkVi1OUFJwNW1SSzI0Ni1XZ3Z3NTVOOEVqclNfVTc1ZTFXb3k0VUpFa3VpUE55bUhPTnVnNnhLakZQY05sSW5aZFFHYjVFczQ0ZlVEaVdiMTI5cHdpT1VZUFdKY3llalJyVVdjNEVBRWo4ZlhMTnN6T3FaWGExLWE3QXNyMU4tZlpfa1ZhTHI4aGc5d1hIZl9VYkhvREtTeUV4enhxNjNFTkNFbDNicmV1eHRnTUZ2SHhwSkxaRXBpX2xOejltN19vb3FfbS1RUFBSWU9iTTlNRTVtVHFqOUgzek51UlRsWTZmMjVlRHdKNmwtd2dudUtPT0hrX1ZSNlNHMFdwYm83WkRtNkFRN3FsSVhIeVlNYjVxNlRnY3dPVkhfemh6MVdvTWRLUEdJRF9COFNnWUk1NTh6VTJJOXdta1l2aHRCd2E1WGxtenh4cnZTY3kzcVVBZ0ZUWnhaVnlZNXl5c1ktVFllQ1UyOWRjYWRhR2hkLXFhdFhpMHZ1MlBBZERGTnp2anlVdFVseXB6emxMX21xZWpCNU9NR3VtVUpTR2xsSEdBUGpwS2NialFKVzYyNlU4bWZUdWJLa2FtcnlZRE5TZzR0OWRoNWNxal83UEdaeWFWT3VWVHdacVJnLVRaVExWeWdDM2Z4OF9kT0VZelpDREdFZGNic0p6cDdnZFliU1hTYWlWTkR6ZzN2WXMxLUs3czNDd2tZa3RjdmVxaktrSXUtOExFUjlPeDZJRjNMaVR6YWl5NExzaENIMUZaUFRnc08wVkZlR2Q3ME1zWEkzam4waXhsUnpzcTlfZkVKWU5yclZYZzRYMW5lRHhkcmNaMWVkSmRsbE1IRDJIREV5RUh5bHZJM3pz?oc=5"
-    },
-    {
-      "title": "比特幣最難熬的時候，已經過去了 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QYnBTWlBzdTZpc0gyZ2pJQkxLaUsxTVkwSDRkdkVVRG4yaVQyNnIwN2ZFOExSZUx1UXpkWEllYlJwR01jN0ZXbGoxRQ?oc=5"
-    },
-    {
-      "title": "黃金狂噴創1新高！專家曝下波「大行情」 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xQkFnSzZHUnB2LWtlYm5IT0pWYVJ1UFNGZXV6WkhYZllfVVJ5bWFoN2VKYUo2SDlqSmRRWnIxaklKZURnSEZMQTdpS3RFdGVMeGdxWldlWWhYYlZNOTM40gFkQVVfeXFMUDF4WjRveHFEZ0ZPNnRqRjdPT01sT2NJRHFXaFN4cTRDVVF2bHhFRXBpaktiQ2VzQWdpRS1PSTc5TDRQaVdZeVN2Zk5Kai1lTXV4emN5ZEVxZUhfR3BQaGdDcHgyeQ?oc=5"
-    },
-    {
-      "title": "美股邁向全天候交易 那斯達克等交易所啟動單日23小時運作 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPRlJ2MHR4X2I1eDUtYlpGWjlmZjktc1gxbmxiWHBSZUxLRXZJclE1NnFZbFhqQUFyQWZUTldkbkpiaDlacC1qUXM3TnZHMG80b09NSl9kSlIxUWR3eEgzLUtINDNqZnFKTTJJWHZ4WDZTenFZcXhlYVJYNEtTS3pWSC1nZ0c2OU5Yb1ZjMUVaVXhKbldfYkZRcF9lbkJqZ292ZDc0NC1DMHIxQkZyYXFUbDc1cE5GdXhGVl9BcmlhY1JZYTdHeF9pWE52RUtVMWRqQzQzZWtKaGlXVVVUR2oyOGlhMjNnZnd0MVh1T2wzeHQ4RGdJWWJfQnVhcUhpeUItNUhTU1BDYk14TXdKR2p1akh1Y3Q4SVNjRzRBWWlUbUhqUXNzYlZuTFdWMHpvWFNJTmZ6TU8zazVPZnMySlhxNUZWTDNHQ2FJNmJJb3poSFhsWk1NWnVIN3l3VWZxMkUxSWI3Ul91YkZoZXowcE1sbjJpc0lxU0RGVzVBQzdCZDl5Y0tTUVhXRGxkaw?oc=5"
-    },
-    {
-      "title": "黃金從高點回落三成：金價下跌原因、現況與後市展望【2026年度回顧】｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOTlliSm5tRGxyT1JvcG1RRlRLZ2FEQjVsRjRObEhPcnoyYjd4R0hMSHlYSlFrSDZWa3ZkQWlYQm16Znp1YnhWWWluM0NGcUpIamRTZXpNY1NLa3JIYXdWclZzSkhMQUhxc0s3M2l1ZkxsMU1aRzdzSF9SS2xTSUJYeTFBRjdONTI0WnNWa04zZEZ6bS11SWdRX3h2eXg4N0Etbmthdm5uMllkb0lnNkV6SkNZSDBmTnhQMDEzVlFpOTdaNU1HaGN1YTExRUxCNlVmS0c5clFvNjFKeTQ4Y2Z4dDY4Smx0VlZwdlZBZ00xV2JKcWpxR3hvaEk0RFBmSFdXLTdRNExRQ3RQemQ4OFRWRnNOSHVhSkMzZktmQkN6Y1VYR09OcDhRQnlyUGl5bllKeUM0Q2pMbTNoZUJqYVBSSHAzOUxMcHRBMk1GUjhsSkZGMHUwRlpMQTl4cUN4ek1pWEZFbkR4Mk1BdUtJaGlLTHVMWU5iSzZTZnkzR0trQ1ZhMWkzdGE4dnhSQ1E1UmE0QzFRam9YSFNybXpGOGdrSVRVanZNSjNJcjFVR05xWWdodU5DcWg0aWp6MFR2REd2Q3dlSjdFd0RzQQ?oc=5"
-    },
-    {
-      "title": "台股漲246點！郭哲榮點名10檔潛力股：年底做空太傻 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQcnVYenEyS2Y1MHRtNTl4VE5ZS3ZMWjQ3dHRaSHFKcFBGN3F1Ym9YVEEwNnhOMlZTOHJ5TVFOM0JhMnZLOTUwa1NUbzlILWZxSThRT2lKaS0xUjJxa2Q2dGtyZS1tSXI5U2dlQ1ROclFvQUFJYURySlY4VWd5bW1DckI5SzVBb3V4TEFtX2VOdV9IVTNQcFZMczZDUVdScjh2R01FRUtYTi1QOVlIMV8ya1NkbkpuRXZ6S09ZbHFsdDZpRE01NjhZb3J3TVRXMDc1N2dmb1RoZ0xBV0VDdWNiT1I2WVJod2FJVDRkOGJWTjZOT29faC11a3hLLUxVeFJGajQ5OEF4Z1NaVUZLTTV2WjR6NV9CQjN1STRPRllNN2ltcnU2R09QY0I4ZEVqMDdOY0p1RTJLMUpnRzByODFZOU5IbTlvdnpB?oc=5"
-    },
-    {
-      "title": "台股大漲又大跌，買正2、反1竟「兩頭空」？指數回原點，正2、反1 淨值卻縮水？看懂槓桿與反向ETF 的波動耗損陷阱｜投資診聊室 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi8AVBVV95cUxOV25tOEN4Z3FqZ1Z6THdpTEJWSDJwbjNkamZoVWhlNVdRUHRHcjZadmNJckdScm0xMkQ1ZzBDalRWN1MwTTdDVjJ6S1VHeVJSM0Y5TmNrbGwyMlE1STRSeE5xWXRhY054RHcwUWVhOTMwWjlKalltRkNud2l4RzkxU183WEl2X21na3Iza3dPSzB2WHZqSXo1REZKaXdSbzR6Q2FSLWxTU3NMY1RVRVExVGFVOUhMYkZFcE1URDR4Y3lURDl0cUpIT0tUZ3RvU2pxNjNOTVBIQ0wzcUh0a0FHUzNOeEI3TVhKYXlpay1rNFBVSEl5eVAtQ2txeXY3TTJqRUZ4VzNFOV9uQ21adlFKY1d6T3lHYTkyeFhqRWIzZ3JMcG16WHBmUmp0QWxyQ19oR1NORnVGZzQzYldadmJTWHR4X284anNOa01HTGl2OUtKREZmYWxOYVFkVTVWb0xYQVFGQXh0TXVWZ2xfeFp0Z1VUdDN4aEtHTDdHZ1Z5c3RiR2U4aWlEOE95MEhjaEE3UXRPaDFuSHc4cGNNTHhvT2t3MGN5SUhQZmxGNngxNkNxVHBRcGpwb0ozSktlZGE0SGlMSi1JeGM5alY2RkhRVVdHLTBORFJacFg0TDBIa0dyUnN3eHo5elA3UmZGQlJmUmhJd0gwcHVDbURUc3owVjBvdkZ1emR2UVlOZ1BwR1EzR0tadnJYZEVzU2YwZFozVDQ5RlRCODVhNGhFcF9qODZ0SU5aUVNjZld4LTNNUmhUemhSZnpwa0NFT2pjY211eTFSSXVPOVhBQm1nT1haOC1aak9McGM3NFY0cmRDUWt2WmhLM1NqSXM0eVRNRmNrZ3JQdjJ2XzBrMkt3OVVFN2lLeUZSczNhVHhwaE14ZTNuTkhzTGl4cHhUbTZwNjRoYUZsM29lbmRRVzY3U2h0dlM1NGtBYWo2bXRKSGJVeXBTQ045S0R3NzZyLUZDLU9fN0VtcmlsZ1BVQlBkalpyLQ?oc=5"
-    }
-  ]
+  "news": []
 }
