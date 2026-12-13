@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/13 11:07",
+  "updated_tw": "12/14 01:40",
   "taiwan": {
     "2330": {
       "price": 2010.0,
@@ -72,21 +72,21 @@
   },
   "crypto": {
     "BTC": {
-      "price": 48004.97,
-      "change": 1074.5247,
-      "changePercent": 2.2896
+      "price": 47862.91,
+      "change": 260.8475,
+      "changePercent": 0.548
     },
     "ETH": {
-      "price": 1472.95,
-      "change": 24.3227,
-      "changePercent": 1.679
+      "price": 1475.48,
+      "change": 17.7736,
+      "changePercent": 1.2193
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.043,
-      "change": 0.044,
-      "changePercent": 0.1333
+      "price": 33.062,
+      "change": 0.0254,
+      "changePercent": 0.0769
     },
     "JPYTWD": {
       "price": 0.2026,
@@ -106,9 +106,9 @@
   },
   "gold": {
     "usd": 3743.7,
-    "twd": 3977.0,
-    "tael": 149143.0,
-    "twdTotal": 123703.0,
+    "twd": 3979.0,
+    "tael": 149229.0,
+    "twdTotal": 123774.0,
     "changePercent": -0.0561
   },
   "fed": {
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "輝達仍是市場寵兒！美股23/5交易首周成交22億美元 高波動吸引短線交易 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPS3VwWWtXUUF2TVpPTGx5S2c5d2hlbmIxVmEwdi04cHNrLW1EWUJkWXBCcm02bW5hWUdlemdoY1hKZmJTTjh6bzBqTzdKalFScEVmSUp3cU1PRHJNOEw3VmdWQXVyU1BkejBGenlWcEZ6ZV9qSWtOaXM0U1ZyaXM5dmdWck9DcVBNOXV6aDFiV2MycmVxMXk2aTJDU0dESU15TGdKU2RiTlloUC15MldjUTlkcXFVVEJtbzE2NXhFUFZuV083ZjdUSXg4ZU9kdzJiSjh0elVfT3lpaWpaWHJxaC13NEpRUzJHcDh6aWNVTDY2Y05rdHlmUHliRXU1aXl4SjY4Z2JSMDA2bDRtd1k2SWNNSFN2Ylc5eldqWV9Wc2UwWnV0cmdfVmNLVTZzVXY2TU0tNVEwemI0Q1hBRHBWb0FDeE53QUpqdVdSd0Y1a0RWem16cS13NDBnREpzNXRYUm9kZlYyaG5jNW5fSHJCQUJUbllaRkE1bEhuNjVNNW9mWVk3QUtiemRCWGVDR3otdlNzZ0JBT0V2alF6SzlSTHVVeFZpZm5BWXNhbkZpc1RMdkJiaWc?oc=5"
+      "title": "美股強彈、台指期夜盤大漲779點 週一有望反攻 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBURERya2VnTTJ2cWxubkx0M2ZPS29DQ3haNmo4WVFkczRiWHJUY0RUMDl2YjJNM3hORlkxVXcwcUlSX0duR1BsdnhQXy1PNEFzbzZKS2N3Wjd3SFdzMDdr0gFkQVVfeXFMT3IteXNvQjUxcWctNldBOTIzWVFVN0hPY2hEMDJXWE1pM1Vsak5VaDVDZ1NkN3Z6c0Y4VFhYT0QtUkpKLU80eUxaN0Q5X3A4NkM3ZUZMbDAtQnVHWTZRY0VSbkVIbw?oc=5"
     },
     {
-      "title": "美股止跌反彈了嗎？美銀揭觸底時機密切關注這3個徵兆| 全球財經| 全球 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZWVvRlFzbjhEX2JaUlpVUVo4Tk1icVNKMzVWUzFDZS02bUNBVDBxU1BqUnJCdGp4b2RLdXNyeW5EaHZka3dDRmxqQTVPcV9q?oc=5"
+      "title": "美股前瞻：投資人依舊深陷悲觀情緒 美光財報、盧特尼克作證受矚目 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNSmZ4V3lOdzNocE00UTBaS2xXTnhDRVZ1VmZtMjNIQnNlbmhCbXltcmtsYUhqQzVJZG5DWVNFdTZ2d3lnUHZybDg3U19yT19pc1Q5WHB2OWthOHhGcnBuOGlsR3VGT1c3d2R3azhSZHBOQWFfMm1aWmEwQkduNm1VRzEzb0RFWDBtU0t1ZVZDQmxXdW5HLU9VRTY1V19sVnMxNHdQcGZ0VWE0TWNjN2ttS0haa1NfOEFRU1BUdjg5NzJ0WGNQbDJTOW9XTG1rbFgxdmtaNDVWVU9NdUJROElNWmVud3VZQWdfOUd0ZDNwdUJLUFF1cEE0dXJfRk5aM01SdDRPOVdTOVdPT1EyQ1JoaFlUeTUxWDZkaTNWcEtmXzNKck5vaGlGU0VSTDBDM0tCTVE4NW16bEZTQ1dnWmFiVDdZbGRhR2U4SmIxVm1XVVVQT2VINW5wNWlyR0tXa09NZi1MSjRwNjZLNUozQnZSNFNmWFlBek9IZjlhV3BxR3g1YmwzUTlUdkJUdFVTcXpHWmQ1dVJzblJHOTFLSXdCVDZRRFRjOEU?oc=5"
+    },
+    {
+      "title": "Ripple技術長Schwartz拋疑問：銀行採用比特幣，對BTC究竟是利是弊？ - BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RdGhiMU83T0V1SjFYdndVdkpuSF91cTdVZmZpa2c0b0NuaFdGTU1IODVVN0Z5bTRrS0h1Y3FfczJtbFcxS2FLMXNkQ1h2UFU2NzJGbldEZ1lFWFo4V3NtaWQwTHBSamItSTJqdW5NOHh4bVZjYnRnMFNn?oc=5"
+    },
+    {
+      "title": "台股超跌買點浮現？小摩點名台達電等16檔潛力股有望反彈 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VQnBvRE1hWElxYlJRbWxPWVh6TG8zdHF4elJxOUl5dDBrbGUxNjk2eng3dkJPVXFtTm9fVlRUOTBTUlI2X2hpUnFZNzl4eENo0gFWQVVfeXFMTTJSLXI4cnVURV9qYlczV0FOOXU1aDVFWi1RSkNYajVGR3Vac1NJMUhKYUd3ZmtGVXRRQXRyVFljb1hVeDVTTnNmaGFzUDBLNV9WTF9fN0E?oc=5"
     },
     {
       "title": "貝萊德世界黃金基金A2美元 - 鉅亨網",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUE5EaDlmdTJtWE9kX2dySEZSeEo2UE1lSVc1TU9PYXMxNEhxU1hMdzM4NHdQTm1nNllzWjNEZzRfdzZBbTU3N0paczBxcEtscHktNGx3aHVHQkRUN2hiRUpFVUNhMGlKSk5ZdEw5ZG0zaG8wZ0NnNTZFUHE1WU9vUTNGUjRiVC0xWER5Q0pPUGxGcDVxeXBvY2dmbW1HLUJpY25MLXZqTWxWRHRESkIyejBXdjU4SFZDREZzSUVZV3hrdnBVOHFQS0tXTWJCMzVQOHVWbTZJNkk?oc=5"
     },
     {
-      "title": "台股大跌、台積電2,000元是甜甜價？專家揭估值底氣、提醒兩大數據要盯緊- 證券 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02VGRMWjhiUkg3Rmdvc1J6RzBsSVk2WUstenB3bFZudmFqNVcyR1V1WlpwZW1ZOWZyMFNMeHFlaTF2SjZybmlGVVNjV3JVblI1bWpVTFowNVNXeHFRczZB?oc=5"
+      "title": "【美股盤前1211】美股還會跌嗎？FOMC升息後該怎麼辦？｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOY2dpYUJscnM4TUJpQy03dnZWcjBjWFdrQlJkOFJrUHNfbG9rcDJEc0M0TXZPTEV5UE9LTnN1bWxCZVBtTGVNS25XZkpScXFja0REVkpVRjAycTlpTVdkUi1NVmpRR2dUMEZsQnpuZHJYbVM0SkRqUFpwX3ZMdWF4NDFlY0NPTFZ6cU9CenlQU3VBY3o2NFY4SGc4eFNDQmd2WVBQU2hpWjE4a0VfTlFNQ29ITDc4cnhJR19OZEhuZXdPQVU1RjRFT2FfMUhhNkZTUTl5QVVtb1ppTmFqLTVvbGpWOXVCQnhWM2x0UnVfVzlQZ2ZpZ1RvZk9hS2gwa2hNWnBrTDM4aGFlNXljNzhrc09reUVLdDdGcFNWZEhsTFpVRkI0WldHdXdob3BDTDA2N19HM2NnYklxaC03dFAwVm14VFRUSVo2UzFGUW0yUUZfWHJ5WkVKaXVJRk1mWjNT?oc=5"
     },
     {
-      "title": "台股跌不停手癢想進場！他分批買0050、台積電 釣出兩派投資人論戰：個股先不要 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQWHZqZV84RThGc3EzVUI2MUxsZGw2QkFPc3ZKaVBQRXU5SkE4TWdzcXJyZUhtZFNSQUFnWmVqX2xYSXBqOVBKenhkeHc3NVZTcm5MZTlaRGgtcDBFUHFieHZiZHd1RlNzaVBFV09icTNhd1NLNlJJRFV6VDZFWThLUGJqUGZiNmVjdXdFWTNhYVZYM3NIVUR6cWIyNVB6b1NuaWs3RWJzZ0dRemc0TVZ3cW5pcFJnTnYxaGRDeDZ2dDAzaE1LVDdYTlF0aFBpR3RhYXhPM1RPV0ZJSUIxNGlBMHdKQjJPMk1DQUlrSFVVeDEyQ09iU1hOSmRBZWkwYTYyQUJsQ2FqZlhJeTNvdUVuX3FhSExvN3lDdXRkNjNqQmJRb19qUFVTNGJvSE1PRGdSQ0JIX2ZWZ3hnUm5FemdxYlJTM2VCYm9ZT1dtZmlUeGJfTFFwYVZ4eC1WREhoWDVYTDh0YW5FUkpwUlAxTTFneGFUU2x3MzJKWG0xNGpZRnVVUlhoNEFBVnROVy1taVR4clVBX0xxaGZ6aWJqRW9ITEJSY1R6azRVMXRFMURPTnV6cEE3cVFuUjF1cFhnUnhqMmFkeTJaVmRjZnJHZ1hMWElNWXl6dmQ0cWc?oc=5"
+      "title": "Michael Saylor再次发布比特币Tracker，或暗示继续增持BTC - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrci03Vkc0Z1duVWtiOTlBQmVEd01VN2pCUFVqTDJzazRUOS0yWFJzNlRPSkhHNHdBQ0pSMG1pNnNvSHNqR0VqNk9JZFJpemxqQlpZVjJCMDNsUmVJMnlLOFFBU3JZUQ?oc=5"
     },
     {
-      "title": "美股走揚助台股反彈法人：前波低點不宜跌破待量能回流| 股市要聞| 股市 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfeV84N1dsMVVzQ2FNQmViLUlROUNxYUEzSUgzeWVtdm5jRXZYM0tHcG4yTmVDcHdTYk41Y3dsdmdwVGJpWDJtVTN0Uy0xVjRM?oc=5"
-    },
-    {
-      "title": "重演2008金融海嘯？台股6週3度暴跌超過10% 阮慕驊坦言「無法確認落底」：先別急著翻本 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNYmstWVFVd0pTdE42YWZBZ0VfeWNsWExFRWpDdmZBaGtJTWRRdmxlbGlWb3p6bVpOWXVNN3VmcGRpZ1JpcF9SUnZRMnZaS2NiUWtzZ1F5VUtLVFdRdEROZmlhWXRXcDFZamFPeHMyUGJlWWNzSHREb2J6QWdrRENxYURmbkNDalIwc3d6YUlrN0M2Rmt6blRnOEZVRUtLcFZrSUdjU21nbGRmZTd3NnJ6cXZUQzFzREo1X1lCSU5WTndnYUxVc0t4YjN6dW00d3p4TDFWbU9JaV9vX25VN050T2RNbUd1M3lkWVR3QUt1WlZTeVY0SEFvNnVIWjlveG1ZU2tLM180Wk5seXQwYVJqd0RVeG05aExFTzNiS2lKelA4ZGVySTBPZm9sZFlWUzRFMGpiMzFDbWdRa3RPSXptWjMxVjc3OFlScENQck9YeWJzZFdzVkxCNHhKVWRIVlZPTTFDS290cnV4OHo0WV85VE8tcWo1MkowaXF1TU1vS0Y1dlQwRV9XVktwSnhfa2J2TlAxc3VnTkUtUFVQdjA2MkxzY1RxM3h2cnRHTGdmSktkOFJhbGp1T2hwYnFUYmRYWWlWS0loTkV0VUQwb2g1V19od2JVaW8yRUduTGxWSQ?oc=5"
-    },
-    {
-      "title": "費半反彈 台積電 ADR 漲2% 美股本周盯四數據 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sYk1fcUZBajhjblVCLXBaSWlaT1FfendYZTFqSkhxb0NLeU03TXRSQnlTNFVObGhjamlwRTlVTUhfZWhJSVZvOVRWcHpyTGVCVjNXYWNhZU4zaGM30gFiQVVfeXFMTTlUbF9YOVJNdVdOb0dqWWJYd1VKdmpYdE13UjZiSEZXVG5OR2FubWhyZm9NbDZfaVZ4cGNSTWZIb0F1cjVkWElENjdGUWpmTS1CX09ubDZKVFFRTlhYTmE0RFE?oc=5"
+      "title": "【2026-12-14】《商傳媒｜美財經一週大事》聯準會鷹派升息重擊美股高估值 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQNnVOZnlrV3FWMHdSZnZ5b3YyV2ZuZWFKUjJieEpPVFpHd25uN1hQWGh0QzJnbTBObnJCQXBaRlJfMVJ6VTV4dlNoVjZCanBsVjZ5UDRrTGdfQzFDYVEzc0M3aDdSeGY2NUxhOGU1WHdGNVVjMjBBSVlzNXNadHdic2luemVBTTI4ckI1Mm9rTzRNdHJpWFE0c2ZaY1UzSXN5UEZUYUthaVcxSnZibDVsZllEbjR1YzNLQlhUNUpKOWRnZnpGaVpNemd3dVhuaEhZN0Vyd0NmTDdxOUFQTEhRbkxQLW9XS0Mzd21VTnY2WFJ0RURyVU9XSmxrMEhMNjd6VUpsc2NTejBoS3RERTJjZmtwaG4xREpBUGJqVkRYRWQtQzZFSjdHQ0tSNDFuSmFrR09XalR5X1BRREMtZ25NV3l5UWFrQWN5MmhRZzFwOGVOeFNGaUhLdW0zMy1SXzFZRE9MUTV2U19ORjJueERDeFJyVGRidXVVSnNaYVZLTDFqa21PTVAxNHRBNDhpcW96ZldTVFBxSGlrNUE1RlF0dXBDNHlXSjRGakRHZDlKNGxpMVRObzVZem9aQXBfVlFv?oc=5"
     }
   ]
 }
