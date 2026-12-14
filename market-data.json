@@ -1,36 +1,36 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/14 01:40",
+  "updated_tw": "12/14 15:11",
   "taiwan": {
     "2330": {
-      "price": 2010.0,
-      "change": -100.0,
-      "changePercent": -4.7393
+      "price": 2050.0,
+      "change": 40.0,
+      "changePercent": 1.99
     },
     "2454": {
-      "price": 3485.0,
-      "change": -310.0,
-      "changePercent": -8.1686
+      "price": 3450.0,
+      "change": -35.0,
+      "changePercent": -1.0043
     },
     "2317": {
-      "price": 206.0,
-      "change": -7.0,
-      "changePercent": -3.2864
+      "price": 209.0,
+      "change": 3.0,
+      "changePercent": 1.4563
     },
     "0050": {
-      "price": 86.15,
-      "change": -4.95,
-      "changePercent": -5.4336
+      "price": 87.05,
+      "change": 0.9,
+      "changePercent": 1.0447
     },
     "00878": {
-      "price": 27.5,
-      "change": -0.95,
-      "changePercent": -3.3392
+      "price": 27.47,
+      "change": -0.03,
+      "changePercent": -0.1091
     },
     "00919": {
-      "price": 26.49,
-      "change": -0.82,
-      "changePercent": -3.0026
+      "price": 26.5,
+      "change": 0.01,
+      "changePercent": 0.0378
     }
   },
   "us": {
@@ -72,44 +72,44 @@
   },
   "crypto": {
     "BTC": {
-      "price": 47862.91,
-      "change": 260.8475,
-      "changePercent": 0.548
+      "price": 47529.41,
+      "change": -56.3634,
+      "changePercent": -0.1184
     },
     "ETH": {
-      "price": 1475.48,
-      "change": 17.7736,
-      "changePercent": 1.2193
+      "price": 1486.64,
+      "change": 17.1124,
+      "changePercent": 1.1645
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.062,
-      "change": 0.0254,
-      "changePercent": 0.0769
+      "price": 33.056,
+      "change": 0.0194,
+      "changePercent": 0.0587
     },
     "JPYTWD": {
-      "price": 0.2026,
-      "change": -0.0022,
-      "changePercent": -1.0974
+      "price": 0.2024,
+      "change": -0.002,
+      "changePercent": -0.9862
     },
     "EURTWD": {
-      "price": 35.673,
-      "change": -0.2693,
-      "changePercent": -0.7493
+      "price": 35.695,
+      "change": 0.1351,
+      "changePercent": 0.3798
     },
     "CNYTWD": {
-      "price": 4.9529,
+      "price": 4.953,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3743.7,
-    "twd": 3979.0,
-    "tael": 149229.0,
-    "twdTotal": 123774.0,
-    "changePercent": -0.0561
+    "usd": 3732.4,
+    "twd": 3967.0,
+    "tael": 148751.0,
+    "twdTotal": 123378.0,
+    "changePercent": -0.3018
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "美股強彈、台指期夜盤大漲779點 週一有望反攻 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBURERya2VnTTJ2cWxubkx0M2ZPS29DQ3haNmo4WVFkczRiWHJUY0RUMDl2YjJNM3hORlkxVXcwcUlSX0duR1BsdnhQXy1PNEFzbzZKS2N3Wjd3SFdzMDdr0gFkQVVfeXFMT3IteXNvQjUxcWctNldBOTIzWVFVN0hPY2hEMDJXWE1pM1Vsak5VaDVDZ1NkN3Z6c0Y4VFhYT0QtUkpKLU80eUxaN0Q5X3A4NkM3ZUZMbDAtQnVHWTZRY0VSbkVIbw?oc=5"
+      "title": "美股盤後｜國際油價重挫，半導體、科技股回穩，主要指數皆收紅1214｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOMmpUSUhIRjFZR2RabVZiejlKam10cHFiNDVSdnBnZkhOOXZIS3hQMGY2V3ZJUmh2YVBfcFB1VUplVV9MWUNKR1l3RkdELUphNnhGdUFxa0UweVE2NEdlSy1lemtPejBvNU5Dd01hb2hUaU5DNUpSUUpzc3lxVUdYbEhlbXlzaHVBZzBZYXprcy03NXZxa2lCOEhRSGJYcDc3R0l2VU1Sb2NpR3cwNVl0dlVnT0ZheGoxbXB3ZUJZU0huNWdRWTVpVHUwTUtIdFI0SEhPaHRMdGJLX3hBbGFoWjF4N0IwRUxMMnR1UW9jOFpERXZYdGczTWwzaWxpck5xMGVRQTRROVBmM19wTGdIQmRJVFVNMGUtX0Jpcm9JU1FoX0Y4Nmp6ekwxU1dZSlA2am5hUlNzQzYyOXI0dV9UZlBjQThzRlc3OGV5RDJXSlBKOURSR3MxbXdydWtWc0tyY1k1SzlfY2pCYVQ0SS01UVBfdFlHUmJsSGJVdlFseDRObjhCajdWcFFfRVlYcTcwamxSTndWV3JPQlVOMG1OVGp1Z1lFb2NQSWItWV9uNlczaUIzZ0dEdWcxVQ?oc=5"
     },
     {
-      "title": "美股前瞻：投資人依舊深陷悲觀情緒 美光財報、盧特尼克作證受矚目 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNSmZ4V3lOdzNocE00UTBaS2xXTnhDRVZ1VmZtMjNIQnNlbmhCbXltcmtsYUhqQzVJZG5DWVNFdTZ2d3lnUHZybDg3U19yT19pc1Q5WHB2OWthOHhGcnBuOGlsR3VGT1c3d2R3azhSZHBOQWFfMm1aWmEwQkduNm1VRzEzb0RFWDBtU0t1ZVZDQmxXdW5HLU9VRTY1V19sVnMxNHdQcGZ0VWE0TWNjN2ttS0haa1NfOEFRU1BUdjg5NzJ0WGNQbDJTOW9XTG1rbFgxdmtaNDVWVU9NdUJROElNWmVud3VZQWdfOUd0ZDNwdUJLUFF1cEE0dXJfRk5aM01SdDRPOVdTOVdPT1EyQ1JoaFlUeTUxWDZkaTNWcEtmXzNKck5vaGlGU0VSTDBDM0tCTVE4NW16bEZTQ1dnWmFiVDdZbGRhR2U4SmIxVm1XVVVQT2VINW5wNWlyR0tXa09NZi1MSjRwNjZLNUozQnZSNFNmWFlBek9IZjlhV3BxR3g1YmwzUTlUdkJUdFVTcXpHWmQ1dVJzblJHOTFLSXdCVDZRRFRjOEU?oc=5"
+      "title": "美股迎關鍵考驗 美光與甲骨文財報及通膨數據本週登場 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOVGZlWE5rUUxsQXB0aDRWSVB5cUdBLWlsODl0b2VPSm54c2VfaHREOEptWm1wdXk3cDhTalYwbVMxb25Cb2xvRWJ2dVJMeXdSZ2JhWThBNXVfRTFWMzVJT0I1VEVaZEdrQzdLMTA0MWp2NEY1REotdHNKTlNMVS1vTDhEMV9zM0gxY2w4MC16cXZBaExCRHJMTHh3X3JXNkRTTFhRWF9DaFNlcndsNGI2LTllSGM0MUVKQWZjZDdxT0pfMXVxb252RHVQQi1qLVJYY0RhemlWczc0bzlqTGM1eEhhbEFjc0lJQkRHeUlsdVcwdFZVSkNCMmhCUHVSR0VRQUpXb3A0TTF4UlhLOVRWT2NrWmJ4LWRPd3ZMdUlhMVlDczFYVmlCaE9NcHdUUUVnb2tCOG0wUU5VQnVlQzVBQnRVYXlHcVhHdU9nX2VOdm5ITTRFR3cyemRUNm5uVUVZMGk2bWxHUTh1TmZLY2J3Qk4wYTZKa2JfZWM3WQ?oc=5"
     },
     {
-      "title": "Ripple技術長Schwartz拋疑問：銀行採用比特幣，對BTC究竟是利是弊？ - BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RdGhiMU83T0V1SjFYdndVdkpuSF91cTdVZmZpa2c0b0NuaFdGTU1IODVVN0Z5bTRrS0h1Y3FfczJtbFcxS2FLMXNkQ1h2UFU2NzJGbldEZ1lFWFo4V3NtaWQwTHBSamItSTJqdW5NOHh4bVZjYnRnMFNn?oc=5"
+      "title": "信心不足？ 台股漲幅腰斬 南亞、富喬、台玻翻黑 華通殺跌停 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxON1dZVDFUYzhBelFjLVJNUzJnSHNtNlNPSlFJbTdXOWhyaWNsc0pObEFwS2FOTm9lTzY0aHJCMzBLcG0wNUJ1ZVhXeDVyTm5oTzRmbjNWSEhVWWxscWxSdDhkZ201SHRBNWhmWVdPMGJrSFVHODVPLTROa1Nmd0tmd1Y0X2prY2tFdlZnVEhIWnVwNHRFdjh1Ni1Mam8wbkVMckxsNHppRDRQVkhuaVF0anc1TDNQQ2JUa0xjbUtBZmZvRWR2ejJmQll2bDRkekh0c3JTbXlHWXRVYWpWNXNBN0ZDdGxsdGg0V19OMG5BYnFyRXFYdk1lSjI5ZWdEbElUbWhfS0VwTWxhRW4zNWhwdC15S2E5VHVfQ3lUWXM5d0YzenFpdHl4dzRtRzV2MG1JYkJWSWNBcGM?oc=5"
     },
     {
-      "title": "台股超跌買點浮現？小摩點名台達電等16檔潛力股有望反彈 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VQnBvRE1hWElxYlJRbWxPWVh6TG8zdHF4elJxOUl5dDBrbGUxNjk2eng3dkJPVXFtTm9fVlRUOTBTUlI2X2hpUnFZNzl4eENo0gFWQVVfeXFMTTJSLXI4cnVURV9qYlczV0FOOXU1aDVFWi1RSkNYajVGR3Vac1NJMUhKYUd3ZmtGVXRRQXRyVFljb1hVeDVTTnNmaGFzUDBLNV9WTF9fN0E?oc=5"
+      "title": "【1214台股盤前】台股崩跌兩千點摜破所有均線，外資提款逾五百億，營收創高模範生鎖定【2465 麗臺】、【6672 騰輝電子-KY】、【3081 聯亞】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMipwVBVV95cUxNWlhhb3JsNWdoTE5pdmJQWllSU2FzaXUtbkhER2l6UGhzSDJyY2ZGVEhwMkdFNGZkRmw0NGpMYnh3NFc4VWl2M0xPaGhqZVF3NW9qajlGUW9LTXg1aWdjQWdUa0thVVFSTXNnbnhBRVhhajZsZDE0SUdXMVVXRzRzckgyVHQ1ZElEeFR4TnR0djdVQ2tIZW1iZGcxd3FEWGd4YjFNWHV0dExoa0VVZEgycmx2ZmEtMXJibGpNV2d2clMyNVpDQ0F1Vm5qS3JSMlhKMFVRNFVQTWNGRElmZ05rUl9YalQ4blZ1OFFuSVQ4bHNuMkZfelZ0QVJTdXBld2dZdUZqTXNRSmtXSnk3SnNicXc5UzZYaHNXc0x5bTFmZ1BHTzdZWk9QS3Z6VUU5NnZteWpOWjNCWEhtdE04V2FJeVlIdWVyMHFtZU14cDkxbEQyYzJSUU5JV0dsZXIweFZDQXdmdGZrdEhWYnNZcHR4R3hIeF96SWQ3MDEyQk92Nk1TSWx5SEt5aUYwM1ZhQUZVeVJSNUQ1MnFuUElXZXJTTmhzNWU2SnlQRjk5TXkzN3FDaUZFYjNYNGVtUGtVVFpuTEY5YnlaM1RiRWkycnBWVGtuT2EyM2tnYmtRbkZKQ2hNTmxfR1ctNmc2SmR1SkphZHk4VXNoRHFxUDBjNF9TMWJRWERHS2VqakhMN1hfWEJUMjMyTXVRY3NzVnRrTGxnWmFBNmZpX2RpZkNSOHkteTExRHg4TDFtR2JmeEp5Z05oRzJaZnM4ZzBVenQwaTJiRkp3b2llQXkxNmFCOUNzMHdHbkMwSkczQ3lJam1Xck9wUkdUYzMxOFdEc3BTZEl5SExYbjIyQlA0UUlkaXZERHVZaU1vUHM2VGtiNi1LRGRfRGZkTWk0?oc=5"
     },
     {
-      "title": "貝萊德世界黃金基金A2美元 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUE5EaDlmdTJtWE9kX2dySEZSeEo2UE1lSVc1TU9PYXMxNEhxU1hMdzM4NHdQTm1nNllzWjNEZzRfdzZBbTU3N0paczBxcEtscHktNGx3aHVHQkRUN2hiRUpFVUNhMGlKSk5ZdEw5ZG0zaG8wZ0NnNTZFUHE1WU9vUTNGUjRiVC0xWER5Q0pPUGxGcDVxeXBvY2dmbW1HLUJpY25MLXZqTWxWRHRESkIyejBXdjU4SFZDREZzSUVZV3hrdnBVOHFQS0tXTWJCMzVQOHVWbTZJNkk?oc=5"
+      "title": "台股開高走低收漲213點！這檔「漲4%⭢跌9%」網驚嘆：好狠 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPWlRXTWFYd0p1TzBDT1R3X01Xb2Z4Ymp5ZHIzTllPOWdzTmMzUjZwd29LR0JSWkFWWGd6WjVYWnhjRTUwRTF5WDJ2aTRfX1FKWlF3SG5JekxWdUtkWHlZSE5rWXk0amItMUVUX18yWHdYMmY0QlFfUmc3M2Q5MWpqbTZJRVBOZG90VmZCTzk0ZFpsVUpELWt0d1pnc1E2b0FQVHZuc2RPU21IVlN5MUE2VFM4QU4yUC12Rm1kZFRoektzbm8wZ0xKUUMyR04wdktLTXZpWUxGRWtEZE5MdVV0c2I2ZlpXU0VNMjlkcTlaWVBfR1p5OEpncllZV0duMnNVS3BxQ3RjZVRmVHBtSVJ4RXFxX0dITVJXZms3bkR6bEVPSndUb1NV?oc=5"
     },
     {
-      "title": "【美股盤前1211】美股還會跌嗎？FOMC升息後該怎麼辦？｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOY2dpYUJscnM4TUJpQy03dnZWcjBjWFdrQlJkOFJrUHNfbG9rcDJEc0M0TXZPTEV5UE9LTnN1bWxCZVBtTGVNS25XZkpScXFja0REVkpVRjAycTlpTVdkUi1NVmpRR2dUMEZsQnpuZHJYbVM0SkRqUFpwX3ZMdWF4NDFlY0NPTFZ6cU9CenlQU3VBY3o2NFY4SGc4eFNDQmd2WVBQU2hpWjE4a0VfTlFNQ29ITDc4cnhJR19OZEhuZXdPQVU1RjRFT2FfMUhhNkZTUTl5QVVtb1ppTmFqLTVvbGpWOXVCQnhWM2x0UnVfVzlQZ2ZpZ1RvZk9hS2gwa2hNWnBrTDM4aGFlNXljNzhrc09reUVLdDdGcFNWZEhsTFpVRkI0WldHdXdob3BDTDA2N19HM2NnYklxaC03dFAwVm14VFRUSVo2UzFGUW0yUUZfWHJ5WkVKaXVJRk1mWjNT?oc=5"
+      "title": "2026 航空股有哪些？成台股資金避風港？國際油價回落、AI 伺服器空運需求升溫，華航、長榮航與星宇航空等概念股一次看 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMitgVBVV95cUxNUl9xdFBieUpGaTdqcFFpQWs5SkhnS3BzYnZQUkR0ajd6c1ZwSEZOM240cENCdlJmRzVxeXpOcG1LLWxTVFVPRmM1c2Q4VGtMYWpLUWNMX2xMejlxV01tdjNuWjJlTnl5SFZhdzdDajA0YlVoYUlmamxpdTJ4cW9IZm5xWGI2d2prUXVsempScmtUNm1ldUhvOElkZS1HU2I0cF92ZUpCMF9sVmU4Wm52TXdUWE9OdWhkeEpzbEZjcERsRnY5Q3dkV1pkNkVXMlFqaHFybkZacVZKMHFfSUJnN3FEWVBJWEFPcmlsVTNSeHE2bXhPMVBJMzBELTVsLWpaMFhfT1VIUUpDb2pTcC1GTWxQakEwWmZoWUFUbUc1dGF3OGExQXc1TTZ6dDBmQmI5SUlSdklNNURMS19iUGVzb1NsM2N5Q3Vxdi1RaF9ucW1zWUhnSE9SVmhLSTRjNlYtLWF5VnN6WUo3NTh2anMwMEJuenhtWm1EYXZ0ZGM1UFVBUjBfZjg5M2dJVExfWHNUWVYzUGg1TlpHekJlNXJoQ3FXVUxtbkVmeTNmQ3VzUzQxeGdTVi00emFZZ3JmNnNERUswTG1JYlU3NjBNeTg0Y2hwMkFZcWZHOElEOUNpMFl1NDRhOUxBSC1sVWdoc3Y4cXJ1ejJ3bXRUS1psNVZRMzhyemJER090bGRYLWtWLXJuWTNkdzdoZkc5VjJqQW9sUDN2dFdXV2tLRVpqb19nVHhHc2V2NTRKV3NpcW8yODlzWGtGS0pXXzVKRkNlSjUyTUpWR1NnNXVER2dva1NiZ1h5RkVLazBFdFVIZHJCUVk4SlV4MHZwa2NRdDcwcnJLUmtwcGw5V3pUVUhtSjctMWNDLXhIN2xlSmlGR3Z4VWF2MDhWN2VEcFVNeV9ubF9kMlNoM2Rn?oc=5"
     },
     {
-      "title": "Michael Saylor再次发布比特币Tracker，或暗示继续增持BTC - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrci03Vkc0Z1duVWtiOTlBQmVEd01VN2pCUFVqTDJzazRUOS0yWFJzNlRPSkhHNHdBQ0pSMG1pNnNvSHNqR0VqNk9JZFJpemxqQlpZVjJCMDNsUmVJMnlLOFFBU3JZUQ?oc=5"
+      "title": "台股高點進場恐賠26.2％！清流君喊「ALL IN就對了」他怕抱到手麻 掀網正反論戰 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPU1kwMUVSS3ZsQUJsLXpRQUQyYUpUdG9EOEtqeUwwcEs2eS1VTW1jdk5GdlNvS0FSY2lpcmVKcmszbHZlcDNUZGxvVmNKMDJmLVZiOTVjaG9ZWkdrU0lua3ZuWkhSYTVscW1Ib0RxQVRxM19xMVg5YVdyS2dyeTg4dFVDa0xDZFh2THhtQ2FjTm9FNzVUdVhKelROSFg5WFl2d2ktNE94UWxNWkFvczNRUWZ4aDBrdW5QRXJadkZRdUhBNTB6WUJCUWQyZlAzLTZCUFlwQlJyb0xvUjBRSktvamY0VWNaNFFuWC1FVnZsa2xjTGx2SGRzOTN4bDdYQ2lTTVJ5cjdXS0dpZmFZcEI2NXNiSHpXWTdvcDZXZVJyY2U2blRzU1k4RGhKQlJkaEF5blJDYWRxTWdrVW1HWGIwd2dET0VZM0N6MXZ3TXFuYXoxdm9HRHZULTBmQVE3elYtdElV?oc=5"
     },
     {
-      "title": "【2026-12-14】《商傳媒｜美財經一週大事》聯準會鷹派升息重擊美股高估值 - 商傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQNnVOZnlrV3FWMHdSZnZ5b3YyV2ZuZWFKUjJieEpPVFpHd25uN1hQWGh0QzJnbTBObnJCQXBaRlJfMVJ6VTV4dlNoVjZCanBsVjZ5UDRrTGdfQzFDYVEzc0M3aDdSeGY2NUxhOGU1WHdGNVVjMjBBSVlzNXNadHdic2luemVBTTI4ckI1Mm9rTzRNdHJpWFE0c2ZaY1UzSXN5UEZUYUthaVcxSnZibDVsZllEbjR1YzNLQlhUNUpKOWRnZnpGaVpNemd3dVhuaEhZN0Vyd0NmTDdxOUFQTEhRbkxQLW9XS0Mzd21VTnY2WFJ0RURyVU9XSmxrMEhMNjd6VUpsc2NTejBoS3RERTJjZmtwaG4xREpBUGJqVkRYRWQtQzZFSjdHQ0tSNDFuSmFrR09XalR5X1BRREMtZ25NV3l5UWFrQWN5MmhRZzFwOGVOeFNGaUhLdW0zMy1SXzFZRE9MUTV2U19ORjJueERDeFJyVGRidXVVSnNaYVZLTDFqa21PTVAxNHRBNDhpcW96ZldTVFBxSGlrNUE1RlF0dXBDNHlXSjRGakRHZDlKNGxpMVRObzVZem9aQXBfVlFv?oc=5"
+      "title": "2027台股新主軸曝光！別再喊光進銅退？紀緯明揭「光銅並進」真相：鎖定這3大黃金產業《雅筑會客室》EP75｜紀緯明、張雅筑｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiowVBVV95cUxNanpZclBsUjR3cEtRTVNHdjhHZE1LZGJlcEUtSEcxX01sdFJyZ04yX3Nna3FsNjZGQ1QyaFNzYTRGc1FRcXd0eHpDYVBuMWtHM2RBdmZSQnAwUmRYeEhKSUlpV1VZZmNicUpweTdsajVMMEdvSExqbmFoSzZIeEJrWVl6X1gya2FGc2tVM1lSNUJoSnI2OXMydDJXcUtnRnBHODJNU2xVWmJvMk5lZjR3YWZjaXdjZ2cxLW5ibXVGTVZodDJ3akVpeEV4WThBckJoNDZYRDdKbzZEUUNQRUkzU19Bc1dnRElQSk5lWVkxWGkzQXlwM3FJcndiQ1AzelZsaEdQOUdEV1Z4NTJWd3JzMjF6TEdYbEJZVFVrUnoxeE8yRW10dGdISGdmS0h1dGgzM3NXT1Q2MnFmR1RfQk4wRWZYOGlCaVBrY1k3MUFEek9ZaGlnUDJ5NWlQcm0xbzJMZjRUb2ktakJ0S05OYW9aelNENUx4YWdGc3hiODBTeVotYUJJVVVxT29tUWJHNFJyU1hoMVlJTndVWVc1QzE1Rld6RHU0X2V1Y1NJM1BvVXJ1TGhKcG9femlQSUdNRUFQb2Q0cDh5NEJuTDhBM3diNXZScFlmak5qQllrWXdNeTg0RllNRnZsR1YzNlRHMC1VQk95cEI2Y1pNNGNPRWZwMmFCQmRPUlpLcDdRQktOeGZlMjk0RWs1YlhaNm11MGhLcFczNzhnaGtVQ2plOGpFMWc2U3JkNGlFb3J6WjkwZE1ZSlVYT1BXQ2hUUDI4YlI0b0l0Yk9CdzFNLVRGR0tkTXgwODdyenJhd3dWcHY3cU0xMy1fLUU5bl9tVUMzSUQxS0xPTzlUZlpTOVFmWEpjNVhNSGFobVg3anZueV9RazktdG8?oc=5"
     }
   ]
 }
