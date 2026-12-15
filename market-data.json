@@ -1,16 +1,16 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/15 11:37",
+  "updated_tw": "12/16 07:51",
   "taiwan": {
     "2330": {
-      "price": 2005.0,
-      "change": -45.0,
-      "changePercent": -2.1951
+      "price": 2000.0,
+      "change": -50.0,
+      "changePercent": -2.439
     },
     "2454": {
-      "price": 3350.0,
-      "change": -100.0,
-      "changePercent": -2.8986
+      "price": 3355.0,
+      "change": -95.0,
+      "changePercent": -2.7536
     },
     "2317": {
       "price": 206.0,
@@ -18,135 +18,102 @@
       "changePercent": -1.4354
     },
     "0050": {
-      "price": 85.05,
-      "change": -2.0,
-      "changePercent": -2.2975
+      "price": 85.0,
+      "change": -1.15,
+      "changePercent": -1.3349
     },
     "00878": {
-      "price": 27.08,
-      "change": -0.39,
-      "changePercent": -1.4197
+      "price": 26.79,
+      "change": -0.71,
+      "changePercent": -2.5818
     },
     "00919": {
-      "price": 26.12,
-      "change": -0.38,
-      "changePercent": -1.434
+      "price": 25.96,
+      "change": -0.53,
+      "changePercent": -2.0008
     }
   },
   "us": {
     "NVDA": {
-      "price": 123.62,
-      "change": -3.91,
-      "changePercent": -3.0659
+      "price": 119.22,
+      "change": -4.4,
+      "changePercent": -3.5593
     },
     "AAPL": {
-      "price": 332.67,
-      "change": -5.98,
-      "changePercent": -1.7658
+      "price": 327.68,
+      "change": -4.99,
+      "changePercent": -1.5
     },
     "TSLA": {
-      "price": 362.57,
-      "change": 13.4,
-      "changePercent": 3.8377
+      "price": 366.18,
+      "change": 3.61,
+      "changePercent": 0.9957
     },
     "QQQ": {
-      "price": 631.8,
-      "change": -8.77,
-      "changePercent": -1.3691
+      "price": 626.53,
+      "change": -5.27,
+      "changePercent": -0.8341
     },
     "SPY": {
-      "price": 697.43,
-      "change": -7.86,
-      "changePercent": -1.1144
+      "price": 688.57,
+      "change": -8.86,
+      "changePercent": -1.2704
     },
     "SCHD": {
-      "price": 33.63,
-      "change": -0.39,
-      "changePercent": -1.1464
+      "price": 33.04,
+      "change": -0.59,
+      "changePercent": -1.7544
     },
     "VOO": {
-      "price": 641.02,
-      "change": -7.41,
-      "changePercent": -1.1428
+      "price": 633.02,
+      "change": -8.0,
+      "changePercent": -1.248
     }
   },
   "crypto": {
     "BTC": {
-      "price": 45175.73,
-      "change": -2410.0434,
-      "changePercent": -5.0646
+      "price": 44183.51,
+      "change": -1513.1306,
+      "changePercent": -3.3113
     },
     "ETH": {
-      "price": 1380.0,
-      "change": -89.5276,
-      "changePercent": -6.0923
+      "price": 1379.69,
+      "change": -3.7468,
+      "changePercent": -0.2708
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.106,
-      "change": 0.0616,
-      "changePercent": 0.1864
+      "price": 33.103,
+      "change": 0.0586,
+      "changePercent": 0.1773
     },
     "JPYTWD": {
-      "price": 0.2025,
-      "change": -0.0023,
-      "changePercent": -1.1018
+      "price": 0.2024,
+      "change": -0.0024,
+      "changePercent": -1.1506
     },
     "EURTWD": {
-      "price": 35.593,
-      "change": 0.935,
-      "changePercent": 2.6978
+      "price": 35.659,
+      "change": 1.001,
+      "changePercent": 2.8882
     },
     "CNYTWD": {
-      "price": 4.949,
+      "price": 4.9441,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3716.2,
-    "twd": 3955.0,
-    "tael": 148330.0,
-    "twdTotal": 123029.0,
-    "changePercent": 0.7209
+    "usd": 3722.6,
+    "twd": 3962.0,
+    "tael": 148572.0,
+    "twdTotal": 123229.0,
+    "changePercent": 0.8944
   },
   "fed": {
     "rate": "請依最新官方公告",
     "direction": "觀望"
   },
-  "news": [
-    {
-      "title": "美股期指週一回溫 克萊姆列本週關鍵：輝達目標價遭砍、聯準會態度轉鷹 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxPVTRTRkktNEFNVEFvUXctODU5YkRmcHJSbjd6R0F3Y0w2QXFVNW9XeVRLTHhlZENIVEFvSnRBTXd3SXRjRDk0MmZGa0FtbEZneU45UGptLWxVdUVZRTlpUDczUE9mQ21kc2tzV2VZNmptS2NRbFp1SW95b1FmZHBMaENZU1RZcmdiNi1vUHB1ajdNOGlOQ3lsWmlGRlRoUVRyV3lGNkl5aTdIU3RxUEJzaERxUjZDdDdOZnJxRnk1LXJyeXYwd1Y4Z21TSWZuYnN1VVNjOW53Tk9hUnpQbWlPQmlvdkliX3VESXZmX2FUY2xSNzlVTmFjMF9uQjA1MEt2U1BsOFJVZmxDQ0hpSWNYNFMwMnhOUlRodUVNTEVTZk4za3pJRXMtanktOUNZcEdRcUFYQTU4aEM3RjdfSlNKTDJPYUZxVnFtZkdlMEQ5b2V5M2VTSXpvcEd1R2Fhd1REcks3el81TWI1WDlfcm05eFUxRDJjc09PTmRtVHpDMkV2MWpWR19PNFhMaGFib2hsTE0zQ2pSbm16S01LaVNLWXh1bWxtX0hmLUJNMndqRmRjRGhYTGJEWnhvSFE?oc=5"
-    },
-    {
-      "title": "美股還沒觸底？專家揭逆向投資人還在等一訊號| 全球財經| 全球 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wYllqNmVEc29zRmFIZW55MWlyZ0F4TlBXVTA5d0tJS3E2SjkwT0xXcmpsMGpBVmdxeDlkRjJrRGlldjFHM3JfZUIxSm5Bc29k?oc=5"
-    },
-    {
-      "title": "黃金失守重摔！「這些」貴金屬也不妙 年底「預測價」曝光 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNX1h1ajd5dUdkdkh3d00xemp3SEM4enI2bmNpRERwaUJCOTFkdVpIbVNid1F0c0hBN2lUTGlPSjlMcmNHR2wtQ1JtQTZJeUVDR2JXX0UtX1dlS005azVB0gFkQVVfeXFMTk5mVVVrSHJUZkRPOWN2Mm9yTzJmbWRkVWtfbTVSLW5mQlpRakRYVEQ5dzBxa0RCeC1VQTBscG5zMFJKUFFTMjVDRmZDdTZ6Q1NrRGJVaFhSQVlrWTd3RHhsRThIRA?oc=5"
-    },
-    {
-      "title": "澳洲聯儲拋售近半黃金，30年前的錯誤會再度上演嗎？ - 群益期貨",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSkFaenNrUThfRnNGaGFkTXFFcVJtZFlBendBS0xqZmhyLUozXzdiNDZRMC1jWUc4VlIwX3BEQWNXbmtwUUl5Vjlkc25BRWx5V2tMOUYtbzJOOU0xSGhTMjZGT01Cal9vUEo3V0UxcGFreTJTb3RDTjNNdkt2M254eDA1d2VVemhyeW9Fbkhtaw?oc=5"
-    },
-    {
-      "title": "〈美股盤後〉科技股、銀行股雙殺！道瓊挫近500點 費半摔逾3% 台積ADR跌超2% - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UTTk4Tk0wU3ZFVnM1djVkcUpqdTdjRVZGeHQ3bERSNFI3cGcyTzh3U01yWGg2dW91SEhkT1hERjJuSUI1QVJybzdmaw?oc=5"
-    },
-    {
-      "title": "美股「開高走低」收黑近500點　台指期夜盤跌474點 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKdkg2Z2VSZF9PTE1RZDZWN3NDMHR6TVRMa3I5ZFE4U0ItaGRsbGo4blphdklrRkwxSWhhMm9saUJObWRDYVA1ZlVTY1g2ckNyd0HSAVBBVV95cUxQd0VoVHdsc2J2VDlKX0ZFV0tHN2VWQ0cyLU9Sd0hBN1ZpS25QWVhDc01LRjhoR1VMYzdVbWhWUXEzQXNNb0E3V3NTRWJKcFNJRQ?oc=5"
-    },
-    {
-      "title": "無視聯準會放鷹與AI融資警訊 美股期指週一全面反彈 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQcEhfTDhVUlI1X1R1X1BoTnpOVUhHMFV4MG9Ta21BSGJ6RllIbWE0VHlBcThuUzR5RVJ6ZVdVaU1qTk52Z1F2VjhuMzc3NGlheUM2RVNQd0xOUzQ0TkNic21nbHZJVnFyeWlmc0pjYkpPZlQ3UEVpbkhZbDM0eHdSdm44MnR0NTEtcXhVLUthZzZKSkxvcHZrU1hHOFZiSzRIdGZvSXZzcl91dzgwOEpFemQwRWxqcXNCUkUxMEpoSENnVnZWVmhlVmwtQ2JMZTh2Mk00ZnhDWGFXUDd0VVF3dHhqZU9TQ3B2a2xfS295djd0R2pXeDFBbS05QkZOTmZNSUNfYlNtYzZMRDcyUUtmYndPTW9ZVURWZG1FZkczUF9oZFZVMHdkZ3dEd0toc1NTMFBkTmE4dktpMVNrbWotMWtvTW1pWFliaDhBRGRYOVlFU2ttSmxvNXU1NVg?oc=5"
-    },
-    {
-      "title": "美股收盤／三大指數跌1% 費半重挫3% 輝達與 AI 相關類股領跌大盤 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CMS1kS05QbnNCX3NjR01xOVBTYzdFTzRhLUVpbTlMbFJkUmVKbE9fUEdSXzdteVdUNkZXd1ZWTGJyWG0zQ3ctZThMdmhaYnR5T001YmdRY1hlQ3VR0gFiQVVfeXFMT3VMMEI3dEFRYk1mdGVQR0F6WUo1SlpIRUNhUU4wcmdOQVJITVBMcHhybE5DUEF5TXk0eGJCVFJTOVlTMXZMaGQ5eDE3LVpmTk9QNHVkU0pUYTl3Tl9VTkhpVFE?oc=5"
-    }
-  ]
+  "news": []
 }
