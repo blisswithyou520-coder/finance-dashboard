@@ -1,92 +1,92 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/16 19:04",
+  "updated_tw": "12/17 04:16",
   "taiwan": {
     "2330": {
       "price": 2020.0,
-      "change": 20.0,
-      "changePercent": 1.0
+      "change": -30.0,
+      "changePercent": -1.4634
     },
     "2454": {
       "price": 3510.0,
-      "change": 155.0,
-      "changePercent": 4.62
+      "change": 60.0,
+      "changePercent": 1.7391
     },
     "2317": {
       "price": 212.0,
-      "change": 6.0,
-      "changePercent": 2.9126
+      "change": 3.0,
+      "changePercent": 1.4354
     },
     "0050": {
       "price": 86.5,
-      "change": 1.5,
-      "changePercent": 1.7647
+      "change": -0.55,
+      "changePercent": -0.6318
     },
     "00878": {
       "price": 27.23,
-      "change": 0.44,
-      "changePercent": 1.6424
+      "change": -0.24,
+      "changePercent": -0.8737
     },
     "00919": {
       "price": 24.82,
-      "change": -1.14,
-      "changePercent": -4.3914
+      "change": -1.68,
+      "changePercent": -6.3396
     }
   },
   "us": {
     "NVDA": {
-      "price": 119.22,
-      "change": -8.31,
-      "changePercent": -6.5161
+      "price": 122.97,
+      "change": 3.75,
+      "changePercent": 3.1454
     },
     "AAPL": {
-      "price": 327.68,
-      "change": -10.97,
-      "changePercent": -3.2393
+      "price": 326.89,
+      "change": -0.79,
+      "changePercent": -0.2411
     },
     "TSLA": {
-      "price": 366.18,
-      "change": 17.01,
-      "changePercent": 4.8715
+      "price": 367.5,
+      "change": 1.32,
+      "changePercent": 0.3605
     },
     "QQQ": {
-      "price": 626.53,
-      "change": -14.04,
-      "changePercent": -2.1918
+      "price": 641.02,
+      "change": 14.49,
+      "changePercent": 2.3127
     },
     "SPY": {
-      "price": 688.57,
-      "change": -16.72,
-      "changePercent": -2.3707
+      "price": 698.02,
+      "change": 9.45,
+      "changePercent": 1.3724
     },
     "SCHD": {
-      "price": 33.04,
-      "change": -0.98,
-      "changePercent": -2.8807
+      "price": 33.208,
+      "change": 0.168,
+      "changePercent": 0.5085
     },
     "VOO": {
-      "price": 633.02,
-      "change": -15.41,
-      "changePercent": -2.3765
+      "price": 641.515,
+      "change": 8.495,
+      "changePercent": 1.342
     }
   },
   "crypto": {
     "BTC": {
-      "price": 43684.83,
-      "change": -549.5645,
-      "changePercent": -1.2424
+      "price": 43711.69,
+      "change": -522.7045,
+      "changePercent": -1.1817
     },
     "ETH": {
-      "price": 1365.65,
-      "change": -13.9351,
-      "changePercent": -1.0101
+      "price": 1352.25,
+      "change": -27.3351,
+      "changePercent": -1.9814
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.094,
-      "change": 0.0394,
-      "changePercent": 0.1192
+      "price": 33.111,
+      "change": 0.0564,
+      "changePercent": 0.1706
     },
     "JPYTWD": {
       "price": 0.2019,
@@ -94,22 +94,22 @@
       "changePercent": -1.1573
     },
     "EURTWD": {
-      "price": 35.484,
-      "change": -0.022,
-      "changePercent": -0.0621
+      "price": 35.357,
+      "change": -0.149,
+      "changePercent": -0.4198
     },
     "CNYTWD": {
-      "price": 4.9358,
+      "price": 4.9412,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3670.6,
-    "twd": 3906.0,
-    "tael": 146457.0,
-    "twdTotal": 121475.0,
-    "changePercent": -1.8057
+    "usd": 3669.9,
+    "twd": 3907.0,
+    "tael": 146504.0,
+    "twdTotal": 121514.0,
+    "changePercent": -1.8245
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "科技股反彈無力、油價創低！美股全面收黑 台積電ADR跌1.79％ - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNR2J6TTRZQVN6NEN4U2xOeFg4U3JRQWpWZEIzcWJsWlNwTmRQeWxYb1REaG44eC1wNENsVVFkNm1STlNZemR0WDFkdkVCMDQydTVwYXhEZTIyZWUyOFhuaDd1ZUY5MjBXbTJfSWtXMU1XT1V0NWdVU0VkcnlrR3RWelNXc0dpMnJ0bkIyX0Z2cDhOOWtJTXBWR0JrcXlYTlBHTkgzc1FoUTJYMEZWYTE2STV3UWVMS1VDVHBya3Z5cnlnSmd5UFdXamRLWHFKWjc1a0xWNFRaS1hidUlHUGh6T1JaNWFwVk9uNDNWLVhNc3p4dWt0TElQQjBpUzBOZlhVbjlDcGRVb0dRaU9BQW5rMXJ4cWpDT2UwT0dBQ3ZQT1ltaWEwd1Y0Q1FVNmtTQVFQSUNwRmdLTG85bEhsd0JSMHhLNG00RzRYQnc0Z0J0cHVFbERvUmkyaDRYY3d4Uko5elladg?oc=5"
+      "title": "快訊／台積電ADR飆漲5.4%！美股四大指數開高、輝達強漲3.8% 台指期夜盤一度衝上37500點 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxONURCaDJZa1RQejZMY2dEVmFLZzJDUW5TTWVycmc5WXRIcnFJY3plM3hoSG85OXFCeUtWNXBhSjljZ2ZrZlpxT1FSY2hMVHhTMzItdklpaGd2X1RkbXBNazFTUk9XU2Nla1M3c0k5VmtlNThWWFpkWEJ6TTc0VUFGemQzYU5oS1otSVlSLW9wZ0k1ZExpalFSYXpiUEpUaFVsWjFYeXFYcVBrRW1lR3M2ZHNQN0Z2SzM4dndhNW02NTlvNXV4czQ2N3Ayai1qZGlqWVR2TjRXak82RktkVGtJSzR6dkx6V1Y2NUtSX1lJZGpFMVotVy1vMUtqY0RIOTN5bVVIZTJmck9HaUJjcUpnLXZXUVlxV0NoWFNTTFk2dDdLQzJEUXFWRFlfM096ckNlY2dXRW53MHVaTDRjdUp1LVpscl84bXc2Y0FNMA?oc=5"
     },
     {
-      "title": "美股收盤》美股連收黑 道瓊、那指吐光今年漲幅 台積電ADR跌1.79％ - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRdXJfN3BGMDUzMWptU0pZWUZGOXJyUTIwZWFfSy1ySGxMdW15eHpoMUpCVUt3YmhzZXJuZWRsdkI0MUFrTlEtUmVnak1kS0ZxYU4xZllGSjlrMTZCUWkw0gFkQVVfeXFMUDdnb1FjWWl5SFJoLWljdmdDYy1CTTVDYmlyZ1RBaGNQM05rUi1NcWlWQVZLMXpkVzVFMGlLOUJOVzUxMkUxZnpubGRTc0VVM0wzZU9CdEVVZVFaaTRBS2NRYlBGdA?oc=5"
+      "title": "美股今年等得到耶誕老公公行情？策略師：AI 和 Fed 顧慮太誇張 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlWVc4a05RU3hJVEdBOHV3c2pHVGlZTXNoUUtsNjZ5OFlPcGUzOFRwaHR2YkdXSkplcFRTVDVNN21XUmJHd0g3ZWlaV01PNmJ6by1STW1mVXFEOE1s0gFiQVVfeXFMUEkzYjU0d1NIVUZyUEpGZTE2V1dQcHRuZ2pfbkxwWFowMFlzWjRoWjNQRExybHJlX2ttVEJLZjJEZkhiRl84V2J6alM4MkxKaTZESFZzNElPQkF5V3lmVXBYc3c?oc=5"
+    },
+    {
+      "title": "快訊／美股開盤納指、費半大反彈 台指期夜盤攻破37K - 三立新聞",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxajg4WGxRUm1oc0lzSERTQ0cyUk9Kc3B4aW9wX1lKNF9mVGF1LThTQnVKNThCelhUekdQQi05UnBPYXBSMnlrbXJWOA?oc=5"
+    },
+    {
+      "title": "【美股盤前1214】升息預期影響市場？聚焦本週美光財報｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNa2JTczB4RjMwRTltTnJ3YWg5SkZmbU80UURmMUliZmpQaW9TUVNQSGZkTzFRT1RtU19GQU5OaXRLZElhVGhHOTJYa0F2REhTR1hkUy1MbVB2VTNnWWp5VzFFaWNMTlJQSjNMX0Y3aVJNTDFhR1VtMXNmNC16cVVlVW9McEY2VGdYbmxQVzFfVFZUN1A4eVNVUzI4dWRYSkVCSFBPRWRHdFFFdkM3cFRjN3ZWR3paN0lZa0ROQXNDVVJkNFBmNkpGWXBOR0pnX3VsTXZfbjdaVmZEcW1UUG5IWmNNdUxTek0zRE9tdjM5U2xsVlBBcFdqa05iM0oxT0V3SlY1NGo2WHJ4bEtjQjliMHY5eVlHVEZIcG9EeVlYaEVhazhMaE4wNk9MMGFyREJrR2JpS3dHN2YyaWFHemI5N1FIUTRDdEg4Yk1tMG5yRHdEUmMtOFdfa2lKdXkwRy13THdPbGhNTlE0LXpEWmxWbkpDd3V0dlNWdkFudGNn?oc=5"
+    },
+    {
+      "title": "美股四大指數全倒！投資人陷兩難：撿便宜還是繼續等？ 網友曝「美元放這」先賺一波 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxPUUxCOXZfWnhOUk1aeE0xdjB3Z0loSlg0clZHOGdGRjEtc0Y1VmtjaWZiTE1oUDJyeWI1bUotS1RFbjVvMktEckdMVVJtREpfcVlQbm51V1lTbU9FNWNYTmhyRzloT2JXNFNWQVIyX0JsRG51ei1YdElQSEduZk5TRmhudG9YZHp0V3RhaEgtRy1rMlNXdm9HbGRBQXB2Zk9HRHhsSkpoWGhiRHdkYnNUTkhqdmVSeGZHZGVlYVJtakQtd3lmZUtNXzRqQnZXQ3QwMl8tUVhCT19ETzlIZVNHc1lNV2hPVVJPUERITDgzTXc4NkEwUy1QY3RULUtJVWlUWnRCSG9IMlNCOUhEWml4TmN1R3VJYUFNNjJGYkRheTRnbTROVWJCdWoxb05ZdTZBZDMyVnJlNkdnQ0trQkVXekp1TXcxQl9QUGxKVWRnVHlfcENrdGEzRGpjTnVBT0U0MFZKWWNqMU1KanFlRnZzemhyakNabzg2N1BpbERLckd3REdudFJMWGdBMXdlMVJNcDZOdzlhRFhUN0RIaHY0S09JSG5mWUxubHN4YVp3ZVh2NkF6YWlHUlZtaFY?oc=5"
+    },
+    {
+      "title": "AI讓美股變了！30年罕見分化再現 上一次是網路泡沫時期 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPWDNTVk5WSUQ5S0NrcVNMNWRKbTNIajdkdkZpOW1vQmVGMHZOSnNRTDlnUFhWR096OEhVcUtWNGJLVjJzRFpYVXdKUzg3WnBIbEJEVzJUbzJGeE5iVDVaLTVtTF9NcHMxYk14MDZfd2J6aGc4ZndJSG5sS3VwNHotZHFlTFZZdC15QTlOemI4SlEzeU1JRHk0Rnl4RFJXS1JMeGRFVnlCU0ZIOHRFbDJHd3RfdWJNZGlfdml3bzFhY3ZqQTR4ck8xN3lLVWsxaExzckM1UmxjZnpQOG5aSFlPVnZ1b01nWkpRemwwYTdpT1dhS0dNbXdSUHZiZXRTSVZ4b3I1c25jaDFsdXVXVlVIRlFyb1AtQ0lldHhpOHl3ZmZkVmVPeTVXLVJjNFo5WVJMdFZ2a2NLdUJ0YzhYR3ZvVGdIUkU1T0c0Vk1xVDRnZVNuM2RhVk5ZY3MwbzAwekdH?oc=5"
     },
     {
       "title": "美股週二早盤反彈 甲骨文飆漲近9%領軍科技股 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNWFVKVnFQa0lTVUNHVTNZNTZ1d1c1TzJIejBfdFExclhRWWNsekJFRWVTdzNyX0MtMWI1bGxhWlh4UEFZYUxPOFNSejdQS01tZmxWZmNSbHhZejdjTHEyY04xWVJQdlBWQmRmcjQ5N3RsOGN4ZTd6NlpVb3dBV3Z0bnVCUjlYczdHbE9lMFJSc3ZCUkVtQmdiYk1zNk1Hbmo1bHpfdmROQXpLRkVjREplN2dkOE1pRnpINGI0OElHRHk5VHpvY1Z5QVgyQ2s2aE5KMWxpXzQ5eDNZOW1uSlhRWDl3c1lTZXc5cTlKeUNhNEphUTE1S2pCdHhUVElTRmE0NDlyRHN4SVFoamZRZi1UUTRSd0RFdlRQUWF5YllhZEZyXzJDZUJYNFlwV3QtNldvMURkZElpd09CSGVTclhMcE9CRQ?oc=5"
     },
     {
-      "title": "美股風向翻轉 價值股與小型股 2026 年績效超車大型成長股 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNai0xdjVQRzlaM0xXSEQ2UmlQckJOWllfeHRobXhhTGZWd2UzN3NuUE9qeU1MVmZySmU4Q3ZjeGo3ODV1MWozQmhNX0tfenh1WS1wMkRreTJocFlqTHJOSFoyT19rSXB1SXk5SlktdTRreEh5d0NHVWIwUDlGZlNudE9vV1Ntc3VObVlNOG5ZU2tiRWsxWFltWnZ4d00zVTJDbjNhb1J2Q0dGNVdISFZWUVNpaWNfQno3YTVSLXJ4SWhlT3Q0VlhWU2R0WG5YSTl3a3V0dEFoTENvTlU1emVOSU00aWJ3SXpzNHZKRFNKeE1USC1La3FyTmpBZjVfZWNsVFRfUEhtYkJaZG01bXI0a1dYQ3ZodWpxQmgyQW5SQW5KaW45NEpMWV9uY2J1UlVrcjZyNzlHLTZ3Sk16Qno2NmlLelRoZjVGeUVUZUZnZzlZQzBaQUpSYThVMmNqRHRGMjdwclpSWENlSUU4dEVfVlRWNkd6RmRC?oc=5"
-    },
-    {
-      "title": "美股回檔逾一成 高估值與AI基建支出引發2027年震盪隱憂 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQOGRicG5kU1lwdktqQmFzMXhpR2hfM3hzQ3VmYXd3aXBaMG1NOFByQnNFNUp4ZXZ5eUIzTXd1OFQtcGN2QWRURVVsOU1aeW5kS2JBcGxnNmpfRUttTU9YWTlSX29iaDVaaFhtRmswaHRWUnhGYXVrRnozelhmcGZjSWdub2VKRXhIZjFrcVNoMnFYVnAzeXJuTzM0b1VDM0ZOZXFGLXlVbElFYXozdHd0b1pTUHBhZUFmQXZVdVRNTUU5bVBQVExIRkdFV3hHWEhuMmxnRkloNjc1QklaeVlCTGpBeDdJNENVQlI2LWJaZEhMYjJKYUE1cHYwOVhXSGU5cFJaLWQ5QWwtVnkwUmF6cGdTcTY1VS1EdG5uMElmNXNzbjJWSnJrWHVwa1dtbkozTHNVYi1WZUt2VDhzbG5nVFN6VkFOaG1Vb1h5NjFxWTdGQXlpRHVhaTM4T0JTbmpFLWc?oc=5"
-    },
-    {
-      "title": "美股四大指數全倒！台指期夜盤續跌196點 今日大盤恐承壓 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQYlo5Zkw1R1hWTXZGOWRjUmpnZFc5WmpXUE9mSHlpTzhQd1BmVTlqS3dnMHhrbnVCMU8zaEZGZFdpbFpZY2txNnFjWTdyZVUzakZxazU1ZnY2SkMxa2JPMjVocTJGZWUyajhoU2prWkVOZVBqdEgyUWxIbXFTNU41bWZHbG1vbEdPenZzVmlremR2Qk51U0E5MF9samx4WVU3NkZNTkVkc28tQjhzNjRITWF5VlVRS2dqQlNNSVpUQ1NZUVk2c0VaR3N6LThaTFlwY3lydUY1QjNUc0dfUExpMHVjU3dUNWFCY2RLQmtfeXdFV01ldHpRREZCWWEyQUFvX2dRQ3ZXTmZCdm5ySzVkTm9kYnVlOWE5bUVZOUhqd1hURWVRX3pLaWVXb3ZRZ3ZCR3FaUWFJRU1tWC1tN3VyeHFwMm56dDh6eGQ4andQZlpYblpId0tSNmo0QkhfZWFybzR4Qm85MEJjRFE2cUN3MGRJeXprZw?oc=5"
-    },
-    {
-      "title": "國安基金來了？台股「驚奇V轉」翻紅站回3萬6 投顧董座解讀 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxOUVYxY1h5aU9yN2tjNVB3dU5CcjRNMFFTLWhtaGptZ05wZjY1VmNKYWp0bWpwN3FxQUp5VUN5UnFiZGpZNkFuZ01KUjVfWGxWUTVENFBUUnRFNGdSRWZ1b0E1d3BaWjVZaExyaE45ZkdZbTNpTnpXaDlfMktCcWhtdVNYb0pWdzNsN3R3SE5VVzFrS3NMbmlMdWE2d2g1Qmx2RFRKeU1Kd0ZGblVtalRmdHY1ZzNXZGx4RnktSlR2bUs4ZjdEYnU2UEtsNzQ5RnZfN0gyblI5UWp4b3RRQjl0NjZ4MHJaNW1LamhrRnlrVzdBTTdCamJWR3dkQjRTeWl1bTcxQUw5QXFuM1JqV1JZUlE5Wnpmdm9QS1N6Ri1Rbzg5a0xDb0VEcGpXWEhtS21GSGJaNmxqTmUzY052OFNYeEYwTHJqTGtpMVpsNlF4MVRFcHJTc011VE54eUFocHNoeTZEaTVqWDhQUUFwb3pMbDBwNm85dmlXTlBpUXVINDBtX0hwbVYwbmJEVUE?oc=5"
-    },
-    {
-      "title": "台指期結算日上沖下洗2099點！台股翻紅收復3萬6 股王股后亮燈領千金股上演逆轉秀｜Yahoo財經掃描 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxQSm1zWERqR2hibExVdzBWSFYzNkdNSmNCYXp1a05tbXhRYnNXbVFQeHdmWFBMWHRVSkFJX0ZlaTM4MEpBR2htRDllRkZkRGVIMklWUzlvYkJiOExiY2xoYTFrZXlXd3RpbkZuaGpUVzhFSXVGSmZ2VHIycjBWQXpzS0tqNEZZVHg2MEF6V0pVcl9Cczl5UFczakF3aUtHSTJEZDQ3NWxRQnFOZVdZSmpBLXhQaEd2UFZfbFppUEFEZ0Ztb1pad0lFalhjM1lkZGhzcTJTcnZsSjRsQndlSFhFSFBUX3VBSTZXa1JvVTlUNklWRGZqNkl2VmdRMmV0dUFZUVB0bjhlZmZaYmt2eHRDMTNWdk5UYXBRN1NKanc3MlBBb1UzelpZd2VzMDcxOU9QRWE4THlwUFFNenpaYXk5RE5XRW1LNkdyc2V5UExTb3RoNmNlcVo3T1ZFajhEX3NkYm9XQzN6VGdxOWs4eWRjWnJndG5xQzdoc2JaeEFoaXJ1LXBvS0RCd0hIZVNuQTJOQ3FQZmhZLWdZQXdIVE55R0Y1ZkZpQUxsSmg4UE9zMng5ZV9tQU5LRjhfeUcxdlRlVlJHNDVLSjk5RzNQRTViSmxPWTAxcDRrSHRYY0dydjV0MlNiODV1NW9rLW1aOXUyYXk0dG96SlVJQlRGam5XWFRHVGJKTjdZcUJXajZsQVM1eGtvVktXOGhqdzZhalVVVEd4OV96OFhhMlVfVG9oNi1GT3J0WjhJTGV0Wk9pMA?oc=5"
+      "title": "AI類股反彈！美股開盤三大指數全面走高 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSG5pOUcxTXdxUndIazZ0eXRadm9RSFMtVG9ublluRERJQ2hib253eFVfNU90M1hfQWc3UWJ3cHJKa0Z5anRacEt2UF9tV29wZ0IzTUE2TUVIcTgtYnN4UDBpbXdENk1iTWhNYWRCVGZ4d2UtdV9qalJ6Tm5FUmJnSjNqck5MWncyTzZscmRZVmdsc1hhQnNYRVExczFncjNsakFrYVFPNmdvRjZPcFBKakJ3MklDbmxPcjVqUTh0QkVYVmtxS3YxMHp6ZnpVSFdOWjI1Y19yMnBhUEVkTHZ1TXE5eUdZdm54dVpzZjB6ZEQwMnBad1BJYjlMVExOZVFfcUxZclRpT1RHWW5YSEJpZTB5cGVuelloZm5wNnROVQ?oc=5"
     }
   ]
 }
