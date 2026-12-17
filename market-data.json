@@ -1,115 +1,115 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/17 04:16",
+  "updated_tw": "12/17 09:30",
   "taiwan": {
     "2330": {
-      "price": 2020.0,
-      "change": -30.0,
-      "changePercent": -1.4634
+      "price": 2080.0,
+      "change": 60.0,
+      "changePercent": 2.9703
     },
     "2454": {
-      "price": 3510.0,
-      "change": 60.0,
-      "changePercent": 1.7391
+      "price": 3610.0,
+      "change": 100.0,
+      "changePercent": 2.849
     },
     "2317": {
-      "price": 212.0,
-      "change": 3.0,
-      "changePercent": 1.4354
+      "price": 214.5,
+      "change": 2.5,
+      "changePercent": 1.1792
     },
     "0050": {
-      "price": 86.5,
-      "change": -0.55,
-      "changePercent": -0.6318
+      "price": 88.65,
+      "change": 3.65,
+      "changePercent": 4.2941
     },
     "00878": {
-      "price": 27.23,
-      "change": -0.24,
-      "changePercent": -0.8737
+      "price": 27.62,
+      "change": 0.83,
+      "changePercent": 3.0982
     },
     "00919": {
-      "price": 24.82,
-      "change": -1.68,
-      "changePercent": -6.3396
+      "price": 25.14,
+      "change": -0.82,
+      "changePercent": -3.1587
     }
   },
   "us": {
     "NVDA": {
-      "price": 122.97,
-      "change": 3.75,
-      "changePercent": 3.1454
+      "price": 123.28,
+      "change": -0.34,
+      "changePercent": -0.275
     },
     "AAPL": {
-      "price": 326.89,
-      "change": -0.79,
-      "changePercent": -0.2411
+      "price": 326.57,
+      "change": -6.1,
+      "changePercent": -1.8337
     },
     "TSLA": {
-      "price": 367.5,
-      "change": 1.32,
-      "changePercent": 0.3605
+      "price": 363.56,
+      "change": 0.99,
+      "changePercent": 0.273
     },
     "QQQ": {
-      "price": 641.02,
-      "change": 14.49,
-      "changePercent": 2.3127
+      "price": 638.94,
+      "change": 7.14,
+      "changePercent": 1.1301
     },
     "SPY": {
-      "price": 698.02,
-      "change": 9.45,
-      "changePercent": 1.3724
+      "price": 696.15,
+      "change": -1.28,
+      "changePercent": -0.1835
     },
     "SCHD": {
-      "price": 33.208,
-      "change": 0.168,
-      "changePercent": 0.5085
+      "price": 33.17,
+      "change": -0.46,
+      "changePercent": -1.3678
     },
     "VOO": {
-      "price": 641.515,
-      "change": 8.495,
-      "changePercent": 1.342
+      "price": 639.83,
+      "change": -1.19,
+      "changePercent": -0.1856
     }
   },
   "crypto": {
     "BTC": {
-      "price": 43711.69,
-      "change": -522.7045,
-      "changePercent": -1.1817
+      "price": 44644.69,
+      "change": 410.2955,
+      "changePercent": 0.9275
     },
     "ETH": {
-      "price": 1352.25,
-      "change": -27.3351,
-      "changePercent": -1.9814
+      "price": 1379.77,
+      "change": 0.1849,
+      "changePercent": 0.0134
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.111,
-      "change": 0.0564,
-      "changePercent": 0.1706
+      "price": 33.061,
+      "change": -0.0429,
+      "changePercent": -0.1296
     },
     "JPYTWD": {
-      "price": 0.2019,
-      "change": -0.0024,
-      "changePercent": -1.1573
+      "price": 0.2017,
+      "change": -0.0029,
+      "changePercent": -1.4063
     },
     "EURTWD": {
-      "price": 35.357,
-      "change": -0.149,
-      "changePercent": -0.4198
+      "price": 35.324,
+      "change": -0.293,
+      "changePercent": -0.8227
     },
     "CNYTWD": {
-      "price": 4.9412,
+      "price": 4.9268,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3669.9,
-    "twd": 3907.0,
-    "tael": 146504.0,
-    "twdTotal": 121514.0,
-    "changePercent": -1.8245
+    "usd": 3678.4,
+    "twd": 3910.0,
+    "tael": 146621.0,
+    "twdTotal": 121612.0,
+    "changePercent": -1.5971
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "快訊／台積電ADR飆漲5.4%！美股四大指數開高、輝達強漲3.8% 台指期夜盤一度衝上37500點 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxONURCaDJZa1RQejZMY2dEVmFLZzJDUW5TTWVycmc5WXRIcnFJY3plM3hoSG85OXFCeUtWNXBhSjljZ2ZrZlpxT1FSY2hMVHhTMzItdklpaGd2X1RkbXBNazFTUk9XU2Nla1M3c0k5VmtlNThWWFpkWEJ6TTc0VUFGemQzYU5oS1otSVlSLW9wZ0k1ZExpalFSYXpiUEpUaFVsWjFYeXFYcVBrRW1lR3M2ZHNQN0Z2SzM4dndhNW02NTlvNXV4czQ2N3Ayai1qZGlqWVR2TjRXak82RktkVGtJSzR6dkx6V1Y2NUtSX1lJZGpFMVotVy1vMUtqY0RIOTN5bVVIZTJmck9HaUJjcUpnLXZXUVlxV0NoWFNTTFk2dDdLQzJEUXFWRFlfM096ckNlY2dXRW53MHVaTDRjdUp1LVpscl84bXc2Y0FNMA?oc=5"
+      "title": "美銀示警美股回檔風險 那斯達克恐自高點重挫三成 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQd0tjdjlxamdLeThjcjZ2cmljYmpxVFNjek8tXzExY2U1c2dnQ1RhV1cxWUFwdmYtTVpKMHVDMkg3MVZlakcyZFZpajBOMm96MEJ2UkZ3V2hZV21iNG1qLTVmU3VtNGhMMlFyRmNnVzhLRXNZS085QlRuemFtSWx4RmxzX2NhNmlaa0RxUFlnV0pHUkNpTENkOXZCaFloRElyQmwzdEVfUkNnYU5QNzJEaG8yM2M1SU43WGwzazU0MkVveWZlbjVXUnhuZUpkdGpMek9ya3NKYXpTMTg3UzdFVEVpclJCRWxhdEJNMWNmMnQ4N2tSaTlRUE1RVnNUZllMLWh0SEdtbm5rTkNGWDlrT0hhbWlpRDc1UUJjR2p6bG5IUlZlTmh6QXZhUFc4RVlRZUVOZlp0ZVpMZWd2YV9NWTZlNEwweW40bEowTXQ2c0JxaVA1T3RRMTJsRklxblloVVpRQw?oc=5"
     },
     {
-      "title": "美股今年等得到耶誕老公公行情？策略師：AI 和 Fed 顧慮太誇張 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlWVc4a05RU3hJVEdBOHV3c2pHVGlZTXNoUUtsNjZ5OFlPcGUzOFRwaHR2YkdXSkplcFRTVDVNN21XUmJHd0g3ZWlaV01PNmJ6by1STW1mVXFEOE1s0gFiQVVfeXFMUEkzYjU0d1NIVUZyUEpGZTE2V1dQcHRuZ2pfbkxwWFowMFlzWjRoWjNQRExybHJlX2ttVEJLZjJEZkhiRl84V2J6alM4MkxKaTZESFZzNElPQkF5V3lmVXBYc3c?oc=5"
+      "title": "美股收盤／川普願擴大對陸出口晶片 費半飆6% 美光大漲7.9% - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yMS0zN3ZXUHN5bWlDRWFHQUoxVDJvY0NabDJaekNPdXBKSHBUMDZzVFVVVTJueUdTUm5wYmx0clBGX3ZqckJXMGFTS0tFRGFY?oc=5"
     },
     {
-      "title": "快訊／美股開盤納指、費半大反彈 台指期夜盤攻破37K - 三立新聞",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxajg4WGxRUm1oc0lzSERTQ0cyUk9Kc3B4aW9wX1lKNF9mVGF1LThTQnVKNThCelhUekdQQi05UnBPYXBSMnlrbXJWOA?oc=5"
+      "title": "美股收盤》科技股反攻！費半大漲近6％ 台積電ADR漲逾5％ - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaG5xR3Y0c3gtTlZJTFptdC1OcnUxcXQtS0FmZEFDa0xFOFJvVFZuVUdpbktkdDVZUlBJUkdCTWhDZmU2b1lIN3BzWTVJZklhVDlIZlFXYnZGMUZUSnhR0gFkQVVfeXFMT0lYRUxGS2VEV0FHWGg3LWZuSC1vT3k3eGtoNWdSek9QVkkzdjRONWhrQTlEMU83aUZlOThrTE9VS1ZyMTl0LTdpZjBUMGFvamVzS0N3cmpmUXlUaGRBbXhlUkNnSg?oc=5"
     },
     {
-      "title": "【美股盤前1214】升息預期影響市場？聚焦本週美光財報｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNa2JTczB4RjMwRTltTnJ3YWg5SkZmbU80UURmMUliZmpQaW9TUVNQSGZkTzFRT1RtU19GQU5OaXRLZElhVGhHOTJYa0F2REhTR1hkUy1MbVB2VTNnWWp5VzFFaWNMTlJQSjNMX0Y3aVJNTDFhR1VtMXNmNC16cVVlVW9McEY2VGdYbmxQVzFfVFZUN1A4eVNVUzI4dWRYSkVCSFBPRWRHdFFFdkM3cFRjN3ZWR3paN0lZa0ROQXNDVVJkNFBmNkpGWXBOR0pnX3VsTXZfbjdaVmZEcW1UUG5IWmNNdUxTek0zRE9tdjM5U2xsVlBBcFdqa05iM0oxT0V3SlY1NGo2WHJ4bEtjQjliMHY5eVlHVEZIcG9EeVlYaEVhazhMaE4wNk9MMGFyREJrR2JpS3dHN2YyaWFHemI5N1FIUTRDdEg4Yk1tMG5yRHdEUmMtOFdfa2lKdXkwRy13THdPbGhNTlE0LXpEWmxWbkpDd3V0dlNWdkFudGNn?oc=5"
+      "title": "美股盤後｜美中將展開晶片合作+AI利多連發，費半引領美股四大指數｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQeGxVa1ZXRk9XX1prdU1EYmZ2blBBbDFLVzdtb1hQdk1EcXFTWXh3MU1HT1VMNkFfTWMyRmpHN21vM292eDNBb3A1MU5XQkl4cGYtSE02RG9iS3haSk1BWW1xQzFQZENvOW83NWlPOGZ4dDhoNHY4YUFhMnVmY2JXYm94MGdzZEF1YTBOQnZIZHcyYkgxaGlPUk16ejQxcTBGNjM5ZkNNczRxMy1IRW5ELVIyTFVwUjd1UnI0eS1yc1oyWEU4QXdfaTVhTXZNZUlpRTRpbHFTU1VqM1JlWGI3VGJfa2RKeFdrbE5DeWIxQklCejZkOHVRbFI1Z2hEQ1g3NjZEWFVGaWxOMlZFTllvOEUxVzVwZ1p5bzhRMF9SZHVKM0FZektZNUhqeVNkd2tFa25kUkZqdjJQTGVRX0VtNWw2Y2JnQVNMU05IbEstOTVxcS1FNWpvOVpsMnBjR3VlOHRjbUp5dmQzR0dIMURRWHo5cHhmczhBeDVuYk43M096NWxXSkg2clRkeFl6cGFZYVFoYlFuSXg5MGNFOXlpSDRQbUstN00yNV93OXRfdERjcTh6YVhRaWdpbHhGb1lRbTJhejVCcVh5S2hzY0Nr?oc=5"
     },
     {
-      "title": "美股四大指數全倒！投資人陷兩難：撿便宜還是繼續等？ 網友曝「美元放這」先賺一波 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxPUUxCOXZfWnhOUk1aeE0xdjB3Z0loSlg0clZHOGdGRjEtc0Y1VmtjaWZiTE1oUDJyeWI1bUotS1RFbjVvMktEckdMVVJtREpfcVlQbm51V1lTbU9FNWNYTmhyRzloT2JXNFNWQVIyX0JsRG51ei1YdElQSEduZk5TRmhudG9YZHp0V3RhaEgtRy1rMlNXdm9HbGRBQXB2Zk9HRHhsSkpoWGhiRHdkYnNUTkhqdmVSeGZHZGVlYVJtakQtd3lmZUtNXzRqQnZXQ3QwMl8tUVhCT19ETzlIZVNHc1lNV2hPVVJPUERITDgzTXc4NkEwUy1QY3RULUtJVWlUWnRCSG9IMlNCOUhEWml4TmN1R3VJYUFNNjJGYkRheTRnbTROVWJCdWoxb05ZdTZBZDMyVnJlNkdnQ0trQkVXekp1TXcxQl9QUGxKVWRnVHlfcENrdGEzRGpjTnVBT0U0MFZKWWNqMU1KanFlRnZzemhyakNabzg2N1BpbERLckd3REdudFJMWGdBMXdlMVJNcDZOdzlhRFhUN0RIaHY0S09JSG5mWUxubHN4YVp3ZVh2NkF6YWlHUlZtaFY?oc=5"
+      "title": "〈美股盤後〉AI股回神！費半飆近6% 台積ADR漲超5% 美光、SanDisk齊噴 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kMjdpaEZqV0Z0d2Noc2l3NWh2ckJ5UEVZSUFsZEhOQkNyX2ZSX3hUQ0hxWDQzR2huNlhERlNHUFF2T3NZUi1Zd3JrU05KWmM?oc=5"
     },
     {
-      "title": "AI讓美股變了！30年罕見分化再現 上一次是網路泡沫時期 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPWDNTVk5WSUQ5S0NrcVNMNWRKbTNIajdkdkZpOW1vQmVGMHZOSnNRTDlnUFhWR096OEhVcUtWNGJLVjJzRFpYVXdKUzg3WnBIbEJEVzJUbzJGeE5iVDVaLTVtTF9NcHMxYk14MDZfd2J6aGc4ZndJSG5sS3VwNHotZHFlTFZZdC15QTlOemI4SlEzeU1JRHk0Rnl4RFJXS1JMeGRFVnlCU0ZIOHRFbDJHd3RfdWJNZGlfdml3bzFhY3ZqQTR4ck8xN3lLVWsxaExzckM1UmxjZnpQOG5aSFlPVnZ1b01nWkpRemwwYTdpT1dhS0dNbXdSUHZiZXRTSVZ4b3I1c25jaDFsdXVXVlVIRlFyb1AtQ0lldHhpOHl3ZmZkVmVPeTVXLVJjNFo5WVJMdFZ2a2NLdUJ0YzhYR3ZvVGdIUkU1T0c0Vk1xVDRnZVNuM2RhVk5ZY3MwbzAwekdH?oc=5"
+      "title": "輝達反彈領軍半導體齊揚 美股週三開盤科技獨秀道瓊走跌 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxORk1jTkpZU00wRXZ0Wnp2MW9Nb3dSdGRFaFBTWW1ESllmSWdhc09iZ1I0eTJ6SGVSeHJQeTVoLUpxMnp4ZFhTd1BMY3RnNG9rRDVudzBrU0haNndrQy1vQzBDR1NSVmU4bzZaUXRXZ0tXVkJUVkoyWGhyODhPNEpVMDdPSTByc1VHdUp3RjN1M1luMHV0WTRocXFscXBCMDFEMldUcHltTXRDX1V6Mm5fM0thNGQzQWN0elB2UUxFaldmSVZOMkdZV0I5Z3NqQWRlQ21zR0xhbkY2eHVLRm9odDBIcm1oWUp6UzMtNXNkVmpCSzJNaC1DbVFLYTBYZ0hzSmR2amlrWEY3b19fcFEzRTgzV3lGNl8wWXJJZmJ3SmUzTTlYQU5JeU4xSU54bXE2YVZ6QUtCc292VWtfRTdKQWZOb1VERWhKSkJNNmdHRFF0V1JybnRXS2RVZG1rTF9qZEhDMkxCTm1HQkM3Z0ZuVEcwQ1ZJbUNzQ2ZweUhKTnNNTkhjQ3czdw?oc=5"
     },
     {
-      "title": "美股週二早盤反彈 甲骨文飆漲近9%領軍科技股 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNWFVKVnFQa0lTVUNHVTNZNTZ1d1c1TzJIejBfdFExclhRWWNsekJFRWVTdzNyX0MtMWI1bGxhWlh4UEFZYUxPOFNSejdQS01tZmxWZmNSbHhZejdjTHEyY04xWVJQdlBWQmRmcjQ5N3RsOGN4ZTd6NlpVb3dBV3Z0bnVCUjlYczdHbE9lMFJSc3ZCUkVtQmdiYk1zNk1Hbmo1bHpfdmROQXpLRkVjREplN2dkOE1pRnpINGI0OElHRHk5VHpvY1Z5QVgyQ2s2aE5KMWxpXzQ5eDNZOW1uSlhRWDl3c1lTZXc5cTlKeUNhNEphUTE1S2pCdHhUVElTRmE0NDlyRHN4SVFoamZRZi1UUTRSd0RFdlRQUWF5YllhZEZyXzJDZUJYNFlwV3QtNldvMURkZElpd09CSGVTclhMcE9CRQ?oc=5"
+      "title": "台股肯定不健康！前大摩分析師王安亞警告：傾全國之力給一家公司，台積電赴美恐成最大風險？ 《雅筑會客室》EP76｜王安亞、張雅筑｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi7wVBVV95cUxNbWpKb0tFVFl6TnUyNWNvWTRiR0MxS2JndGFUZmNJNmg4bE1FeFkyVTgxejg2ek9JQVhUQ3IxYW1rSkNzRnU5WTFUVTY5NGdiMlllendkbTBnX0E4cFJlQ0FhSzN2NE02a0RURUFpRS1HZ3RiRVkwekVVVWhPcVpzQ0xYbWNucDhSb3RNaWlUUFdSOEFOUGZZSTZxMlo1dDV3X3dqTmtZTTdLOTFSYVFRcmZYaGh4NDFrRVRCV3g2WlUtNlNJcGI0RXhGRjNmalJaRDhhTnF6cHJzZzRwNE8waU1fazk2YnREYUp2RHk3dUNVWjRvSENsbnEwanNzQllZT3B5SnlBMDJpamhKaVM0RG5uUEgzWmhndmpHWGkzR3N1NW1WOWlOYVVCMTNuOGY2d0VHY2xQckVhc1NvbEM2cHpGLUtmMXhpV0xSN0t3TnlzNEFTUHN1X0U2Q3E1MkN3R282NDhSX2VGLW1WVXI5SzhYTk1vRjhFNl9vZ3BnQ3VVSFpJLWk2RWdPZUxqOWhsQkZSeHNFeXU0TWFqSXdJcEEtSkM1bHFHeHdndXFTV3lxSTRoNWlvVmNTU0I4M1hienRnMDZIRHN1ZTlNTnVBQ1NqNWdWM1pXbGJxQ2ZHekcxemo3Uk9LOC0wYnNNdzBXeU1RRU45Mi1FemM5Xy0ydG9lZnRwTElmaUNlWk1WLXRCYzhVNzFiNHU2ZEMwR3pNMVZLTS1FZGNEWGwzaGdCbVBoSHp2VW50Z3lwUnVnR2I5SmlEZVJxWjVnSlZoYmxHbGVzZHpWTm9JeVYxQ0U1YjdUN3pZTEs0RTJrWUh3bUVIZ3NsOXhycUdVQndDVFlLZ2NFa1AwblBYVUNRcEp2a056c1ZERE9aX3l4V1NZYnFYdXkwU1RlUlBVaWRxaGN3d1poQ2VEZ1FPN1FmXy1oMEJ3enJOMFA1VmRUMEg0b3JuMGJwTTVvZ2lvMFhkZjlHbXNZNnZ3VDhmY0pQdENV?oc=5"
     },
     {
-      "title": "AI類股反彈！美股開盤三大指數全面走高 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSG5pOUcxTXdxUndIazZ0eXRadm9RSFMtVG9ublluRERJQ2hib253eFVfNU90M1hfQWc3UWJ3cHJKa0Z5anRacEt2UF9tV29wZ0IzTUE2TUVIcTgtYnN4UDBpbXdENk1iTWhNYWRCVGZ4d2UtdV9qalJ6Tm5FUmJnSjNqck5MWncyTzZscmRZVmdsc1hhQnNYRVExczFncjNsakFrYVFPNmdvRjZPcFBKakJ3MklDbmxPcjVqUTh0QkVYVmtxS3YxMHp6ZnpVSFdOWjI1Y19yMnBhUEVkTHZ1TXE5eUdZdm54dVpzZjB6ZEQwMnBad1BJYjlMVExOZVFfcUxZclRpT1RHWW5YSEJpZTB5cGVuelloZm5wNnROVQ?oc=5"
+      "title": "12月17日 五件財經大事搶先看 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0cVV2dHVaT3BPenN6cHRKNHYzb3NwQmxwRkhEclo1LTBFbHNDR29fN1puSGhWUlVMRHV2OWNoaXA3T3RBbi1OYk43cTFIam1FMU9iVGRGc3FJQdIBX0FVX3lxTE1Bc2VZSkg4b0JHQmR4X3FIWUp6UGFTbDZ0MmcwSlEyOVR4bXR3T2d2cmIxLU03SXh3OXl6ZF85QVdwYjdhZHcxaU9VZVQzcExrUThwNWh2eGpiUFhMSS1B?oc=5"
     }
   ]
 }
