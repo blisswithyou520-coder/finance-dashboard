@@ -1,21 +1,21 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/18 03:30",
+  "updated_tw": "12/18 07:04",
   "taiwan": {
     "2330": {
       "price": 2090.0,
-      "change": 90.0,
-      "changePercent": 4.5
+      "change": 70.0,
+      "changePercent": 3.4653
     },
     "2454": {
       "price": 3610.0,
-      "change": 255.0,
-      "changePercent": 7.6006
+      "change": 100.0,
+      "changePercent": 2.849
     },
     "2317": {
       "price": 216.0,
-      "change": 10.0,
-      "changePercent": 4.8544
+      "change": 4.0,
+      "changePercent": 1.8868
     },
     "0050": {
       "price": 89.95,
@@ -35,58 +35,58 @@
   },
   "us": {
     "NVDA": {
-      "price": 137.654,
-      "change": 14.374,
-      "changePercent": 11.6596
+      "price": 137.77,
+      "change": 14.49,
+      "changePercent": 11.7537
     },
     "AAPL": {
-      "price": 328.695,
-      "change": 2.125,
-      "changePercent": 0.6507
+      "price": 328.73,
+      "change": 2.16,
+      "changePercent": 0.6614
     },
     "TSLA": {
-      "price": 373.04,
-      "change": 9.48,
-      "changePercent": 2.6075
+      "price": 376.03,
+      "change": 12.47,
+      "changePercent": 3.43
     },
     "QQQ": {
-      "price": 663.64,
-      "change": 24.7,
-      "changePercent": 3.8658
+      "price": 667.39,
+      "change": 28.45,
+      "changePercent": 4.4527
     },
     "SPY": {
-      "price": 716.29,
-      "change": 20.14,
-      "changePercent": 2.8931
+      "price": 719.14,
+      "change": 22.99,
+      "changePercent": 3.3024
     },
     "SCHD": {
-      "price": 33.577,
-      "change": 0.407,
-      "changePercent": 1.227
+      "price": 33.69,
+      "change": 0.52,
+      "changePercent": 1.5677
     },
     "VOO": {
-      "price": 658.4,
-      "change": 18.57,
-      "changePercent": 2.9023
+      "price": 660.95,
+      "change": 21.12,
+      "changePercent": 3.3009
     }
   },
   "crypto": {
     "BTC": {
-      "price": 45911.13,
-      "change": 1922.5909,
-      "changePercent": 4.3707
+      "price": 45495.9,
+      "change": 1507.3609,
+      "changePercent": 3.4267
     },
     "ETH": {
-      "price": 1483.07,
-      "change": 124.2306,
-      "changePercent": 9.1424
+      "price": 1465.2,
+      "change": 106.3606,
+      "changePercent": 7.8273
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.1,
-      "change": -0.0039,
-      "changePercent": -0.0118
+      "price": 33.104,
+      "change": 0.0001,
+      "changePercent": 0.0003
     },
     "JPYTWD": {
       "price": 0.2028,
@@ -94,22 +94,22 @@
       "changePercent": -0.8686
     },
     "EURTWD": {
-      "price": 35.519,
-      "change": -0.098,
-      "changePercent": -0.2753
+      "price": 35.554,
+      "change": -0.063,
+      "changePercent": -0.177
     },
     "CNYTWD": {
-      "price": 4.938,
+      "price": 4.9396,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3729.1,
-    "twd": 3968.0,
-    "tael": 148818.0,
-    "twdTotal": 123433.0,
-    "changePercent": 2.4816
+    "usd": 3714.2,
+    "twd": 3953.0,
+    "tael": 148241.0,
+    "twdTotal": 122955.0,
+    "changePercent": 2.0721
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "【美股盤前1217】費半大漲！美光傳出好消息？｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOQVFkT3QwbDlkeU1ZWUU3VnZGSWxzTk5xaWk1RldJaWNyNTlCU0VabHBQa2s5QUdiUlFaWGN4YTI5Szg3a2NLNVE3X0tqeVR6cHBTem9mNlhDTnV5YU1OZXFHVnZBd0NjSnN0X2VMT3VVaVRKbUlpczJMQ1JwcV9GSFRJWEVtam1aSWpydUw3YUJsbmFkcWQta1Z5T1dqaUpMWlV0eGdLekJUcWw5SF9oYkRJaWFRVHJiRmNZcUtYaElmUk45bWhiejF0V3ZfTGxBUk5LLTRFclFINDQ1VDBvcGNCLVBSQXVxdk52TjlBVVJCU3dtcEExX2RPbnRjR19wSXhFWU5pWERjSlhVTC1XT0FRVk4yQTVCWlJ0SjM2clBGNktxQ25Ca1VLTHRQTFVqb2Y5MXdZcTYxSzRKY2hTaFJsYw?oc=5"
+      "title": "美股連二揚！輝達飆近12％領軍半導體強彈 費半重返萬點、道瓊大漲逾千點 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNT0VCVjNXYkNBU3VoRDBsYVU2VmpGaHZZbVBhSFZMQk5ERjQ2NmpsVXBGa2R0TWM2X3EyLXJXOTNlRG11aW9GLVh6Smw2ZlpjT3ZFcWgwZF92akxyOC1LNnZRZnUxeTZWVndmQzdHdUZLbDNDQ1ktNVlTNHZCZEVJdDhqZFJxTEhiVDJoTl9kNzVDU3RHNUp3QkxrZkJ5bkUtZS1GQlZuNUl4UjZQc2FuZ0xBMFBqMW51R0dDamU5N3NZMWt5VU44UldyUkZrNFVvUU5rVnZRWmV2UDFudlRXbEpiVThqczZiTHU3V3cyUUwtSlJDZDJvb09lbFpsQVFDcGtZOFhwUmVDMWNFN2JSajZDZjlmY0JiUG5mQUY4WVpvaER4WWEzakVyUndDYUJjTmE2aDFPam1QbWV3YmttVklIVXh0NjlBdG9OMXZrSDV1YzR5T3BzUDdPdjlJZ09zbHVOMjFfalg4WlZEaTZtQUk5UzlFY0c2WHM4UFZraUxWeDdwUHI4UTJaUWwyUk5kamZwNWhKRW15eTVKUVN1V191c20xeURPdVJrR1poa3hzMnZkMGZfZGRfYTVqWk0?oc=5"
     },
     {
-      "title": "美股早盤／美光財報盤後開獎！美股四指齊揚「費半噴5%」 輝達強彈8%、夜盤同步收復3萬9 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQVk5iY0IzLUpZWTF4UVNXT2ozci02a1pqckVzM0V6enlzT2RsLXB0V09Tb2lFR29kYzNicFNPeTNyb0x6NDFKN3pRNWtXYlNRZ3RvZlJPYkE5c2R2NkZOVGFJalhnRDc5YjlqR3ppN0czQkcxbTJJUWQ3aldFN0tMaHN4d1dxVUpqWkpsM2ZUZ2M2NWdRY3hkSnhfa1hYemJFWkZsNmZXYnZuRDRhQWdCZXhlZnYzSHBNQ0wxQ1k1MkFLTDhXVWtFblVMX1p3VUpkUGZDTktYbzkyN0RBWE9hNThMVFJCOW9SZzNjWHRjenJsZFVURUZVS2RtVS00eHFwMnFPUXRWRkpabTBTbWE3MjBiT3lpb1ZNeEthelY2ZFRLVVFXdGdqbXotR3lNODluXzdCRFU4MkFlY2xqMmJtVDN3THZ5VnBkQzZEcG15N0w0bFRGemdGM2pWYkpzUEdpajI5TkFBandEeV84bmF5NHo2SU9vYzh4elZ2VU9qMUN3TEpHRVhHV0NYb21NZDA?oc=5"
+      "title": "【美股盤前1217】費半大漲！美光傳出好消息？｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOQVFkT3QwbDlkeU1ZWUU3VnZGSWxzTk5xaWk1RldJaWNyNTlCU0VabHBQa2s5QUdiUlFaWGN4YTI5Szg3a2NLNVE3X0tqeVR6cHBTem9mNlhDTnV5YU1OZXFHVnZBd0NjSnN0X2VMT3VVaVRKbUlpczJMQ1JwcV9GSFRJWEVtam1aSWpydUw3YUJsbmFkcWQta1Z5T1dqaUpMWlV0eGdLekJUcWw5SF9oYkRJaWFRVHJiRmNZcUtYaElmUk45bWhiejF0V3ZfTGxBUk5LLTRFclFINDQ1VDBvcGNCLVBSQXVxdk52TjlBVVJCU3dtcEExX2RPbnRjR19wSXhFWU5pWERjSlhVTC1XT0FRVk4yQTVCWlJ0SjM2clBGNktxQ25Ca1VLTHRQTFVqb2Y5MXdZcTYxSzRKY2hTaFJsYw?oc=5"
     },
     {
       "title": "美股早盤／晶片股帶領大盤勁揚 輝達漲逾8% - 經濟日報",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Xb3VNQnNvYzUwLTdRRHBKQnhHVnZ3d0lVRVlHMlRkd0FGV1ZLOVdVM3NxN3lxRUo2cVVHbTNXRVNtOThmWTVPOGJTcXJpQWgwWUROdnNMcUpDUjQx0gFiQVVfeXFMUHkzdDdFUGxNWHVBYm5rZGF4YlpYemxnd2tGTmJkR1IyZUJmbUhWTTdqNkVSQm94TTRKZnozX2FVeGR2STZhbnZVeEhZalVNUUxBa1Y0M0IydlhKQ3ctSDJQTGc?oc=5"
     },
     {
+      "title": "美股延續反彈走勢　道瓊漲逾千點、那指收高4.1% - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yRHROUVEtNjRhN09JVFhwY0RtTS1kMmdfSms2TEliV1FiQUR0QmJFcU4xNjRxV3MtYVNRRU5GR0lOX3ZtTjZVTzJuNGFZYVhjd0g0bzVIV0VRMUg3RWNZ0gFkQVVfeXFMTzJ0clNLd001ckY3R1ZJVGFKYlVLZGtmQ3VVem5HazBSa1VQQ05iOW9aVXNUbXlqX0F3S1ctMmJPUXRuWlJtOVktWVBQbGE0RUtzR0l1SVhmNnBUdWotTlZib2JmbA?oc=5"
+    },
+    {
+      "title": "美股收盘光模块/高速互联、Neocloud集体大涨，BitMine涨超17% - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lUTNoR3Fjbjg5dWlVX1ZUUGNuNnQybTA3M2JyRVdPV25sSDZ2cE9UUTJ4emxLaVdqUHE2a0twM0F3a0NlLU1ta21JUl9oQUtjQ3lNQTl2V1ZhNlJIb3pZUnR6ZTBLUQ?oc=5"
+    },
+    {
+      "title": "美股收盤／輝達大漲約12% 那斯達克勁揚4.16% - 優分析 UAnalyze",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zRlN3aU1LRmFlOWxzZlNOMVgtdDZrbi1WZnVXbGRkWnFNTUtvZEZuTmtBRTJxMzZfRHJfTENiRnpIOHhucjdMaDlrdXBRY25IZlRGQXJ3?oc=5"
+    },
+    {
       "title": "快訊／美股開盤噴發！輝達大漲逾7％　費半飆近5％ - ETtoday財經雲",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LeFplT0xyekRSS1I2YmVMVzZhWGpjNDdRTUtvbjg2VllOdkQ5Ujh1RzFNSG00OUh3Ym0yc1VrQWdvZG84SmF4YnRLNnlrUngxSWfSAVBBVV95cUxNaXJfVElNV2NHaDdhbGtxcU9YNm13SXhVNmdRd2xVOFM5WHduc1hQNnY1S0NMa3MtVVVvWk9Qa0lXVVI4VE0xY3JqSUFlMF9KUQ?oc=5"
     },
     {
-      "title": "多隻美股下跌，DAMD下跌27%、NVD下跌26% - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BRy1PbEtlbkVOOU82SUk5VEQtdktsaV9DZHNnWG1Jc1FRX1FkZjh4b1NZd0hRc3BfS0hyeTdhLWtIajJ5a1hiOUZfWlNHeE0?oc=5"
-    },
-    {
-      "title": "芯片漲勢延續助推美股高開，靜待盧特尼克就英偉達作證 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IMmpZTEd4UVJBY2d1WDJ1R2plTzZRczNYZk1vZENRd0FkZFZpaDFQWHFNOE9PbGxsRW9BQ1V5RGtvQUZqOGRTU2dtdmRpNFZUSHF5bERXaG52b01Bd2JVRlpvUXZmaU9aYnRiOWc3bk85SUw3Wk5z?oc=5"
-    },
-    {
-      "title": "美股聖誕前恐迎終極拋售 專家示警本益比過高尚未觸底 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOTEdoVWhDYzBiYTVjTFctQ1FPNVBGVVBJb1p0NHpBMWs0aWtKTVozS3lhZFpnbVprWmtkZzdSOU4wMmNNMjVlOWxPejJ2eUhtZm5tc2N1MkVEUWNrZTQ1blV3NWZjdE5rd3FIY2dYOGI5OHUwbUp3Mi1oYkZPeWxIRmlYYXlVV3VkSzJUd1pUWTJRZHM0QTFGdnNTc1FVaTJSNHlDbUViYTJHUUk0b29DZXBrZ19JNGhPak1xSEV3SjJ0MkZCRTdrQ29nNjFPT0RTaElsTFJkUnpwYzBHVDdXai1JUGFVQVdVXzU5dnFXWFNpbGRvOU56YUdXWUZibHNNMy1ieElibDYybHEzMjYzWFA0cHMzS2lQdmU0c3IzZHNYMk1sN2NFV0U2NGlTYjN1ejFZcWhrNGtnNXlNNFppamhEamhYQlEwMTBYT3Y4SlJsdnlkUElmMV9OX1J3enZ2S2dqSEQwNnhFN1pyQXE2M0daUnAydTcydFBVbA?oc=5"
-    },
-    {
-      "title": "美股盤後｜美中將展開晶片合作+AI利多連發，費半引領美股四大指數｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQeGxVa1ZXRk9XX1prdU1EYmZ2blBBbDFLVzdtb1hQdk1EcXFTWXh3MU1HT1VMNkFfTWMyRmpHN21vM292eDNBb3A1MU5XQkl4cGYtSE02RG9iS3haSk1BWW1xQzFQZENvOW83NWlPOGZ4dDhoNHY4YUFhMnVmY2JXYm94MGdzZEF1YTBOQnZIZHcyYkgxaGlPUk16ejQxcTBGNjM5ZkNNczRxMy1IRW5ELVIyTFVwUjd1UnI0eS1yc1oyWEU4QXdfaTVhTXZNZUlpRTRpbHFTU1VqM1JlWGI3VGJfa2RKeFdrbE5DeWIxQklCejZkOHVRbFI1Z2hEQ1g3NjZEWFVGaWxOMlZFTllvOEUxVzVwZ1p5bzhRMF9SZHVKM0FZektZNUhqeVNkd2tFa25kUkZqdjJQTGVRX0VtNWw2Y2JnQVNMU05IbEstOTVxcS1FNWpvOVpsMnBjR3VlOHRjbUp5dmQzR0dIMURRWHo5cHhmczhBeDVuYk43M096NWxXSkg2clRkeFl6cGFZYVFoYlFuSXg5MGNFOXlpSDRQbUstN00yNV93OXRfdERjcTh6YVhRaWdpbHhGb1lRbTJhejVCcVh5S2hzY0Nr?oc=5"
+      "title": "〈美股盤後〉輝達飆近12%！費半大漲8%那指強彈4% 科技股領軍反彈 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xU3pYM192Ui1LdEYzS1RNcGdqaWU5OVRxdFFDUEdJRDc3OHlyRXdHRU5xQTJjS2dmek1zUmlDU1BYVWxzZ29VVl93dlRXTk0?oc=5"
     }
   ]
 }
