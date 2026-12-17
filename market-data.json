@@ -1,11 +1,11 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/17 09:30",
+  "updated_tw": "12/17 15:46",
   "taiwan": {
     "2330": {
-      "price": 2080.0,
-      "change": 60.0,
-      "changePercent": 2.9703
+      "price": 2090.0,
+      "change": 70.0,
+      "changePercent": 3.4653
     },
     "2454": {
       "price": 3610.0,
@@ -13,140 +13,107 @@
       "changePercent": 2.849
     },
     "2317": {
-      "price": 214.5,
-      "change": 2.5,
-      "changePercent": 1.1792
+      "price": 216.0,
+      "change": 4.0,
+      "changePercent": 1.8868
     },
     "0050": {
-      "price": 88.65,
-      "change": 3.65,
-      "changePercent": 4.2941
+      "price": 89.95,
+      "change": 4.95,
+      "changePercent": 5.8235
     },
     "00878": {
-      "price": 27.62,
-      "change": 0.83,
-      "changePercent": 3.0982
+      "price": 27.73,
+      "change": 0.94,
+      "changePercent": 3.5088
     },
     "00919": {
-      "price": 25.14,
-      "change": -0.82,
-      "changePercent": -3.1587
+      "price": 25.57,
+      "change": -0.39,
+      "changePercent": -1.5023
     }
   },
   "us": {
     "NVDA": {
       "price": 123.28,
-      "change": -0.34,
-      "changePercent": -0.275
+      "change": 4.06,
+      "changePercent": 3.4055
     },
     "AAPL": {
       "price": 326.57,
-      "change": -6.1,
-      "changePercent": -1.8337
+      "change": -1.11,
+      "changePercent": -0.3387
     },
     "TSLA": {
       "price": 363.56,
-      "change": 0.99,
-      "changePercent": 0.273
+      "change": -2.62,
+      "changePercent": -0.7155
     },
     "QQQ": {
       "price": 638.94,
-      "change": 7.14,
-      "changePercent": 1.1301
+      "change": 12.41,
+      "changePercent": 1.9807
     },
     "SPY": {
       "price": 696.15,
-      "change": -1.28,
-      "changePercent": -0.1835
+      "change": 7.58,
+      "changePercent": 1.1008
     },
     "SCHD": {
       "price": 33.17,
-      "change": -0.46,
-      "changePercent": -1.3678
+      "change": 0.13,
+      "changePercent": 0.3935
     },
     "VOO": {
       "price": 639.83,
-      "change": -1.19,
-      "changePercent": -0.1856
+      "change": 6.81,
+      "changePercent": 1.0758
     }
   },
   "crypto": {
     "BTC": {
-      "price": 44644.69,
-      "change": 410.2955,
-      "changePercent": 0.9275
+      "price": 45212.13,
+      "change": 1223.5909,
+      "changePercent": 2.7816
     },
     "ETH": {
-      "price": 1379.77,
-      "change": 0.1849,
-      "changePercent": 0.0134
+      "price": 1407.96,
+      "change": 49.1206,
+      "changePercent": 3.6149
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.061,
-      "change": -0.0429,
-      "changePercent": -0.1296
+      "price": 33.08,
+      "change": -0.0239,
+      "changePercent": -0.0722
     },
     "JPYTWD": {
-      "price": 0.2017,
-      "change": -0.0029,
-      "changePercent": -1.4063
+      "price": 0.2019,
+      "change": -0.0027,
+      "changePercent": -1.3086
     },
     "EURTWD": {
-      "price": 35.324,
-      "change": -0.293,
-      "changePercent": -0.8227
+      "price": 35.368,
+      "change": -0.249,
+      "changePercent": -0.6992
     },
     "CNYTWD": {
-      "price": 4.9268,
+      "price": 4.9338,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3678.4,
-    "twd": 3910.0,
-    "tael": 146621.0,
-    "twdTotal": 121612.0,
-    "changePercent": -1.5971
+    "usd": 3702.9,
+    "twd": 3938.0,
+    "tael": 147683.0,
+    "twdTotal": 122492.0,
+    "changePercent": 1.7616
   },
   "fed": {
     "rate": "請依最新官方公告",
     "direction": "觀望"
   },
-  "news": [
-    {
-      "title": "美銀示警美股回檔風險 那斯達克恐自高點重挫三成 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQd0tjdjlxamdLeThjcjZ2cmljYmpxVFNjek8tXzExY2U1c2dnQ1RhV1cxWUFwdmYtTVpKMHVDMkg3MVZlakcyZFZpajBOMm96MEJ2UkZ3V2hZV21iNG1qLTVmU3VtNGhMMlFyRmNnVzhLRXNZS085QlRuemFtSWx4RmxzX2NhNmlaa0RxUFlnV0pHUkNpTENkOXZCaFloRElyQmwzdEVfUkNnYU5QNzJEaG8yM2M1SU43WGwzazU0MkVveWZlbjVXUnhuZUpkdGpMek9ya3NKYXpTMTg3UzdFVEVpclJCRWxhdEJNMWNmMnQ4N2tSaTlRUE1RVnNUZllMLWh0SEdtbm5rTkNGWDlrT0hhbWlpRDc1UUJjR2p6bG5IUlZlTmh6QXZhUFc4RVlRZUVOZlp0ZVpMZWd2YV9NWTZlNEwweW40bEowTXQ2c0JxaVA1T3RRMTJsRklxblloVVpRQw?oc=5"
-    },
-    {
-      "title": "美股收盤／川普願擴大對陸出口晶片 費半飆6% 美光大漲7.9% - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yMS0zN3ZXUHN5bWlDRWFHQUoxVDJvY0NabDJaekNPdXBKSHBUMDZzVFVVVTJueUdTUm5wYmx0clBGX3ZqckJXMGFTS0tFRGFY?oc=5"
-    },
-    {
-      "title": "美股收盤》科技股反攻！費半大漲近6％ 台積電ADR漲逾5％ - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaG5xR3Y0c3gtTlZJTFptdC1OcnUxcXQtS0FmZEFDa0xFOFJvVFZuVUdpbktkdDVZUlBJUkdCTWhDZmU2b1lIN3BzWTVJZklhVDlIZlFXYnZGMUZUSnhR0gFkQVVfeXFMT0lYRUxGS2VEV0FHWGg3LWZuSC1vT3k3eGtoNWdSek9QVkkzdjRONWhrQTlEMU83aUZlOThrTE9VS1ZyMTl0LTdpZjBUMGFvamVzS0N3cmpmUXlUaGRBbXhlUkNnSg?oc=5"
-    },
-    {
-      "title": "美股盤後｜美中將展開晶片合作+AI利多連發，費半引領美股四大指數｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQeGxVa1ZXRk9XX1prdU1EYmZ2blBBbDFLVzdtb1hQdk1EcXFTWXh3MU1HT1VMNkFfTWMyRmpHN21vM292eDNBb3A1MU5XQkl4cGYtSE02RG9iS3haSk1BWW1xQzFQZENvOW83NWlPOGZ4dDhoNHY4YUFhMnVmY2JXYm94MGdzZEF1YTBOQnZIZHcyYkgxaGlPUk16ejQxcTBGNjM5ZkNNczRxMy1IRW5ELVIyTFVwUjd1UnI0eS1yc1oyWEU4QXdfaTVhTXZNZUlpRTRpbHFTU1VqM1JlWGI3VGJfa2RKeFdrbE5DeWIxQklCejZkOHVRbFI1Z2hEQ1g3NjZEWFVGaWxOMlZFTllvOEUxVzVwZ1p5bzhRMF9SZHVKM0FZektZNUhqeVNkd2tFa25kUkZqdjJQTGVRX0VtNWw2Y2JnQVNMU05IbEstOTVxcS1FNWpvOVpsMnBjR3VlOHRjbUp5dmQzR0dIMURRWHo5cHhmczhBeDVuYk43M096NWxXSkg2clRkeFl6cGFZYVFoYlFuSXg5MGNFOXlpSDRQbUstN00yNV93OXRfdERjcTh6YVhRaWdpbHhGb1lRbTJhejVCcVh5S2hzY0Nr?oc=5"
-    },
-    {
-      "title": "〈美股盤後〉AI股回神！費半飆近6% 台積ADR漲超5% 美光、SanDisk齊噴 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kMjdpaEZqV0Z0d2Noc2l3NWh2ckJ5UEVZSUFsZEhOQkNyX2ZSX3hUQ0hxWDQzR2huNlhERlNHUFF2T3NZUi1Zd3JrU05KWmM?oc=5"
-    },
-    {
-      "title": "輝達反彈領軍半導體齊揚 美股週三開盤科技獨秀道瓊走跌 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxORk1jTkpZU00wRXZ0Wnp2MW9Nb3dSdGRFaFBTWW1ESllmSWdhc09iZ1I0eTJ6SGVSeHJQeTVoLUpxMnp4ZFhTd1BMY3RnNG9rRDVudzBrU0haNndrQy1vQzBDR1NSVmU4bzZaUXRXZ0tXVkJUVkoyWGhyODhPNEpVMDdPSTByc1VHdUp3RjN1M1luMHV0WTRocXFscXBCMDFEMldUcHltTXRDX1V6Mm5fM0thNGQzQWN0elB2UUxFaldmSVZOMkdZV0I5Z3NqQWRlQ21zR0xhbkY2eHVLRm9odDBIcm1oWUp6UzMtNXNkVmpCSzJNaC1DbVFLYTBYZ0hzSmR2amlrWEY3b19fcFEzRTgzV3lGNl8wWXJJZmJ3SmUzTTlYQU5JeU4xSU54bXE2YVZ6QUtCc292VWtfRTdKQWZOb1VERWhKSkJNNmdHRFF0V1JybnRXS2RVZG1rTF9qZEhDMkxCTm1HQkM3Z0ZuVEcwQ1ZJbUNzQ2ZweUhKTnNNTkhjQ3czdw?oc=5"
-    },
-    {
-      "title": "台股肯定不健康！前大摩分析師王安亞警告：傾全國之力給一家公司，台積電赴美恐成最大風險？ 《雅筑會客室》EP76｜王安亞、張雅筑｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi7wVBVV95cUxNbWpKb0tFVFl6TnUyNWNvWTRiR0MxS2JndGFUZmNJNmg4bE1FeFkyVTgxejg2ek9JQVhUQ3IxYW1rSkNzRnU5WTFUVTY5NGdiMlllendkbTBnX0E4cFJlQ0FhSzN2NE02a0RURUFpRS1HZ3RiRVkwekVVVWhPcVpzQ0xYbWNucDhSb3RNaWlUUFdSOEFOUGZZSTZxMlo1dDV3X3dqTmtZTTdLOTFSYVFRcmZYaGh4NDFrRVRCV3g2WlUtNlNJcGI0RXhGRjNmalJaRDhhTnF6cHJzZzRwNE8waU1fazk2YnREYUp2RHk3dUNVWjRvSENsbnEwanNzQllZT3B5SnlBMDJpamhKaVM0RG5uUEgzWmhndmpHWGkzR3N1NW1WOWlOYVVCMTNuOGY2d0VHY2xQckVhc1NvbEM2cHpGLUtmMXhpV0xSN0t3TnlzNEFTUHN1X0U2Q3E1MkN3R282NDhSX2VGLW1WVXI5SzhYTk1vRjhFNl9vZ3BnQ3VVSFpJLWk2RWdPZUxqOWhsQkZSeHNFeXU0TWFqSXdJcEEtSkM1bHFHeHdndXFTV3lxSTRoNWlvVmNTU0I4M1hienRnMDZIRHN1ZTlNTnVBQ1NqNWdWM1pXbGJxQ2ZHekcxemo3Uk9LOC0wYnNNdzBXeU1RRU45Mi1FemM5Xy0ydG9lZnRwTElmaUNlWk1WLXRCYzhVNzFiNHU2ZEMwR3pNMVZLTS1FZGNEWGwzaGdCbVBoSHp2VW50Z3lwUnVnR2I5SmlEZVJxWjVnSlZoYmxHbGVzZHpWTm9JeVYxQ0U1YjdUN3pZTEs0RTJrWUh3bUVIZ3NsOXhycUdVQndDVFlLZ2NFa1AwblBYVUNRcEp2a056c1ZERE9aX3l4V1NZYnFYdXkwU1RlUlBVaWRxaGN3d1poQ2VEZ1FPN1FmXy1oMEJ3enJOMFA1VmRUMEg0b3JuMGJwTTVvZ2lvMFhkZjlHbXNZNnZ3VDhmY0pQdENV?oc=5"
-    },
-    {
-      "title": "12月17日 五件財經大事搶先看 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0cVV2dHVaT3BPenN6cHRKNHYzb3NwQmxwRkhEclo1LTBFbHNDR29fN1puSGhWUlVMRHV2OWNoaXA3T3RBbi1OYk43cTFIam1FMU9iVGRGc3FJQdIBX0FVX3lxTE1Bc2VZSkg4b0JHQmR4X3FIWUp6UGFTbDZ0MmcwSlEyOVR4bXR3T2d2cmIxLU03SXh3OXl6ZF85QVdwYjdhZHcxaU9VZVQzcExrUThwNWh2eGpiUFhMSS1B?oc=5"
-    }
-  ]
+  "news": []
 }
