@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/17 15:46",
+  "updated_tw": "12/17 22:52",
   "taiwan": {
     "2330": {
       "price": 2090.0,
@@ -19,101 +19,134 @@
     },
     "0050": {
       "price": 89.95,
-      "change": 4.95,
-      "changePercent": 5.8235
+      "change": 3.45,
+      "changePercent": 3.9884
     },
     "00878": {
       "price": 27.73,
-      "change": 0.94,
-      "changePercent": 3.5088
+      "change": 0.5,
+      "changePercent": 1.8362
     },
     "00919": {
       "price": 25.57,
-      "change": -0.39,
-      "changePercent": -1.5023
+      "change": 0.75,
+      "changePercent": 3.0218
     }
   },
   "us": {
     "NVDA": {
-      "price": 123.28,
-      "change": 4.06,
-      "changePercent": 3.4055
+      "price": 134.35,
+      "change": 11.07,
+      "changePercent": 8.9796
     },
     "AAPL": {
-      "price": 326.57,
-      "change": -1.11,
-      "changePercent": -0.3387
+      "price": 326.62,
+      "change": 0.05,
+      "changePercent": 0.0153
     },
     "TSLA": {
-      "price": 363.56,
-      "change": -2.62,
-      "changePercent": -0.7155
+      "price": 377.83,
+      "change": 14.27,
+      "changePercent": 3.9251
     },
     "QQQ": {
-      "price": 638.94,
-      "change": 12.41,
-      "changePercent": 1.9807
+      "price": 656.63,
+      "change": 17.69,
+      "changePercent": 2.7686
     },
     "SPY": {
-      "price": 696.15,
-      "change": 7.58,
-      "changePercent": 1.1008
+      "price": 709.78,
+      "change": 13.63,
+      "changePercent": 1.9579
     },
     "SCHD": {
-      "price": 33.17,
-      "change": 0.13,
-      "changePercent": 0.3935
+      "price": 33.3499,
+      "change": 0.1799,
+      "changePercent": 0.5424
     },
     "VOO": {
-      "price": 639.83,
-      "change": 6.81,
-      "changePercent": 1.0758
+      "price": 652.415,
+      "change": 12.585,
+      "changePercent": 1.9669
     }
   },
   "crypto": {
     "BTC": {
-      "price": 45212.13,
-      "change": 1223.5909,
-      "changePercent": 2.7816
+      "price": 45520.27,
+      "change": 1531.7309,
+      "changePercent": 3.4821
     },
     "ETH": {
-      "price": 1407.96,
-      "change": 49.1206,
-      "changePercent": 3.6149
+      "price": 1447.94,
+      "change": 89.1006,
+      "changePercent": 6.5571
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.08,
-      "change": -0.0239,
-      "changePercent": -0.0722
+      "price": 33.11,
+      "change": 0.0061,
+      "changePercent": 0.0184
     },
     "JPYTWD": {
-      "price": 0.2019,
-      "change": -0.0027,
-      "changePercent": -1.3086
+      "price": 0.2028,
+      "change": -0.0018,
+      "changePercent": -0.8686
     },
     "EURTWD": {
-      "price": 35.368,
-      "change": -0.249,
-      "changePercent": -0.6992
+      "price": 35.442,
+      "change": -0.175,
+      "changePercent": -0.4914
     },
     "CNYTWD": {
-      "price": 4.9338,
+      "price": 4.9415,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3702.9,
-    "twd": 3938.0,
-    "tael": 147683.0,
-    "twdTotal": 122492.0,
-    "changePercent": 1.7616
+    "usd": 3691.4,
+    "twd": 3930.0,
+    "tael": 147358.0,
+    "twdTotal": 122222.0,
+    "changePercent": 1.4455
   },
   "fed": {
     "rate": "請依最新官方公告",
     "direction": "觀望"
   },
-  "news": []
+  "news": [
+    {
+      "title": "【美股盤前1217】費半大漲！美光傳出好消息？｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOQVFkT3QwbDlkeU1ZWUU3VnZGSWxzTk5xaWk1RldJaWNyNTlCU0VabHBQa2s5QUdiUlFaWGN4YTI5Szg3a2NLNVE3X0tqeVR6cHBTem9mNlhDTnV5YU1OZXFHVnZBd0NjSnN0X2VMT3VVaVRKbUlpczJMQ1JwcV9GSFRJWEVtam1aSWpydUw3YUJsbmFkcWQta1Z5T1dqaUpMWlV0eGdLekJUcWw5SF9oYkRJaWFRVHJiRmNZcUtYaElmUk45bWhiejF0V3ZfTGxBUk5LLTRFclFINDQ1VDBvcGNCLVBSQXVxdk52TjlBVVJCU3dtcEExX2RPbnRjR19wSXhFWU5pWERjSlhVTC1XT0FRVk4yQTVCWlJ0SjM2clBGNktxQ25Ca1VLTHRQTFVqb2Y5MXdZcTYxSzRKY2hTaFJsYw?oc=5"
+    },
+    {
+      "title": "美股聖誕前恐迎終極拋售 專家示警本益比過高尚未觸底 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOTEdoVWhDYzBiYTVjTFctQ1FPNVBGVVBJb1p0NHpBMWs0aWtKTVozS3lhZFpnbVprWmtkZzdSOU4wMmNNMjVlOWxPejJ2eUhtZm5tc2N1MkVEUWNrZTQ1blV3NWZjdE5rd3FIY2dYOGI5OHUwbUp3Mi1oYkZPeWxIRmlYYXlVV3VkSzJUd1pUWTJRZHM0QTFGdnNTc1FVaTJSNHlDbUViYTJHUUk0b29DZXBrZ19JNGhPak1xSEV3SjJ0MkZCRTdrQ29nNjFPT0RTaElsTFJkUnpwYzBHVDdXai1JUGFVQVdVXzU5dnFXWFNpbGRvOU56YUdXWUZibHNNMy1ieElibDYybHEzMjYzWFA0cHMzS2lQdmU0c3IzZHNYMk1sN2NFV0U2NGlTYjN1ejFZcWhrNGtnNXlNNFppamhEamhYQlEwMTBYT3Y4SlJsdnlkUElmMV9OX1J3enZ2S2dqSEQwNnhFN1pyQXE2M0daUnAydTcydFBVbA?oc=5"
+    },
+    {
+      "title": "美股跌過頭？小摩：市場憂經濟衰退機率逾四成比專家預測高一倍| 全球財經| 全球 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3cnhzLWthR2FHVEI2OFNrbXR0VXdVeWVNLWo0UV8yTGVyS1R4RW1fMFVYYXotUFNxUDhtMFdHTm9GMWJ1UUhrUmhoRExOWUw0?oc=5"
+    },
+    {
+      "title": "芯片漲勢延續助推美股高開，靜待盧特尼克就英偉達作證 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IMmpZTEd4UVJBY2d1WDJ1R2plTzZRczNYZk1vZENRd0FkZFZpaDFQWHFNOE9PbGxsRW9BQ1V5RGtvQUZqOGRTU2dtdmRpNFZUSHF5bERXaG52b01Bd2JVRlpvUXZmaU9aYnRiOWc3bk85SUw3Wk5z?oc=5"
+    },
+    {
+      "title": "黃金好慘又跌了！背後原因很現實 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15MHBVUGJQNm9ON1JhMDhoeThCRlM0YkRFMG0yUmNEaEp6QmNEYktXRUFXckM2RmdhVk1kUHlGN0J1RnlWejFJY2VIRXlYY3lsTy1iRmFtOXVvRmR2bXBR0gFkQVVfeXFMTzY5YTVMTkM4dHRUV3dJWUNFNFBOMDd1akd4UUkycnc2ajhHYUdtSDdpUkxTX04wNWdQamVSY240M3M3OExuVFdBYXBxMjUxd0xMU1BiczhMZGhEX1J1YW5GVWpIRA?oc=5"
+    },
+    {
+      "title": "美銀示警美股回檔風險 那斯達克恐自高點重挫三成 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQd0tjdjlxamdLeThjcjZ2cmljYmpxVFNjek8tXzExY2U1c2dnQ1RhV1cxWUFwdmYtTVpKMHVDMkg3MVZlakcyZFZpajBOMm96MEJ2UkZ3V2hZV21iNG1qLTVmU3VtNGhMMlFyRmNnVzhLRXNZS085QlRuemFtSWx4RmxzX2NhNmlaa0RxUFlnV0pHUkNpTENkOXZCaFloRElyQmwzdEVfUkNnYU5QNzJEaG8yM2M1SU43WGwzazU0MkVveWZlbjVXUnhuZUpkdGpMek9ya3NKYXpTMTg3UzdFVEVpclJCRWxhdEJNMWNmMnQ4N2tSaTlRUE1RVnNUZllMLWh0SEdtbm5rTkNGWDlrT0hhbWlpRDc1UUJjR2p6bG5IUlZlTmh6QXZhUFc4RVlRZUVOZlp0ZVpMZWd2YV9NWTZlNEwweW40bEowTXQ2c0JxaVA1T3RRMTJsRklxblloVVpRQw?oc=5"
+    },
+    {
+      "title": "台股狂瀉1254點又翻漲！謝金河揭「全是殺戮戰場」全說了 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQNFNKWEFidkx3dkFIU1pzdjByTG5tZy1vSFQ0NGhiV2dLWTNEVWVseGhya01BMkk3TzBoQzRHeEx2WkVwV1JiSHpiTDN3alNtOHNDNFA2bEhLa2pJUkNTd1hBRnB4b2ZSbDIzWENwUjdOZURRa2h1X0pVb0FmZkFXNVQ1Wk9jcUhwRU1nVUtwdHRSTHBKVXIzTUNTaGpja1N1b1pkcUhvM3ZjS0lRNk85Y2N2X0FZYjBISEFLTTJJcHByWnJTcWhxTXBqaHQ3RGRwc1A4bFpvNjJNcUVFNnNmSVhIV1lxMEJUdXpFUjJuYWpaYlhWV1dqQ2poNjJiZElsNHZ0V2dsU0IySXJrclpaTjNtYUJqY3RCbi1BQ3J0bGlBZ01wYmNWZktqTXRoV0M3Y0h6RFVwMVNIMmkwaWVteXhGMkxHcjVaOWtDTnBFRVhpaDdXTHdHdkNodlNsLTNT?oc=5"
+    },
+    {
+      "title": "原本也看好台股5萬點！他75萬丟0050慘賠嘆「越攤越大洞」 過來人狂勸做1事 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQZTdfQ0x6LU9BQk1nZURyR284SDcxcG9uMEpLT0hWN282c2ktbzFPRGh5amJfQTZ2ZDFobHI5aXdDZVdVSHdJVFZGeUl0Z1JhS2xTa0pjVFFNUHF6UlhOeVgtN1gyUGQ2NkRBVWNGN3duc3R5YUF2NDFvZEpFQ0E5M3hydWtZVHFNVkNBSTVmNEwyaTVIRkRDZFVTSGJpYlpqdERWSjAzYXpLZFJUUHFmRlh2clVUdFh6UTNqQjFWQW41ZnB3VDRtNUNkOG5JZGRiRHNoLWJUQ2RycnJkcXBFc3N2akNNT05PWC1ITC1yRHZadzFFWENVQ1FiNndybjlYOVNSWVpUQlZ6aE9BeFlUa19iRWk2QWxYaERrcWpmQ2lwamRqa1h5Q1lrT2JQd2tfM3pZRl9udkc3dWhlcHF6SDJhakttYW93NDkwcDNrd2dVUVhCTnc1b2NHVDZqbHRCMmxITE9fS3F4cURVcWdZbnpPNHctOFczYTBLcHU2VzZseWFkREwwNF9wSnJKdEtYcXVWM2dEZ2R6ZUFOakZ5cmNtMy12ZmFvOXB3UzRn?oc=5"
+    }
+  ]
 }
