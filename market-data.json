@@ -1,92 +1,92 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/18 10:18",
+  "updated_tw": "12/18 16:36",
   "taiwan": {
     "2330": {
-      "price": 2135.0,
-      "change": 45.0,
-      "changePercent": 2.1531
+      "price": 2125.0,
+      "change": 35.0,
+      "changePercent": 1.6746
     },
     "2454": {
-      "price": 3685.0,
-      "change": 75.0,
-      "changePercent": 2.0776
+      "price": 3630.0,
+      "change": 20.0,
+      "changePercent": 0.554
     },
     "2317": {
-      "price": 220.5,
-      "change": 4.5,
-      "changePercent": 2.0833
+      "price": 222.5,
+      "change": 6.5,
+      "changePercent": 3.0093
     },
     "0050": {
-      "price": 91.2,
-      "change": 4.7,
-      "changePercent": 5.4335
+      "price": 90.0,
+      "change": 3.5,
+      "changePercent": 4.0462
     },
     "00878": {
-      "price": 27.96,
-      "change": 0.73,
-      "changePercent": 2.6809
+      "price": 27.66,
+      "change": 0.43,
+      "changePercent": 1.5791
     },
     "00919": {
-      "price": 25.74,
-      "change": 0.92,
-      "changePercent": 3.7067
+      "price": 25.64,
+      "change": 0.82,
+      "changePercent": 3.3038
     }
   },
   "us": {
     "NVDA": {
       "price": 137.77,
-      "change": 18.55,
-      "changePercent": 15.5595
+      "change": 14.49,
+      "changePercent": 11.7537
     },
     "AAPL": {
       "price": 328.73,
-      "change": 1.05,
-      "changePercent": 0.3204
+      "change": 2.16,
+      "changePercent": 0.6614
     },
     "TSLA": {
       "price": 376.03,
-      "change": 9.85,
-      "changePercent": 2.6899
+      "change": 12.47,
+      "changePercent": 3.43
     },
     "QQQ": {
       "price": 667.39,
-      "change": 40.86,
-      "changePercent": 6.5216
+      "change": 28.45,
+      "changePercent": 4.4527
     },
     "SPY": {
       "price": 719.14,
-      "change": 30.57,
-      "changePercent": 4.4396
+      "change": 22.99,
+      "changePercent": 3.3024
     },
     "SCHD": {
       "price": 33.69,
-      "change": 0.65,
-      "changePercent": 1.9673
+      "change": 0.52,
+      "changePercent": 1.5677
     },
     "VOO": {
       "price": 660.95,
-      "change": 27.93,
-      "changePercent": 4.4122
+      "change": 21.12,
+      "changePercent": 3.3009
     }
   },
   "crypto": {
     "BTC": {
-      "price": 44805.49,
-      "change": 816.9509,
-      "changePercent": 1.8572
+      "price": 44618.95,
+      "change": -153.5852,
+      "changePercent": -0.343
     },
     "ETH": {
-      "price": 1433.34,
-      "change": 74.5006,
-      "changePercent": 5.4827
+      "price": 1430.19,
+      "change": -5.0489,
+      "changePercent": -0.3518
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.095,
-      "change": 0.028,
-      "changePercent": 0.0847
+      "price": 33.116,
+      "change": 0.049,
+      "changePercent": 0.1482
     },
     "JPYTWD": {
       "price": 0.2031,
@@ -94,22 +94,22 @@
       "changePercent": -0.4085
     },
     "EURTWD": {
-      "price": 35.561,
-      "change": 0.2703,
-      "changePercent": 0.766
+      "price": 35.534,
+      "change": 0.2433,
+      "changePercent": 0.6895
     },
     "CNYTWD": {
-      "price": 4.9399,
+      "price": 4.9473,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3723.7,
-    "twd": 3962.0,
-    "tael": 148580.0,
-    "twdTotal": 123236.0,
-    "changePercent": -0.2919
+    "usd": 3689.0,
+    "twd": 3928.0,
+    "tael": 147289.0,
+    "twdTotal": 122165.0,
+    "changePercent": -1.221
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5"
-    },
-    {
       "title": "美股連二揚！輝達飆近12％領軍半導體強彈 費半重返萬點、道瓊大漲逾千點 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNT0VCVjNXYkNBU3VoRDBsYVU2VmpGaHZZbVBhSFZMQk5ERjQ2NmpsVXBGa2R0TWM2X3EyLXJXOTNlRG11aW9GLVh6Smw2ZlpjT3ZFcWgwZF92akxyOC1LNnZRZnUxeTZWVndmQzdHdUZLbDNDQ1ktNVlTNHZCZEVJdDhqZFJxTEhiVDJoTl9kNzVDU3RHNUp3QkxrZkJ5bkUtZS1GQlZuNUl4UjZQc2FuZ0xBMFBqMW51R0dDamU5N3NZMWt5VU44UldyUkZrNFVvUU5rVnZRWmV2UDFudlRXbEpiVThqczZiTHU3V3cyUUwtSlJDZDJvb09lbFpsQVFDcGtZOFhwUmVDMWNFN2JSajZDZjlmY0JiUG5mQUY4WVpvaER4WWEzakVyUndDYUJjTmE2aDFPam1QbWV3YmttVklIVXh0NjlBdG9OMXZrSDV1YzR5T3BzUDdPdjlJZ09zbHVOMjFfalg4WlZEaTZtQUk5UzlFY0c2WHM4UFZraUxWeDdwUHI4UTJaUWwyUk5kamZwNWhKRW15eTVKUVN1V191c20xeURPdVJrR1poa3hzMnZkMGZfZGRfYTVqWk0?oc=5"
+    },
+    {
+      "title": "黃金大漲！但專家有話要說 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NNXo2YTctTFdhV3BWRE1NX0Q1QUZnR3NDRmMweGsyZjZQbnhxRXlLbDM5VkV0dkVxY0plRjdrNU5XRGJZRGQtREZTc1o0YkFmUHhSZUsteWtQWHpUQldv0gFkQVVfeXFMUHN3eHlkNWZZZWZlenpTaERGUVdBNmpidFN4YWtWOXpaYWt3UkJjTHFwLTJ5NVlXWDNieTQwdXZZUVlQNlJTWDJWNXBTNVBzZnF0SGRNekh2ZkxGd1JRYWtUUHE3WA?oc=5"
+    },
+    {
+      "title": "隨美股夜盤拉回？台股開高走低 39K曇花一現 - 三立新聞",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2cWpwSlUwc05PeFFuZjFfRThsTldxWlZKYUdpVmEtY2N4M1NNQWVtZ3R1Tng1M0FMN2VUbTd6NDc2cjNTbk9CQzJmSQ?oc=5"
+    },
+    {
+      "title": "摩根大通看好黃金牛市延續：明年瞄準4500，真正發令槍仍在利 - 群益期貨",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY3ZjUng5QmhiV2hJbnR5Skh6SnpvZUU2eVZPMlZHYktxN3M0dVFWTm9BNERRWHdEXzZZUG5HQnpzYlpiZi0wUVpsa1pUWFAzXy1Ja1VUb2FZaHYzUmFhM01iV0hQdGNKLWpqRnlDZ1FCd0RYQmYtRjB2UFpqNjNsbnhMTUtfMWVHaFYzajcxaw?oc=5"
+    },
+    {
+      "title": "台股重返3萬9！台積電衝上2160元 聯發科、日月光飆漲4% - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNWlpqb3IxZWZyVmp1NkFpek9CMTNGWXhrQzlKUm1JVEZDYlFUZGdBVDN4SFdTR2xtbjJTSWtTR0pHckkyMG51VUthejRkOTgwa2YyMzBRVVFaTjZHWS1OemNHZXVWZWRKU3ZmNnBPSnZUd2QxdGpuOTJTc0djekpIZzdhM29icW1GMFpfZWhYNWpBMV9yMHdnNzVNSVB6M1k1U2FoUDZTamtqYkw5UWxQcEpxaHZSZlFiMlU4eXNPZ1lnUjRhNmNJY0NqNWhZNFdkcnVmdGVRYU1KLWpJQXBEUW5pSmVQUUpkZzlycThwRmhBQWZkSUNmUUphZ3JlUmM5TzNlcjlMWm1JaTRBa3hxbi05X3g3VDZHbll0T29vQndIYmtrMy0yZUpBeDQtQnItd2xvbWxOWkdvZVJqakpvejlKdURuRl9OZURxTA?oc=5"
     },
     {
       "title": "美股收盤》輝達強彈近12％！道瓊飆千點 台積電ADR漲逾7％ - 自由財經",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fZXFISXB0MlpOaTBKc2Z5bHVVS0d0aXhJVHp1aHpNZ2dJZzhyR2V5ZXBvbkR4dzRqaWNMaEdsZUI2ZnNzNkpKWEhrVFBpSjh1eWdFempFenN3WGxDQnNn0gFkQVVfeXFMTndSYnNTQzlwNjBTY0x4RGpVQ0pLMTdBeTB3TjV0dUVNN3pSSm9MR1Y1cllBQ29SOENLSlJtdWwtOE5MNERZOGFVNHJjekJxUnBVRkRBcVdMX25CRkdreTNvYVpUbA?oc=5"
     },
     {
-      "title": "美股收盤／輝達大漲12% 費半兩天大漲15.2% 創24年來最大二日漲幅| 全球財經| 全球 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3bEJxT01SQVlnTjFzdzVMMFlhRFFmeEVzelNOT0ZSNEpfSjhSY3RLWXQ5ZTB5NjdiY2FSaUxNb0QxNDBlTWlwV2s3VnE2UENS?oc=5"
+      "title": "台股回彈「股票沒起色」？邱沁宜曝關鍵原因 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQcXdOMVZfWUcyWjJ0Wk15dGZGNEtZcHNFbVFTV3N4UGNPbkN3cmF3N1B1b1FPOEtCZFRmMGx3NlFleEF4YmFFOFdRSEpmb0JFa3cyNGdZQnktblZ6V1M0RUpFOHN1TmxOY2g0c3c5SjUtREpQeURuNkZreS1nSkRRckhUNVB5enNYa1hEVHcyYnNRNUN1UjFDMVVoZHpKUnBhMWFlYkxEbXhvd2NnUGY3VnM2ekZqWlpha1Fsb05NMUo2NWM5ZFdHTXU3dTRYWGt5WDBoR3BKeU9wYjFlRFVYcWRMS3hrMWRKNlduYWJCS3hwRER3eC0yaTVfUUJxN25QQXVuT1hya1dFeXJEc0U3S1R6RE5MbGpkejRXS3U3MHcxVkNHdlNoQ2V3?oc=5"
     },
     {
-      "title": "美股4大指數全收紅！道瓊狂飆1057點、費半漲逾8% 輝達大漲近12% - 三立新聞",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVckFxckZidl8tTzBEY0RMMWVqbmJJQUtJZVM0ZW5IX2JwTjdfc0JqYTNlRktWamZ6M0tUQUpLb2dtSVlTQllxb21Fdw?oc=5"
-    },
-    {
-      "title": "〈美股盤後〉輝達飆近12%！費半大漲8%那指強彈4% 科技股領軍反彈 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xU3pYM192Ui1LdEYzS1RNcGdqaWU5OVRxdFFDUEdJRDc3OHlyRXdHRU5xQTJjS2dmek1zUmlDU1BYVWxzZ29VVl93dlRXTk0?oc=5"
-    },
-    {
-      "title": "美股早盤／美光財報盤後開獎！美股四指齊揚「費半噴5%」 輝達強彈8%、夜盤同步收復3萬9 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQVk5iY0IzLUpZWTF4UVNXT2ozci02a1pqckVzM0V6enlzT2RsLXB0V09Tb2lFR29kYzNicFNPeTNyb0x6NDFKN3pRNWtXYlNRZ3RvZlJPYkE5c2R2NkZOVGFJalhnRDc5YjlqR3ppN0czQkcxbTJJUWQ3aldFN0tMaHN4d1dxVUpqWkpsM2ZUZ2M2NWdRY3hkSnhfa1hYemJFWkZsNmZXYnZuRDRhQWdCZXhlZnYzSHBNQ0wxQ1k1MkFLTDhXVWtFblVMX1p3VUpkUGZDTktYbzkyN0RBWE9hNThMVFJCOW9SZzNjWHRjenJsZFVURUZVS2RtVS00eHFwMnFPUXRWRkpabTBTbWE3MjBiT3lpb1ZNeEthelY2ZFRLVVFXdGdqbXotR3lNODluXzdCRFU4MkFlY2xqMmJtVDN3THZ5VnBkQzZEcG15N0w0bFRGemdGM2pWYkpzUEdpajI5TkFBandEeV84bmF5NHo2SU9vYzh4elZ2VU9qMUN3TEpHRVhHV0NYb21NZDA?oc=5"
-    },
-    {
-      "title": "美股早盤／晶片股帶領大盤勁揚 輝達漲逾8% - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Xb3VNQnNvYzUwLTdRRHBKQnhHVnZ3d0lVRVlHMlRkd0FGV1ZLOVdVM3NxN3lxRUo2cVVHbTNXRVNtOThmWTVPOGJTcXJpQWgwWUROdnNMcUpDUjQx0gFiQVVfeXFMUHkzdDdFUGxNWHVBYm5rZGF4YlpYemxnd2tGTmJkR1IyZUJmbUhWTTdqNkVSQm94TTRKZnozX2FVeGR2STZhbnZVeEhZalVNUUxBa1Y0M0IydlhKQ3ctSDJQTGc?oc=5"
+      "title": "盤中一度翻黑！台股驚險守紅收漲170點「3萬9得而復失」 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQUlRXa1kzc3ViM3NXTDdLYmtwbGxmaHZLOVpMVkZMcnlqdlVHWmtNRUNoaUU1cnczblQxQ25KTUxkZ3g0QmJqYTBLdTM0WU1wMWFFbC1WMUUyYkRLSDRNUUNsYnlsVjYzYzhJSDV2N2t3d0V6UEZ4ZWdPbWxqOTc4QWNwMlBsYXpUd1ZFelEySW1PSVBMMXp5d3VfRFhKaUd4bTZ3b3lxbmtUZ1NpSGFoc0hmUnB1cENsS2w1WkJLS1lyNW9mdFRpb1lNeHE3ZmF0UU1KWkN0TmNNR2ViQmNWWWhhSzktWXI2Wkg0RU83NWJqSTVmVFhqVGpoOHFOY0l0TUUwRkpwWWI4Wkc4SnBNS3E5Vk5La1ZEaUR1T1FoYjkybEYwUHYwdlM5Xy1PTC1iNmFVaS0zeklEbjVoQkgyemdvYTUwVml3bGc?oc=5"
     }
   ]
 }
