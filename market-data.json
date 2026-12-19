@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/19 16:23",
+  "updated_tw": "12/19 22:27",
   "taiwan": {
     "2330": {
       "price": 2125.0,
@@ -19,18 +19,18 @@
     },
     "0050": {
       "price": 90.0,
-      "change": 3.5,
-      "changePercent": 4.0462
+      "change": 0.05,
+      "changePercent": 0.0556
     },
     "00878": {
       "price": 27.66,
-      "change": 0.43,
-      "changePercent": 1.5791
+      "change": -0.07,
+      "changePercent": -0.2524
     },
     "00919": {
       "price": 25.64,
-      "change": 0.82,
-      "changePercent": 3.3038
+      "change": 0.07,
+      "changePercent": 0.2738
     }
   },
   "us": {
@@ -72,14 +72,14 @@
   },
   "crypto": {
     "BTC": {
-      "price": 47290.93,
-      "change": 1588.1019,
-      "changePercent": 3.4748
+      "price": 47227.18,
+      "change": 1524.3519,
+      "changePercent": 3.3354
     },
     "ETH": {
-      "price": 1580.43,
-      "change": 65.6369,
-      "changePercent": 4.3331
+      "price": 1560.45,
+      "change": 45.6569,
+      "changePercent": 3.0141
     }
   },
   "fx": {
@@ -133,20 +133,20 @@
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9waTlab1RVR1g3U2ppR0VfV0N0Wmtya3hvMG9sVU1QNXJQSlkyMHpXYWV6LXZsaEdkZnBYejV5TzBveXphU0RSWUVWdExRQWdvVkJ4aC1DNkNGSkJPVk800gFkQVVfeXFMUFNqRTZ0YTk1d1FLZzEzTHF6eVRsWFlVajdRR0dZOHVBUi00b3I3U1U3SnRxT2RzUEM0cDFGSlh3ZFBhUmpfTkNQRmNvWDRBN2Y1LWthSlpkS3Z5WG01bTE2dldxZA?oc=5"
     },
     {
-      "title": "愛榭克：美股價值浮現！經濟強增長、通膨降溫 預約2027年開季行情 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mMm1CMHRLWGJjbjVnQlNnUGZfVnhIRlp6TlJCcXJXeWw4YTJoQzJPTEhqeWdVRTU2WGItMmNGQmVjRUVMOS1qYlVpMk9iamI0ajFzaDA5aVFNNVVHREY5Q2dyZFVWUmwzVExaZDlPUmZ4c3l0NElRSnFiQQ?oc=5"
-    },
-    {
-      "title": "美股早盤／美光摔9%引爆賣壓費半跌2% 分析師：科技股反彈恐曇花一現| 全球財經| 全球 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iQzdQX2F0MU9pZUY1cThienlYelgzSGE2T2k0VGRXZ2xiYXdDeFliTXRLbERjRmxUR3Z4NEFRNXJrOVJXaDFtQUJ1OE54c0F6?oc=5"
-    },
-    {
       "title": "星期一大反攻？美股四大指數收紅 台指期夜盤飆漲842點 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQdFpMRWJJWDRhUkdLUTI3bjFRdkNzR29wYXhQR1dNaThzSUxrdVhHdEU5LWw1NVZRN3VvZW1UNDhBVi0wSExudkxhOFMxVklsNG5WSFlZWkNEajlBaF9ad2xrcS1JNU1FUnV4MUlibmJvdHNKZHJ2QUxxaGhxS0VJNnpjZTBKWkE5VktiMGc0X05BUzYxZHFrREowSEo2bDFGcTBQSERvOXJRQzlVUTYwUl9VWHRFNENrRzVZeGtDSmhfY21uYlVCTWJrTktkZjNrSjJGMFY3MjBXZVE5MllpdmpyT2FnRGM2WXdSZmJhT1VlNjlhVzBrV1BwQ2dHMjZFVkdUbmFUdzJqdHotUlJnMElYN0V5R1d1RGk5TjhzTWdsS0RmVUhYMjM5eHVHaGhRcXFQVzgyVGM1QmM3RDZZZS1LWC05WUhqMmtJdXFMM0E0cXdBQ3ZweVEtejZyYTA?oc=5"
     },
     {
-      "title": "標普500恐連跌4個月 美股面臨85年首見年底頹勢 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQa2ZldGl4Und1RmViZEhBU3pqdUZFdkF5MXhtNURYLVc1bmJMcGJoR0JpaTljT0drWE9zSy1EcEwxczdLT040TjNYOFZuTXdUNkNFd05tTEY1UkxFMU9MSWFnR3dBa2xCNjhwUFRpaUNIa2oybG9XZHllQzJNRUhFaVNOdm15RUdUYzctaF9EZmdwWHF2UWJBVTE1cFgxVjJEWW5CUVl3UXN5cVlUUHR0aXhQbkltTjdrQU1qMWliX3dsdWZ3ejBla1FYc1hHSlVFSW43VEpqV09mOHBadkFRUGJWTEo5R3dfMGRfUVJqMkJ0bGlReUttbndDRXhuWDRyWFBrWE1QSG9CTVU3RFp2M09KNjFsSHI5Vnc4aDhZMHczZ3ZXTFU1b3ZDSWZBWEppcnNpVnpoc25XdnYt?oc=5"
+      "title": "貝萊德世界黃金基金A2美元 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUE5EaDlmdTJtWE9kX2dySEZSeEo2UE1lSVc1TU9PYXMxNEhxU1hMdzM4NHdQTm1nNllzWjNEZzRfdzZBbTU3N0paczBxcEtscHktNGx3aHVHQkRUN2hiRUpFVUNhMGlKSk5ZdEw5ZG0zaG8wZ0NnNTZFUHE1WU9vUTNGUjRiVC0xWER5Q0pPUGxGcDVxeXBvY2dmbW1HLUJpY25MLXZqTWxWRHRESkIyejBXdjU4SFZDREZzSUVZV3hrdnBVOHFQS0tXTWJCMzVQOHVWbTZJNkk?oc=5"
+    },
+    {
+      "title": "【美股盤前1218】AI晶片股強勢反攻，那指大漲4.14%，科技股帶動美股全面反彈｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPaWNzUmxUUVZzWGFSOFB0eHhWUHNhQWlBQnZ1RS1PSVpLNEtTVU5sY1FiM1QwNkZPa3luQjVZUjJReHJDcERtNFBTMEFkNEJJS2lvUGFmR1dWWllUWVBjY0dvSDFDSUszSkkySnREMkJPd3NUQlpTOC13blpYM3NVQVVPUklaNzZoQ2t1anE3RXpHbk51bVoyWVFUZlpTWWRQSi01bkxjeXRWbXYxZFZseGV5X2dUZXl4TU85akdFUmZremN4Ylo1d0JDeEVBZ09haEU3UXVpNDVkcjMyYTZrTnl0THpFNTBBR0FLeW5MNUdQRFhfNjAwLWdocnR1ZlZObHZJaXpzVGdydU5jUHFSUXRJeWgyaW9oMVNVZ1c3a3Q3ZHdIeW5TbVItTFBBODJkb0ZySUFZSFBKbE1VdzFOdXZfSjNTYzdxaXRWYjAwR0dFSmJlaGJTdkd2c3lla0RWRUFJQ2lxWnJmRXAxdWs4a21leV9hZ1ktWnRKWUNtcTV1STFMNmYzU0VTQU9KcXIwV3VCeW5sN0FoNU9hclozNVhYNnV4b0hybzFNUmx5REFfQzZGWl9oQ3B0eHlQbTg0TVU0cDh1OXhVWXI4YTh3Uw?oc=5"
+    },
+    {
+      "title": "台股34847點已是波段低點？施昇輝估3萬5至4萬點間震盪 直言大盤殺不下去了 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMixANBVV95cUxNZFBrVVY0RFhWeFNXOEkwN2dRMWctelJPRklRQ1FrVy1qeHluZ0hVREVPWUg0RlRHaEJfWFlsOWk2S0JSR2VoQTJER1VMTV9SOHhOYzlBTTVpdVRZOUlwT2lvWTdrbzg2b1BwQkl4NzJaWXlKQnZnZ01nUDdHVkRMRkFXUld1N0tfMHhtNlpxV3dMNDFEWlJHQTRJU21mTlA1MjBjaVl6b0NHTUpWZDZzVFZ5d2UxYjFhV2NtcTRmOFY5VWNaMUY5S3pEeGdmWm5wTkppXzdEQWJDRWlmbXdKSlY1c00wdjBKeGtTdlBhSkZJTjA0WkdTUV9BYVdzODZ0ZFJnSXNkNWR2OHFOU2JfM2dhc3ZuSUs3eEFpNHZTMWw2V0VSN3VhdFEtc1VJSklia0NnOFJHN3ppZ2p3dmdPQVN2QzZ5b2FPaXM0RzFuSG5BTWhDN2plcTl0Y1B3SklfcTdURldPalgwTlRKQnI0cV95bDFheFBhd1N6ZW1yOTluVmhVMkRGcS1jTUZPN2c5elB3bWhFUlhpMUMzT0ZlcGgtM2pkbU5kMW5CR25LeFlWbXRVOXF1ZWhSMWpyZXU0eU9LTQ?oc=5"
     }
   ]
 }
