@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/21 03:47",
+  "updated_tw": "12/21 07:04",
   "taiwan": {
     "2330": {
       "price": 2125.0,
@@ -72,31 +72,31 @@
   },
   "crypto": {
     "BTC": {
-      "price": 46859.0,
-      "change": -187.8398,
-      "changePercent": -0.3993
+      "price": 46120.39,
+      "change": -926.4498,
+      "changePercent": -1.9692
     },
     "ETH": {
-      "price": 1552.04,
-      "change": -11.3182,
-      "changePercent": -0.724
+      "price": 1529.45,
+      "change": -33.9082,
+      "changePercent": -2.1689
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.103,
-      "change": 0.0041,
-      "changePercent": 0.0124
+      "price": 33.084,
+      "change": -0.0149,
+      "changePercent": -0.045
     },
     "JPYTWD": {
-      "price": 0.2022,
-      "change": -0.0017,
-      "changePercent": -0.8498
+      "price": 0.2024,
+      "change": -0.0025,
+      "changePercent": -1.2379
     },
     "EURTWD": {
-      "price": 35.316,
-      "change": 0.0253,
-      "changePercent": 0.0718
+      "price": 35.339,
+      "change": -0.1787,
+      "changePercent": -0.503
     },
     "CNYTWD": {
       "price": 4.9407,
@@ -106,9 +106,9 @@
   },
   "gold": {
     "usd": 3677.9,
-    "twd": 3914.0,
-    "tael": 146788.0,
-    "twdTotal": 121750.0,
+    "twd": 3912.0,
+    "tael": 146703.0,
+    "twdTotal": 121680.0,
     "changePercent": -1.5182
   },
   "fed": {
@@ -121,7 +121,7 @@
       "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxPeDUwY1J2bFFJa3plYUozTF9oSFU5WmpweVZBdFRrMmZtSjBPdV9qTjk4ejNVeUtBbVJPT194NWhIUHFtWmJzVjVkeXB5Wmdfc25tRnlCTEdPUkM1QWFpTUZaMWNKVFNLV3Y3d3kwU1RYeDR3YmRaYnRYNXhHSFg5d3BUSzBlRXpLbkJIWWU3OGFnVWhkNlhWRC1hc05OOFZqWlQtdWFoMnFMWGxUZnR2NFNnZHNVUElSY243c0g4NXM3MzlfbGlLa3ZxX2lNcEtla0tMSEcwWTloSnlFTWVHWWs2QjB4VEJFb2FuLVRrVWxJbExPTDRkOWFiNzRpMDgycnRWY3FsZFdobERvd1NQbnJZSHpLaVJQV0g1TGZ4ZDBRdW5aaWJiVHpZcXJRbTI0TGxzUkV5QmRIb1ozM3E3YXdYc3lDM1BYekJGZmU3a191bzFaMmR4RGtlX1F5bkVVNXRHX0Jxb0l5T2loWHg2bWdpd2lUdmhSWWhfM3BxSXQ?oc=5"
     },
     {
-      "title": "美股逢七必跌？美銀示警2027年熊市 專家估10年報酬腰斬 - 三立新聞網SETN.com",
+      "title": "美股逢七必跌？美銀示警2027年熊市 專家估10年報酬腰斬 - 三立新聞",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45andBOFVzX3JZVHZ1Z0ZSeHNOOTBRTjJTSXZKWWtRQndLeENtVXVnVkt4WklnOFhsQlZIbWEwTndoQnc4SmIwandQUQ?oc=5"
     },
     {
@@ -129,24 +129,24 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hM3hSZzJnZmx3RzJFWjZBTW9Ta1NfNEFYNkJCdTAybHI1NjRMSENId09VZ1hQQTBMUUFSOC0yUjZSTkhQZ3RQRW9MTlJDZWJrZVZlQzJnVi1XaTA0bmNXS2E0eFE0TUpBdzBuU0R4Y1c1UjVjUUE?oc=5"
     },
     {
-      "title": "美股年底還有漲勢？巴隆點出利多帶動反彈| 全球財經| 全球 - udn",
+      "title": "美股年底還有漲勢？巴隆點出利多帶動反彈| 全球財經| 全球 - UDN",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RUVUwZXNIWDItNFdfQTRJN0RKT0M5V05LMnhQOXlTejE4R2RfbUY4Z0tVQWVJTkUzbFVnckROMWRFdUE3X2l1RnRBdF82cm81?oc=5"
+    },
+    {
+      "title": "《貴金屬》COMEX黃金下跌1.5% ETF持倉增加- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzlJWlQyTGNFZUg0aV9SOVliVktEMWRkRUNyUWNtcWxDYkd2REpQVGp1RDhtdFc1UkZZZUtCRk1RR2s0ZHl6aE5BMTltaDdST1hPLUJHQU5acm5EVjBwSmptRGhMeXhpSzUtX0xkMjZjRzMwMFQzal85MzNnNDNCYlM2ZkdMbDloV1oxWEpIVG5mZw?oc=5"
     },
     {
       "title": "長期向上！小比例配置比特幣優化效益- 日報 - 工商時報",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DNzF6bTZTX1BTcmpIV1A2bjFMVS1lczNFYmZSX0JCN3ZaVjA0eGFwZXB2ZmZYcUpLT2xfV2duYk90Tm5Ca3NmSWdRNmR2SVh4QnRQYWtWTU5pZTBEZ1FB?oc=5"
     },
     {
+      "title": "〈財經週報-時事求是〉新一年的贏家 - 自由時報",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PTmlYTktXLXhGUnhVS1BmYmNlc1RKbFgxOHhfaTBrQmRJc2dPbnNVVFBWWjdJM2NsTTNUaDdJLWp6T2V4VFhmd0pCSFBVa3MzZTBJU2M4WTM?oc=5"
+    },
+    {
       "title": "美股盤後｜美中將展開晶片合作+AI利多連發，費半引領美股四大指數｜豐雲學堂 2026 年 12 月 - 永豐金證券",
       "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQeGxVa1ZXRk9XX1prdU1EYmZ2blBBbDFLVzdtb1hQdk1EcXFTWXh3MU1HT1VMNkFfTWMyRmpHN21vM292eDNBb3A1MU5XQkl4cGYtSE02RG9iS3haSk1BWW1xQzFQZENvOW83NWlPOGZ4dDhoNHY4YUFhMnVmY2JXYm94MGdzZEF1YTBOQnZIZHcyYkgxaGlPUk16ejQxcTBGNjM5ZkNNczRxMy1IRW5ELVIyTFVwUjd1UnI0eS1yc1oyWEU4QXdfaTVhTXZNZUlpRTRpbHFTU1VqM1JlWGI3VGJfa2RKeFdrbE5DeWIxQklCejZkOHVRbFI1Z2hEQ1g3NjZEWFVGaWxOMlZFTllvOEUxVzVwZ1p5bzhRMF9SZHVKM0FZektZNUhqeVNkd2tFa25kUkZqdjJQTGVRX0VtNWw2Y2JnQVNMU05IbEstOTVxcS1FNWpvOVpsMnBjR3VlOHRjbUp5dmQzR0dIMURRWHo5cHhmczhBeDVuYk43M096NWxXSkg2clRkeFl6cGFZYVFoYlFuSXg5MGNFOXlpSDRQbUstN00yNV93OXRfdERjcTh6YVhRaWdpbHhGb1lRbTJhejVCcVh5S2hzY0Nr?oc=5"
-    },
-    {
-      "title": "Strive CEO 发帖称继续增持比特币 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04WlZvTC1fX0hQdnU1cXljRVhxdFdSS2FnekNZQW9SWjVtTC1TQVYyMVhvMTF1a0FQd0hSbDVseUJOdldxdWpFemlGQlUzTGhKSUxPbC1tRjc0SHpOUV9jYi1wNlEyUQ?oc=5"
-    },
-    {
-      "title": "〈台股風向球〉假期前外資心態趨於休息 來回拉鋸中拚築底 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JU1V3b2tfT0prS3ZmQjVSdEpERkpRYUFSbVNCSFBCUld2NFBhOTBhS1k4ZjBFVFN1S294NndQUUFMT0UwT1gzd3JiRlZ2OVU?oc=5"
     }
   ]
 }
