@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/20 18:41",
+  "updated_tw": "12/20 23:51",
   "taiwan": {
     "2330": {
       "price": 2125.0,
@@ -72,14 +72,14 @@
   },
   "crypto": {
     "BTC": {
-      "price": 46349.05,
-      "change": -697.7898,
-      "changePercent": -1.4832
+      "price": 46361.75,
+      "change": -685.0898,
+      "changePercent": -1.4562
     },
     "ETH": {
-      "price": 1550.79,
-      "change": -12.5682,
-      "changePercent": -0.8039
+      "price": 1530.9,
+      "change": -32.4582,
+      "changePercent": -2.0762
     }
   },
   "fx": {
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "比特幣投資者帳面浮虧超4000億美元，約為2022年熊市峰值的兩倍 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FMFQ5Sm1Ic3dyd3lzb3ZGN1BHVEhtNE5jM0RjU0VSSUdTWUNlNWxxNUlDYVNDMmhnSjNsUDlHdk9ISVJoYzFUT2tzNA?oc=5"
+      "title": "短期2度大漲更要提防？美股再現罕見走勢、前9次隔月結局曝 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxPeDUwY1J2bFFJa3plYUozTF9oSFU5WmpweVZBdFRrMmZtSjBPdV9qTjk4ejNVeUtBbVJPT194NWhIUHFtWmJzVjVkeXB5Wmdfc25tRnlCTEdPUkM1QWFpTUZaMWNKVFNLV3Y3d3kwU1RYeDR3YmRaYnRYNXhHSFg5d3BUSzBlRXpLbkJIWWU3OGFnVWhkNlhWRC1hc05OOFZqWlQtdWFoMnFMWGxUZnR2NFNnZHNVUElSY243c0g4NXM3MzlfbGlLa3ZxX2lNcEtla0tMSEcwWTloSnlFTWVHWWs2QjB4VEJFb2FuLVRrVWxJbExPTDRkOWFiNzRpMDgycnRWY3FsZFdobERvd1NQbnJZSHpLaVJQV0g1TGZ4ZDBRdW5aaWJiVHpZcXJRbTI0TGxzUkV5QmRIb1ozM3E3YXdYc3lDM1BYekJGZmU3a191bzFaMmR4RGtlX1F5bkVVNXRHX0Jxb0l5T2loWHg2bWdpd2lUdmhSWWhfM3BxSXQ?oc=5"
     },
     {
-      "title": "台股今年悲喜交加！財經專家親授「長久投資」關鍵 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPUGVWcHJvQ0t4UmptNE9ZQllpc0hzbTh2bHJ3NWlYenBqMm9VMjh2bXJhVjZFclV0YTJCbkxtNFh3OWVVUHkzTEJYV3FzVThBLXZjWFNfZmEzemNQc0F6cEtkdnlIMUxXSjNBeEVYVmpiOEZlUXlNcUVZT3N3UlhrcWVGMjRHX0VxSy1XVW5MNHY5clpYNkZLblZNUzRVTFpIc01qa2dEX3p1TzV1cElicGZCV2U3cUE0amhWTmV4VzJCNW8yd19ncEUzSFVKVlBiNjhCZ05zWnZ1NndWQ21qTTg4d1J3aG5oWEpYM0ZNeElkQm9qcENXQTBod0l2M182eVpDMHhjZUp3akJxVHJ3UHZTRWVISFlIZTNZWm85RkU0MkNpZEstallWMDBPWXlZY0FiYXBza0tpbC1RZDZqWWh4VGlTMHZBaWZ1WmxETQ?oc=5"
+      "title": "美股逢七必跌？美銀示警2027年熊市 專家估10年報酬腰斬 - 三立新聞",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45andBOFVzX3JZVHZ1Z0ZSeHNOOTBRTjJTSXZKWWtRQndLeENtVXVnVkt4WklnOFhsQlZIbWEwTndoQnc4SmIwandQUQ?oc=5"
     },
     {
-      "title": "台股破底翻確立短底 AI概念股續扮主流 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RdHJ3VENvU1Ftby03UExXT19FNkg2WkJIaVlUQXBDX0E3UVliUDlYNEhHbGNlWHE3SVVkYzVoX0Y4cEhrVEJxVS1jWkVYNGo5S3FCU0ZGaXhlWnR2X2xz?oc=5"
+      "title": "晉達環球策略基金 - 環球黃金基金 C 收益股份 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hM3hSZzJnZmx3RzJFWjZBTW9Ta1NfNEFYNkJCdTAybHI1NjRMSENId09VZ1hQQTBMUUFSOC0yUjZSTkhQZ3RQRW9MTlJDZWJrZVZlQzJnVi1XaTA0bmNXS2E0eFE0TUpBdzBuU0R4Y1c1UjVjUUE?oc=5"
     },
     {
-      "title": "台股震盪 法人：長線投資價值已現 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qbXQtM0p6ZE9Vd3M4Z216V2oyR1RDcVltLWZaS21md3YxWTNUMGd2NExuN1BCS0FoamZRTEhtbFFEVmdBUmw1ZmR1UFc5WVdh0gFWQVVfeXFMUER6MnJtRUx3MmNyMFhzVlUtU3VYN1BSVGxjS1ZDTjA0Q2lsTENEQ0JraUpUdHRzdFBBLVNkSmxabHhSbmo2QnJDcnJWTXVTRGdHQTJuNGc?oc=5"
+      "title": "永豐投顧：台股將震盪打底 指數區間看37,000點至40,000點 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFcjktTF9iNmdKMFNDQjRuLTZseHhyZjMySEgwRVpiNExLem1jd3RFOTZBdHdOdENtS1JwS1hlSFpXRTJCSnVzbFR0SGxkZ1hyQktoTWJ6WjlaZ9IBX0FVX3lxTE05XzgtOUZ0MDFhV0d2RDBBNktfZExwQVEybkxudGVHNHF6Um9vRmpRZXpDVzNkZU1NVjB2WGZuWnBEOXZtTVNSYUZoYkpiVTlPZmJMVHJfcGxHaVEzaUJF?oc=5"
+    },
+    {
+      "title": "Strive CEO 发帖称继续增持比特币 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04WlZvTC1fX0hQdnU1cXljRVhxdFdSS2FnekNZQW9SWjVtTC1TQVYyMVhvMTF1a0FQd0hSbDVseUJOdldxdWpFemlGQlUzTGhKSUxPbC1tRjc0SHpOUV9jYi1wNlEyUQ?oc=5"
     },
     {
       "title": "美股盤後｜美中將展開晶片合作+AI利多連發，費半引領美股四大指數｜豐雲學堂 2026 年 12 月 - 永豐金證券",
       "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQeGxVa1ZXRk9XX1prdU1EYmZ2blBBbDFLVzdtb1hQdk1EcXFTWXh3MU1HT1VMNkFfTWMyRmpHN21vM292eDNBb3A1MU5XQkl4cGYtSE02RG9iS3haSk1BWW1xQzFQZENvOW83NWlPOGZ4dDhoNHY4YUFhMnVmY2JXYm94MGdzZEF1YTBOQnZIZHcyYkgxaGlPUk16ejQxcTBGNjM5ZkNNczRxMy1IRW5ELVIyTFVwUjd1UnI0eS1yc1oyWEU4QXdfaTVhTXZNZUlpRTRpbHFTU1VqM1JlWGI3VGJfa2RKeFdrbE5DeWIxQklCejZkOHVRbFI1Z2hEQ1g3NjZEWFVGaWxOMlZFTllvOEUxVzVwZ1p5bzhRMF9SZHVKM0FZektZNUhqeVNkd2tFa25kUkZqdjJQTGVRX0VtNWw2Y2JnQVNMU05IbEstOTVxcS1FNWpvOVpsMnBjR3VlOHRjbUp5dmQzR0dIMURRWHo5cHhmczhBeDVuYk43M096NWxXSkg2clRkeFl6cGFZYVFoYlFuSXg5MGNFOXlpSDRQbUstN00yNV93OXRfdERjcTh6YVhRaWdpbHhGb1lRbTJhejVCcVh5S2hzY0Nr?oc=5"
     },
     {
-      "title": "台股今年狂飆逼近5萬點大關後急殺史上最大漲跌點紀錄接連改寫| 證券 - 中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fcHBTeEZzZzMxWGVKN21QcmVzSDlGNUJ1X01kdV9vXzViZW5VU3ZVYnpjM190MEhHZ3BYaWRMa1dWM2IwYTRzRkVTakdIUmtwWGllYVBMSWFobWRlOGc?oc=5"
+      "title": "台股破底翻確立短底 AI概念股續扮主流 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RdHJ3VENvU1Ftby03UExXT19FNkg2WkJIaVlUQXBDX0E3UVliUDlYNEhHbGNlWHE3SVVkYzVoX0Y4cEhrVEJxVS1jWkVYNGo5S3FCU0ZGaXhlWnR2X2xz0gFkQVVfeXFMUF9EZm1DOEljWklySVZpT1Y0OFJ0eGZCdi1mZEpyU185ekhxbmFHYnNNQWJpS2hwc0pIckxlMnVWUWFRWUhraTFuQTAyZmw3d282Z3hRblpIRG1zeFZaRmVYUUdlWA?oc=5"
     },
     {
-      "title": "短期2度大漲更要提防？美股再現罕見走勢、前9次隔月結局曝 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxPeDUwY1J2bFFJa3plYUozTF9oSFU5WmpweVZBdFRrMmZtSjBPdV9qTjk4ejNVeUtBbVJPT194NWhIUHFtWmJzVjVkeXB5Wmdfc25tRnlCTEdPUkM1QWFpTUZaMWNKVFNLV3Y3d3kwU1RYeDR3YmRaYnRYNXhHSFg5d3BUSzBlRXpLbkJIWWU3OGFnVWhkNlhWRC1hc05OOFZqWlQtdWFoMnFMWGxUZnR2NFNnZHNVUElSY243c0g4NXM3MzlfbGlLa3ZxX2lNcEtla0tMSEcwWTloSnlFTWVHWWs2QjB4VEJFb2FuLVRrVWxJbExPTDRkOWFiNzRpMDgycnRWY3FsZFdobERvd1NQbnJZSHpLaVJQV0g1TGZ4ZDBRdW5aaWJiVHpZcXJRbTI0TGxzUkV5QmRIb1ozM3E3YXdYc3lDM1BYekJGZmU3a191bzFaMmR4RGtlX1F5bkVVNXRHX0Jxb0l5T2loWHg2bWdpd2lUdmhSWWhfM3BxSXQ?oc=5"
-    },
-    {
-      "title": "比特幣長期持有者近30天累計轉移超184萬枚BTC，創2020年以來新高 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xbjltZEgwb2NOMi16cG15NUFrbTNKUEIxR3FFWmxTc2txV3RVb2pFbl82OHhmMGlfdUxBbEhDSnVsSV9mb294UF9qWmlJNFk?oc=5"
+      "title": "比特幣投資者帳面浮虧超4000億美元，約為2022年熊市峰值的兩倍 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FMFQ5Sm1Ic3dyd3lzb3ZGN1BHVEhtNE5jM0RjU0VSSUdTWUNlNWxxNUlDYVNDMmhnSjNsUDlHdk9ISVJoYzFUT2tzNA?oc=5"
     }
   ]
 }
