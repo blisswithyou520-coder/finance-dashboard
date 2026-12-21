@@ -1,36 +1,36 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/21 07:04",
+  "updated_tw": "12/21 10:02",
   "taiwan": {
     "2330": {
-      "price": 2125.0,
+      "price": 2160.0,
       "change": 35.0,
-      "changePercent": 1.6746
+      "changePercent": 1.6471
     },
     "2454": {
-      "price": 3630.0,
-      "change": 20.0,
-      "changePercent": 0.554
+      "price": 3775.0,
+      "change": 145.0,
+      "changePercent": 3.9945
     },
     "2317": {
-      "price": 222.5,
-      "change": 6.5,
-      "changePercent": 3.0093
+      "price": 222.0,
+      "change": -0.5,
+      "changePercent": -0.2247
     },
     "0050": {
-      "price": 90.0,
-      "change": 0.05,
-      "changePercent": 0.0556
+      "price": 91.7,
+      "change": 1.7,
+      "changePercent": 1.8889
     },
     "00878": {
-      "price": 27.66,
-      "change": -0.07,
-      "changePercent": -0.2524
+      "price": 28.2,
+      "change": 0.54,
+      "changePercent": 1.9523
     },
     "00919": {
-      "price": 25.64,
-      "change": 0.07,
-      "changePercent": 0.2738
+      "price": 26.23,
+      "change": 0.59,
+      "changePercent": 2.3011
     }
   },
   "us": {
@@ -72,44 +72,44 @@
   },
   "crypto": {
     "BTC": {
-      "price": 46120.39,
-      "change": -926.4498,
-      "changePercent": -1.9692
+      "price": 46087.05,
+      "change": -959.7898,
+      "changePercent": -2.0401
     },
     "ETH": {
-      "price": 1529.45,
-      "change": -33.9082,
-      "changePercent": -2.1689
+      "price": 1518.4,
+      "change": -44.9582,
+      "changePercent": -2.8757
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.084,
-      "change": -0.0149,
-      "changePercent": -0.045
+      "price": 33.05,
+      "change": -0.0489,
+      "changePercent": -0.1477
     },
     "JPYTWD": {
-      "price": 0.2024,
-      "change": -0.0025,
-      "changePercent": -1.2379
+      "price": 0.2023,
+      "change": -0.0026,
+      "changePercent": -1.2867
     },
     "EURTWD": {
-      "price": 35.339,
-      "change": -0.1787,
-      "changePercent": -0.503
+      "price": 35.376,
+      "change": -0.1417,
+      "changePercent": -0.3988
     },
     "CNYTWD": {
-      "price": 4.9407,
+      "price": 4.9365,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3677.9,
-    "twd": 3912.0,
-    "tael": 146703.0,
-    "twdTotal": 121680.0,
-    "changePercent": -1.5182
+    "usd": 3690.4,
+    "twd": 3921.0,
+    "tael": 147051.0,
+    "twdTotal": 121968.0,
+    "changePercent": 0.3399
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -121,32 +121,32 @@
       "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxPeDUwY1J2bFFJa3plYUozTF9oSFU5WmpweVZBdFRrMmZtSjBPdV9qTjk4ejNVeUtBbVJPT194NWhIUHFtWmJzVjVkeXB5Wmdfc25tRnlCTEdPUkM1QWFpTUZaMWNKVFNLV3Y3d3kwU1RYeDR3YmRaYnRYNXhHSFg5d3BUSzBlRXpLbkJIWWU3OGFnVWhkNlhWRC1hc05OOFZqWlQtdWFoMnFMWGxUZnR2NFNnZHNVUElSY243c0g4NXM3MzlfbGlLa3ZxX2lNcEtla0tMSEcwWTloSnlFTWVHWWs2QjB4VEJFb2FuLVRrVWxJbExPTDRkOWFiNzRpMDgycnRWY3FsZFdobERvd1NQbnJZSHpLaVJQV0g1TGZ4ZDBRdW5aaWJiVHpZcXJRbTI0TGxzUkV5QmRIb1ozM3E3YXdYc3lDM1BYekJGZmU3a191bzFaMmR4RGtlX1F5bkVVNXRHX0Jxb0l5T2loWHg2bWdpd2lUdmhSWWhfM3BxSXQ?oc=5"
     },
     {
-      "title": "美股逢七必跌？美銀示警2027年熊市 專家估10年報酬腰斬 - 三立新聞",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45andBOFVzX3JZVHZ1Z0ZSeHNOOTBRTjJTSXZKWWtRQndLeENtVXVnVkt4WklnOFhsQlZIbWEwTndoQnc4SmIwandQUQ?oc=5"
+      "title": "美股年底還有漲勢？巴隆點出利多帶動反彈| 全球財經| 全球 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RUVUwZXNIWDItNFdfQTRJN0RKT0M5V05LMnhQOXlTejE4R2RfbUY4Z0tVQWVJTkUzbFVnckROMWRFdUE3X2l1RnRBdF82cm81?oc=5"
+    },
+    {
+      "title": "美股盤後｜市場風險偏好改善、美股延續反彈走勢，四大指數全面收紅1221｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOdElSSk1XcTByOENjaXFHeXJhZURMVm9wU3JFdnFEWWJfZjZBc3p3TFZ5T3dnZ0NBNnJ1WU1OS3lsdklSUnozNkJZdzltYWtwU193YUE3RzNQc0NjTjRnajBENXIzdXVoUFhkTTNKZ0pXQi1TTHFLcWRqRUI4TzFfYkNha2duTmhxUk43Mzd1NUt2Z09DQW42NEQtOEZuWjM2M2pvOFpzWEVxTjdiTjBOemtuN2VxMFNySlZHa19CcjFXRVY5WVpqNE5mMHVpSWhsSDVQaHYxVnQ4dTVCT1VRT1N3bGxCSjcwZzBKdVNZOGpMMTZySTgydEFtR3d0ZE5fbVlieC1BVUtmWXpGZFFQYmxISVBUZW5aQTYzTDVRUWlOYk1aNnRVd1FXUVJ4RTNSdmlJdlhOZUdTVWZWem9aUWVoRG4xS0FaRlBOcWhDNTdrdVlWUm1zcGVJODY2QlhFQjUzYVgtV1VSUjFLbUZiZFVKUVIzWkpZMV8zU3hyWTFqV3Q2RUdka2xBUllZcGlPUm9GNkR2Wl9HdHVJZkI5NlBaaUlNZExDR1JTOHBua3lkeUVDOEQ2dnB4aGxzdlN2WlNBUkdhT19TbjJwa2VrX0Mxc1BNOG56WWZHOXBn?oc=5"
     },
     {
       "title": "晉達環球策略基金 - 環球黃金基金 C 收益股份 - 鉅亨網",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hM3hSZzJnZmx3RzJFWjZBTW9Ta1NfNEFYNkJCdTAybHI1NjRMSENId09VZ1hQQTBMUUFSOC0yUjZSTkhQZ3RQRW9MTlJDZWJrZVZlQzJnVi1XaTA0bmNXS2E0eFE0TUpBdzBuU0R4Y1c1UjVjUUE?oc=5"
     },
     {
-      "title": "美股年底還有漲勢？巴隆點出利多帶動反彈| 全球財經| 全球 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RUVUwZXNIWDItNFdfQTRJN0RKT0M5V05LMnhQOXlTejE4R2RfbUY4Z0tVQWVJTkUzbFVnckROMWRFdUE3X2l1RnRBdF82cm81?oc=5"
+      "title": "美股逢七必跌？美銀示警2027年熊市 專家估10年報酬腰斬 - 三立新聞",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45andBOFVzX3JZVHZ1Z0ZSeHNOOTBRTjJTSXZKWWtRQndLeENtVXVnVkt4WklnOFhsQlZIbWEwTndoQnc4SmIwandQUQ?oc=5"
     },
     {
-      "title": "《貴金屬》COMEX黃金下跌1.5% ETF持倉增加- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzlJWlQyTGNFZUg0aV9SOVliVktEMWRkRUNyUWNtcWxDYkd2REpQVGp1RDhtdFc1UkZZZUtCRk1RR2s0ZHl6aE5BMTltaDdST1hPLUJHQU5acm5EVjBwSmptRGhMeXhpSzUtX0xkMjZjRzMwMFQzal85MzNnNDNCYlM2ZkdMbDloV1oxWEpIVG5mZw?oc=5"
+      "title": "比特幣今年慘跌46% 2027年仍難擺脫低迷行情 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUi1zemhUMVFLQW1tVXBYVUVPMzl2cFpKQ1NDUXhtSTd4TXdEbEtnYjdXQUZwMzN4LXVvZEpNN0E4eG42U3pfdlRKSHlWM1ZmVml5U0RFZk56aXB3RlRCdVJYa2Q2WHgySVJhTzlrT2x5X0kzM2RsMDhuSFJkajhoMDY0N01qWDFTYVE5Q1dsLUw?oc=5"
     },
     {
-      "title": "長期向上！小比例配置比特幣優化效益- 日報 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DNzF6bTZTX1BTcmpIV1A2bjFMVS1lczNFYmZSX0JCN3ZaVjA0eGFwZXB2ZmZYcUpLT2xfV2duYk90Tm5Ca3NmSWdRNmR2SVh4QnRQYWtWTU5pZTBEZ1FB?oc=5"
+      "title": "轉單效應顯靈！台積電上漲35元 台股早盤直攻39K - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mMWpXSjUyM0hlTGRGM1VTd0dzVC1BNkhJMEFacUZLRFU3NXZwZkxWR1AzTG04aWZhLUZCaVpJWE9QbTNLLWNOa0hibVp4LXNhdkNpU2xhekIyT040ZV9z?oc=5"
     },
     {
-      "title": "〈財經週報-時事求是〉新一年的贏家 - 自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PTmlYTktXLXhGUnhVS1BmYmNlc1RKbFgxOHhfaTBrQmRJc2dPbnNVVFBWWjdJM2NsTTNUaDdJLWp6T2V4VFhmd0pCSFBVa3MzZTBJU2M4WTM?oc=5"
-    },
-    {
-      "title": "美股盤後｜美中將展開晶片合作+AI利多連發，費半引領美股四大指數｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQeGxVa1ZXRk9XX1prdU1EYmZ2blBBbDFLVzdtb1hQdk1EcXFTWXh3MU1HT1VMNkFfTWMyRmpHN21vM292eDNBb3A1MU5XQkl4cGYtSE02RG9iS3haSk1BWW1xQzFQZENvOW83NWlPOGZ4dDhoNHY4YUFhMnVmY2JXYm94MGdzZEF1YTBOQnZIZHcyYkgxaGlPUk16ejQxcTBGNjM5ZkNNczRxMy1IRW5ELVIyTFVwUjd1UnI0eS1yc1oyWEU4QXdfaTVhTXZNZUlpRTRpbHFTU1VqM1JlWGI3VGJfa2RKeFdrbE5DeWIxQklCejZkOHVRbFI1Z2hEQ1g3NjZEWFVGaWxOMlZFTllvOEUxVzVwZ1p5bzhRMF9SZHVKM0FZektZNUhqeVNkd2tFa25kUkZqdjJQTGVRX0VtNWw2Y2JnQVNMU05IbEstOTVxcS1FNWpvOVpsMnBjR3VlOHRjbUp5dmQzR0dIMURRWHo5cHhmczhBeDVuYk43M096NWxXSkg2clRkeFl6cGFZYVFoYlFuSXg5MGNFOXlpSDRQbUstN00yNV93OXRfdERjcTh6YVhRaWdpbHhGb1lRbTJhejVCcVh5S2hzY0Nr?oc=5"
+      "title": "金價回檔別急著下車！德銀曝黃金牛市底牌 只有2件事能讓多頭認輸 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZmJCc2N2Y2tsNW1xWGV4WUJJcWxRRFA4Ymh5dThBZE14YjlJVUpkMXA5VV9rcEowZjR1ZnlNRDc3Ukt3TlJBeWZrSFBqRHJvX19pQmJHeGg3eXRHNUtN0gFkQVVfeXFMT0VUdWF3TEhDT3FsaVBZLUVpSzhUS3B1dzNWZERPTVYxZzVlYnFsZVFxUzJocS1PTkZrMVlUNWtqczVVVDZISGdyMUpYLVVDNmZIVmVvMUNGak9YdjVJcWVOeU5RQw?oc=5"
     }
   ]
 }
