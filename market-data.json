@@ -1,115 +1,115 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/22 09:00",
+  "updated_tw": "12/22 15:32",
   "taiwan": {
     "2330": {
-      "price": 2195.0,
-      "change": 70.0,
-      "changePercent": 3.2941
+      "price": 2145.0,
+      "change": -50.0,
+      "changePercent": -2.2779
     },
     "2454": {
-      "price": 3830.0,
-      "change": 200.0,
-      "changePercent": 5.5096
+      "price": 3730.0,
+      "change": -100.0,
+      "changePercent": -2.611
     },
     "2317": {
-      "price": 228.0,
-      "change": 5.5,
-      "changePercent": 2.4719
+      "price": 225.5,
+      "change": -2.5,
+      "changePercent": -1.0965
     },
     "0050": {
-      "price": 93.15,
-      "change": 3.2,
-      "changePercent": 3.5575
+      "price": 90.45,
+      "change": 0.45,
+      "changePercent": 0.5
     },
     "00878": {
-      "price": 28.27,
-      "change": 0.54,
-      "changePercent": 1.9474
+      "price": 27.97,
+      "change": 0.31,
+      "changePercent": 1.1208
     },
     "00919": {
-      "price": 26.29,
-      "change": 0.72,
-      "changePercent": 2.8158
+      "price": 26.15,
+      "change": 0.51,
+      "changePercent": 1.9891
     }
   },
   "us": {
     "NVDA": {
       "price": 141.44,
-      "change": 3.67,
-      "changePercent": 2.6639
+      "change": 0.22,
+      "changePercent": 0.1558
     },
     "AAPL": {
       "price": 342.01,
-      "change": 13.28,
-      "changePercent": 4.0398
+      "change": 4.25,
+      "changePercent": 1.2583
     },
     "TSLA": {
       "price": 391.54,
-      "change": 15.51,
-      "changePercent": 4.1247
+      "change": -1.79,
+      "changePercent": -0.4551
     },
     "QQQ": {
       "price": 677.99,
-      "change": 10.6,
-      "changePercent": 1.5883
+      "change": 0.09,
+      "changePercent": 0.0133
     },
     "SPY": {
       "price": 731.48,
-      "change": 12.34,
-      "changePercent": 1.7159
+      "change": 4.09,
+      "changePercent": 0.5623
     },
     "SCHD": {
       "price": 34.19,
-      "change": 0.5,
-      "changePercent": 1.4841
+      "change": 0.0,
+      "changePercent": 0.0
     },
     "VOO": {
       "price": 672.5,
-      "change": 11.55,
-      "changePercent": 1.7475
+      "change": 1.8,
+      "changePercent": 0.2684
     }
   },
   "crypto": {
     "BTC": {
-      "price": 44857.7,
-      "change": -1548.6281,
-      "changePercent": -3.3371
+      "price": 44881.14,
+      "change": -103.1803,
+      "changePercent": -0.2294
     },
     "ETH": {
-      "price": 1479.5,
-      "change": -60.6575,
-      "changePercent": -3.9384
+      "price": 1451.23,
+      "change": -34.444,
+      "changePercent": -2.3184
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.021,
-      "change": -0.0828,
-      "changePercent": -0.2501
+      "price": 33.113,
+      "change": 0.0092,
+      "changePercent": 0.0278
     },
     "JPYTWD": {
-      "price": 0.2021,
-      "change": -0.0025,
-      "changePercent": -1.233
+      "price": 0.2027,
+      "change": -0.0019,
+      "changePercent": -0.9398
     },
     "EURTWD": {
-      "price": 35.378,
-      "change": 0.991,
-      "changePercent": 2.8819
+      "price": 35.417,
+      "change": 1.03,
+      "changePercent": 2.9953
     },
     "CNYTWD": {
-      "price": 4.928,
+      "price": 4.9414,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3631.5,
-    "twd": 3855.0,
-    "tael": 144577.0,
-    "twdTotal": 119916.0,
-    "changePercent": -1.2616
+    "usd": 3617.5,
+    "twd": 3851.0,
+    "tael": 144421.0,
+    "twdTotal": 119786.0,
+    "changePercent": -0.5061
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -121,32 +121,32 @@
       "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQV2k4RlI5bU4yOUlKOW9XdksxZlBmWElyazk0dlQ0Ump0WHJUYW1rWWZXSERoQ0xVZjVlZTNvR1luT2FneFdfclZlV2RRUWZLTjA3OGdiM3hrS1RwbVFPT0lWb2M4RElfVDB1d0R6Q0xtVXUySUdqdUp4R3g1ZW1SVWNhZkJrbTRRSWVBY2p2djB0ZTJMTnpOU3lOdnRXR2RXN1VmYTR3WVdfZU80WFdTMzNwaXV2UDliNEZJZUxJZUE3eUl1T3ZYSVNmemtkY3JmY3M3cnluQkZRaDdGelZkelNCaEU3QVNaU29VR1FjTzVWdy12LWdiTEVSUEZ2ZWJZRkV4bm9OR3lUdmxjSURTSkotQ1NrMGlmWlczbFcyT3c0WmtqVVdPSHVvNnJlS213eEJteXFmenhDaWRXRlJKd3dITWJncWFzZnBnTmJsU2FZeDJXU21Ec29XeXlVdFBLR2xJaWhfVDZmb1RfZE5uSDN5LXJkUWRkZGc?oc=5"
     },
     {
-      "title": "【1222台股盤前】大盤暴漲千點強攻站回月線！外資回補逾四百億，外本比策略鎖定【6285 啟碁】、【4915 致伸】、【2618 長榮航】｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxQSmJJX19FT0JkVzRFb3lZT2toNFhiSlFiYi0zdV9EU0huVkFOeHBtUHREek9oTGM3QnhHRWd5cWV5QjN0c2ZqcGVJNTIwUkdZcEJQc2ZfN09uRmdyUFdLOEtoVU5qeHZRVGU4OVVhZ1JFbC1LX1JBaVZtb0x5Y1FlRG52VzlnUTZFT0NfVzBnWXBjdU5FbUlrVDF1TnNEWnVDNUxhaGtfQ0Y1aG12aXpkVEhEeG8wQWlHM2tibGJJRUpTWEtTcXczMER0eVNaeDk4b2wtTHZWTmp4WWVSR2RIS0VoN2JVRF9USEpVSWJwc3F3U0tEZjhLRUgxOVhVQkVVZENWNUxZc0VLazEtbEpPNE1wSDU3c2g4QVZoZ1dxQXNSVlFNcm1IWmNNcTZ4UjBINVBpUUZlYXNQZ3VmeEYwTFBOSHFyREV3WmU4X1JNb0xYby1LWE9qY2NvWHlNNElMWVI1d2JHX0NlQW5xZlF6YlZlbU1PbkZUd3NuUjJtaEp6QzllODNuWlhIYXRIb3pWNXNqTXFuUHdaY1BuczVDMERfdzRqRnowaGFJVlYydXJYbjlFclpYQkJXSl9oSDFma2l3M3JxR1p4Q2VHdnF2Umd1OEQxeU55SlBqOVlMVFRlNTZNdkFQYXRnR0xWOFB3YV9IYlRQdVhxMlhoejhWX2lnbDRGWUNKV2tTNUN1Q3FzcjBQVzhqSkhENHhoZmpoQ3VydlI3WU1XN2tVOUZQME9nTGtYbHhyYjJxdlZBSi1hc2pKbFBiU2FDZ191NG9vbHZnUFpjZWU4M0hobS1lRVNyQWRQelJYclNyUGFRSWNVV0U?oc=5"
+      "title": "黃金慘了！今年狂跌「這麼多」恐寫1最糟紀錄 明年不太妙 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FTHZBU0djcWlDcjlsQ2VvYmtvZVg2dUFRTWE2OVFkalpFVzAxZUdtT3RhQXZEOEpGenE5Sy1UV2JpLVlLb3lyZVlmRXB0ZGY2MHNtUllmbTdUNzl2SmhV0gFkQVVfeXFMTXhqbTl5VEstWW4xcDFzU3lFc0tsbjFmRzRZSWUxNU9lOUg4MHU5aTZ4Y2pWWTlJbXJocFp4bzdyd3laR3o5RFlkTnhmYzAzRnVSYTBzS01lMXQtaGdDMG9CZEM0Ng?oc=5"
     },
     {
-      "title": "美股早盤／費半逆勢下挫、Anthropic首入納指 股價摔8% - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13cllEeEpSZ1pTd2RHZ2VSX0dHbDN5RUQ4eVdfT2pmTFZpSXZKSmlRRW96OHd2Tnd1WXNfRW9GV19MZExoZUVrZ1AxVnpqWFQ1?oc=5"
-    },
-    {
-      "title": "〈美股盤後〉美眾院通過晶片管制法案！費半逆勢收黑 那指重返25000點 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14SlNlN1hRQjZfdkhYRXl5eWU2YWxXeFNxSTlkdmRQUVdkQlZUY2xCVzhpVWhfWnlNcV9faUdoc2VoakpxOHFHcUJyaU92LU0?oc=5"
-    },
-    {
-      "title": "聖誕行情開跑！AI信心帶動美股多收高 晶片管制通過費半獨黑 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNNDRpN2Z0ZUFxd1dmTElGUWdscXNiOWZYZF9ESFQtWWlUV3ZybnBDZGNLU2hBb0NMQ0xlLWVRR1I0MkVFZmZYcEQtQ3NndFJVbnVXNElBTFhIa21PR3BBTkdoQ0hqREtWMElDRXJaZVJUQ2tFRUdLSkN3TjhQcGNvOXBkT1Vtb3lvUTVnYUl3ZzN4RnlUR1FpZlZHcG9Ca29IYUNEaWlrWHNzQ0o2eEpveEJKVzJyeW92aDRjbXRuREFFQ1RtTHp4R2FpWWwxVDByVUFsci1mUUpXWk1WWEVpcE5DUG1udkpvMWpGMTA4N3ptV2l0TF9fVFRSMEZBYnZDcGpKdGJBRnFpZ2lheXEwVS1vXzFXYnI2bWJaWGxhNGJpTzYxb3dOaVk4SFFsMHFLQU8yNTdpb2dmT0UwWUJIWk1fNFBlQmh4RkdHUTAwNGZSS19OZXNQR3NEODlDMTREQWxQNWc2QjFhaWxTSXlJVG9TOV8yX2dnQzR3U3pCekhBVE5RanJoMVFjOE0?oc=5"
+      "title": "2026全球投資市場回顧黃金跌近17%、美元走強| 財經焦點 - newsworld.com.tw",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1eUtOMndMNE9YZThpRFVHN2owVDRGdGs0eUw5TXBHYnpzWmphTHpnb0JGejNHX1ZGeWR4ZnJIc2pvX05razJPVG5mdHNINzRleW1NVlExdVFWQQ?oc=5"
     },
     {
       "title": "美股盤後｜科技股回穩帶動美股走揚，道瓊、標普、那指連四日收紅1222｜豐雲學堂2026 年 12 月 - 永豐金證券",
       "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOVnBjY01LeFRoVUpkZndZMlpPSi12VjktRzdlSGpGaGhsM0h1VUF5N3c3eUxPMmFNNDN3dGNnbC0tMEM2ZzdjdEtweXJtQndGN3BNZURtc3M0WWthS0VvM2hsVzVXNExzMWhhS2hjS1VtYXpqckR3RVJXXzVRcmpGdFpFNmVLZnNxQmRHbXdHcHdfRy1wZ2w0YWRaaGI0TkQ0X294SlNlUy1sRTJ4aElTamNNblpxWFBfSHo2ZFlHZWVjNUk2azZyV0d4R1AzVTFKekhHb1pNajIwWjlyYmtlaEhXXzNYbDZheEt3VDNiR3hEMHRXM3lIWmRQS09tTkZRd0dyZGZ5YlpKTmJFWTZhVlIxdUNId1c1dXJwT2ZQMDZ5aHQzeUVMYkVPbENJUUVidzhhTXRfRHg2YjZyRWVQbDdiYXRRYmJ0TzlqZ25rb3A3djFRR09mSXpKZkdTVV90X3dOTWozRUJ2X3hDLUN3cVppQzVxWmpUbi1XWUVucnlkTlBzcjNoZThVSXpZUnhwbW1ReVJHb29ZZWFwTEhBRHlEWnkzdFBJaHBXeVNubER6WUV2ZjRYX3JFUTRIOFZzdkh6cGxWSG8?oc=5"
     },
     {
-      "title": "〈美股早盤〉年末行情有戲？科技股帶隊走高 三大指數挑戰連四漲 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96bGtMcUtWM3lqdEdiTk1rZ3dMT3dfMDY1WVNETlZQekdpM2dSdVpscGhjb0hqajNWNEtOQ1R5Q2JSbzRpMTRIS3QxTTd2T3M?oc=5"
+      "title": "【12/22 台股收盤】大跌 853 點失守月線，AI 股重挫、生技逆勢 - 口袋證券",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pVzI4RjhPYmFoRnZBQUhWZnVEQ25JREhGVFhOZ21tN3FPRUdBN3VUaHZIUXlUdGlmMzQyeXBiRDlidHFsdGhBcEZqb3c2eWtXaXVCVnQtTGVBZkNBdndhWEcybFBxdw?oc=5"
+    },
+    {
+      "title": "聖誕行情開跑！AI信心帶動美股多收高 晶片管制通過費半獨黑 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNNDRpN2Z0ZUFxd1dmTElGUWdscXNiOWZYZF9ESFQtWWlUV3ZybnBDZGNLU2hBb0NMQ0xlLWVRR1I0MkVFZmZYcEQtQ3NndFJVbnVXNElBTFhIa21PR3BBTkdoQ0hqREtWMElDRXJaZVJUQ2tFRUdLSkN3TjhQcGNvOXBkT1Vtb3lvUTVnYUl3ZzN4RnlUR1FpZlZHcG9Ca29IYUNEaWlrWHNzQ0o2eEpveEJKVzJyeW92aDRjbXRuREFFQ1RtTHp4R2FpWWwxVDByVUFsci1mUUpXWk1WWEVpcE5DUG1udkpvMWpGMTA4N3ptV2l0TF9fVFRSMEZBYnZDcGpKdGJBRnFpZ2lheXEwVS1vXzFXYnI2bWJaWGxhNGJpTzYxb3dOaVk4SFFsMHFLQU8yNTdpb2dmT0UwWUJIWk1fNFBlQmh4RkdHUTAwNGZSS19OZXNQR3NEODlDMTREQWxQNWc2QjFhaWxTSXlJVG9TOV8yX2dnQzR3U3pCekhBVE5RanJoMVFjOE0?oc=5"
     },
     {
       "title": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQVE11bzdOcVNSQUdZTXZFcklMME9wSFpkZVN5SHlDR29vYl9FSWZROGZ1VVRIQkJIdjhpbEo3WTNBRFFhX0NuNVl4bW53WDBLd2taTHMxbFo2Q0w2eEtlRmJpVGZlM0RTeEVVT0tWc1U3bml0d212SlhhVGc3MENrb2xYLVpuU1pMcmlPV0ZDcXE4M3IzTGRDc2FWRnN0bFp5Qi1tWmFkWno4S2p3RDZCNnVtMENpdnV0aUtSajJhd3J3bXN6ai1RVWJoTDF6VnJWcXBXclc2OWFWc2J3c1B0RGUyczV2UnJfZFE2b3JMWU1UcXR6VkVVektjcmFZM0V2dHR0ODhrSFFmUHNIbFBGLVU0VjZndG1FQ0pWbGxzU1UyX0VfWlQwZm00Y25DMFJnZm9Hb2FxSlgwWnRlZ2UtSjNIWWpvdw?oc=5"
+    },
+    {
+      "title": "【Follow法人】台股終止連四漲兇手是你？外資賣超158億元 由買轉賣 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxNZ2JFdUhKb1F5UVVlTE14dTFqaTMxelJZbEltd1BNbkNPUUptaTRhREJ5T2lObUFQRGxQS3lMNk04aDE3Nm5QS0xTLThJNkZadklRMmVFeDNnUDBvS2N1bnNiQlJqM091eHdpb1doZVE4b1k1T2lwRmxVZlhFSjl5eEo0RmlFcW15VTlRZTd0U2ZNQi1DdXdmZmwzOWZEMG9BV1FsbklGNHQ4ZW5URXFpTnFDS3FaQXpNM1RaRmV1TXA2RTlaSWw4aGJOLVY1anpfSWlhWDFoSlJwbFh3Njg4X0FFeU0wUTBMenVMYnZoWVpOTW5FTndkS2hYRjBvMkFmMTRJZU9Wd2s5SFlpT0x1QjhKQTBDNFlJcUNhWUJfcklXQjNOLW82cUZKR1p5UnpneUpLOWg3N1BESmdNaUFrM1pUMW44UFdRcUNQdmw4RDBoQ0J0Vy1zcDFmQUxjWVdmeFhkbkZVT3FFU2w0ZVM0TXl1djhfWmhWNWpQTk14WVBBWDl5RDRxdU51UUxTM29CVmNnZm45U0FRUndVM3E3Nw?oc=5"
     }
   ]
 }
