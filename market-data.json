@@ -1,115 +1,115 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/22 23:17",
+  "updated_tw": "12/23 04:57",
   "taiwan": {
     "2330": {
       "price": 2145.0,
-      "change": -50.0,
-      "changePercent": -2.2779
+      "change": 20.0,
+      "changePercent": 0.9412
     },
     "2454": {
       "price": 3730.0,
-      "change": -100.0,
-      "changePercent": -2.611
+      "change": 100.0,
+      "changePercent": 2.7548
     },
     "2317": {
       "price": 225.5,
-      "change": -2.5,
-      "changePercent": -1.0965
+      "change": 3.0,
+      "changePercent": 1.3483
     },
     "0050": {
       "price": 90.45,
-      "change": 0.45,
-      "changePercent": 0.5
+      "change": 0.5,
+      "changePercent": 0.5559
     },
     "00878": {
       "price": 27.97,
-      "change": 0.31,
-      "changePercent": 1.1208
+      "change": 0.24,
+      "changePercent": 0.8655
     },
     "00919": {
       "price": 26.15,
-      "change": 0.51,
-      "changePercent": 1.9891
+      "change": 0.58,
+      "changePercent": 2.2683
     }
   },
   "us": {
     "NVDA": {
-      "price": 135.79,
-      "change": -5.65,
-      "changePercent": -3.9946
+      "price": 134.905,
+      "change": -6.535,
+      "changePercent": -4.6203
     },
     "AAPL": {
-      "price": 343.96,
-      "change": 1.95,
-      "changePercent": 0.5702
+      "price": 341.5,
+      "change": -0.51,
+      "changePercent": -0.1491
     },
     "TSLA": {
-      "price": 391.44,
-      "change": -0.1,
-      "changePercent": -0.0255
+      "price": 392.207,
+      "change": 0.667,
+      "changePercent": 0.1704
     },
     "QQQ": {
-      "price": 668.52,
-      "change": -9.47,
-      "changePercent": -1.3968
+      "price": 669.6,
+      "change": -8.39,
+      "changePercent": -1.2375
     },
     "SPY": {
-      "price": 728.34,
-      "change": -3.14,
-      "changePercent": -0.4293
+      "price": 728.95,
+      "change": -2.53,
+      "changePercent": -0.3459
     },
     "SCHD": {
-      "price": 34.35,
-      "change": 0.16,
-      "changePercent": 0.468
+      "price": 34.365,
+      "change": 0.175,
+      "changePercent": 0.5118
     },
     "VOO": {
-      "price": 669.664,
-      "change": -2.836,
-      "changePercent": -0.4217
+      "price": 670.23,
+      "change": -2.27,
+      "changePercent": -0.3375
     }
   },
   "crypto": {
     "BTC": {
-      "price": 45444.14,
-      "change": 459.8197,
-      "changePercent": 1.0222
+      "price": 46913.86,
+      "change": 1929.5397,
+      "changePercent": 4.2894
     },
     "ETH": {
-      "price": 1469.68,
-      "change": -15.994,
-      "changePercent": -1.0765
+      "price": 1520.4,
+      "change": 34.726,
+      "changePercent": 2.3374
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.098,
-      "change": -0.0058,
-      "changePercent": -0.0175
+      "price": 33.112,
+      "change": 0.0082,
+      "changePercent": 0.0248
     },
     "JPYTWD": {
-      "price": 0.2027,
-      "change": -0.0019,
-      "changePercent": -0.9398
+      "price": 0.2026,
+      "change": -0.002,
+      "changePercent": -0.9886
     },
     "EURTWD": {
-      "price": 35.487,
-      "change": 1.1,
-      "changePercent": 3.1989
+      "price": 35.476,
+      "change": 1.089,
+      "changePercent": 3.1669
     },
     "CNYTWD": {
-      "price": 4.9394,
+      "price": 4.9443,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3629.0,
-    "twd": 3862.0,
-    "tael": 144814.0,
-    "twdTotal": 120113.0,
-    "changePercent": -0.1898
+    "usd": 3612.9,
+    "twd": 3846.0,
+    "tael": 144233.0,
+    "twdTotal": 119630.0,
+    "changePercent": -0.6326
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,16 +117,16 @@
   },
   "news": [
     {
+      "title": "【美股盤前1222】 Alphabet與Meta帶動漲勢？PCE將是觀察重點｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNUGNQaEU3c2JRUUpwOGZFdFdBVTNYdWRwdFFtSVhJazRFLU9lMkZtY2JRM2FlMmRzb2JXbk5MRFUyVkkwYXJKTy1NZVI4aDJlZDM4YjAyUW9waDFJXzdQRERWejZsTDhtbF9LVjdWSlhXUk1ralhyS2tIeUx4VWhNbGtRcTRDNUJ4clZWRnc0YTRWbkcxNEN4VTdQdnFTMjBKNFlISTVYRjMzRkpXYVU5eGpEWUNjcVoyMUt6akxYcVpBUUhSaXhPNkd2cG5TMmZqdjJLbEQzamV5UTFOS1hHb1d2MV9QaV9KQV9xNk1LVzdyTjdGdWx5MzBJWVZMRktDS01CTkRXM1ZmYmV4MlE1cHZqZ0FKak04cjVvQnlTT1FlT1hWa19BbUUtZE14eTQtTHpmTjFPZUZrT3lROE5neEw1dTBmUm1tZnh3MGZrWnVaZ2xNc2Rv?oc=5"
+    },
+    {
       "title": "美股早盤／晶片管制法案引擔憂！美股3跌1漲「費半重挫5%」 ASML跌5%、台積電ADR也跌4% - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQNEpVNDVxcWpud1dKNHowT0w2OGh4NUpKMjVpaVMyT1RnZ2RxZGk0Mm1jZk12aDlXTDA0eExubWswdGotT21Zcko2RGgyWEN6Q1VSVmF3TjA3akYzSzFlWVk1MkNnZmF4clVBekxoenF1emtxTnAwaFVKUnZqaFVuUVpPMzNPUkxjTXN2YUM5ckNoQkR3QV8xU3ZZS3BxYjE5b0EwWVJaeGRtNHIxM2tBbV8xRl9qWFZMQ2ZWNDZVcGx0d1RHSnh6ZnhxaDVpcWttS2hubXJLVWJ6Wi1hUTNsUUVsdnVocTJucldPNjRrQ0RoRkpfYXFsTTFPNWZ4SWpjNTNiRjBUVFNyakNxMk1MSlhjZkxCdU9oZHNBTGY0WmVKU1Q2S3V6V0d3LVNlak10bTlyT2hMcU5IWHRMa1VJelp3eWVZZV9lV2szaE1DU2lOa29IQ0UzZ29oY2Fnc0psYmFJX1YzLTBCYU1SSHpXdkZYWQ?oc=5"
     },
     {
-      "title": "美股早盤／費半重挫5%！晶片管制法打斷年末行情 台積電ADR挫低4% - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hRW1qbU00c2pWYVU3U2V5VXJjSGtick1XeHdvSDdlN2VpOGFkazF5TTR6OFZld1pGVnZFSVdKYll1WXEyRGY2V3FtZk0zY2x0?oc=5"
-    },
-    {
-      "title": "【美股盤前1222】 Alphabet與Meta帶動漲勢？PCE將是觀察重點｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNUGNQaEU3c2JRUUpwOGZFdFdBVTNYdWRwdFFtSVhJazRFLU9lMkZtY2JRM2FlMmRzb2JXbk5MRFUyVkkwYXJKTy1NZVI4aDJlZDM4YjAyUW9waDFJXzdQRERWejZsTDhtbF9LVjdWSlhXUk1ralhyS2tIeUx4VWhNbGtRcTRDNUJ4clZWRnc0YTRWbkcxNEN4VTdQdnFTMjBKNFlISTVYRjMzRkpXYVU5eGpEWUNjcVoyMUt6akxYcVpBUUhSaXhPNkd2cG5TMmZqdjJLbEQzamV5UTFOS1hHb1d2MV9QaV9KQV9xNk1LVzdyTjdGdWx5MzBJWVZMRktDS01CTkRXM1ZmYmV4MlE1cHZqZ0FKak04cjVvQnlTT1FlT1hWa19BbUUtZE14eTQtTHpmTjFPZUZrT3lROE5neEw1dTBmUm1tZnh3MGZrWnVaZ2xNc2Rv?oc=5"
+      "title": "美股早盤／晶片管制法打斷年末行情 費半重挫5% | 美股動態 | 國際 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzbm9KMXdnRnZEVy01Zm1PRmtwT01PSHppeFh3d0ZpeWc4YXhHU21vdFhTVlJDMmxjazVsdWhtWlpMdUE3S25PVGN5azI1a2NRQlpBTEtxZFpmSVVz?oc=5"
     },
     {
       "title": "台股挫咧等 晶片管制法案恐慌 那指期貨重挫 台指期狂瀉逾800點 - 自由財經",
@@ -137,16 +137,16 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcTg0NGdERmNDU2RrenhFU0pVY3ZBcUhPZmhjWDNVSW5MQ25KS1MzbjhsbEFPd0ROQmxJVVdKQ0hub0U1WWt4ajI2S2V4cjM0SDB1UWlidEVZbVViclZrb0h5U1JIdkxxTmZoQ01NZlNuS3VJLWRIeVNiUXNrSjVZM090YzktOG8tRkE3QWdB?oc=5"
     },
     {
-      "title": "美股異動｜美國收緊出口限制恐衝擊半導體行業，費城半導體指數跌超5% - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6Y01GT2d5VzJoM01kWHc5TXNoZ2R5V1hDblZ2WkRxSVQyYWpRcGhUeTczZDNxWjllWVExR0RjU3Bncm51NEFpS1REeHBtQS05UXA1TDJrd19senQtdjk5YU55SEJGUEN4M3c?oc=5"
+      "title": "美股若崩盤恐重創加拿大經濟 經濟學家示警2027年將極具挑戰 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNZDZiNklyOTJzbWdfcUp4bGJ3QUdaRm9LejVGWTZxYmQwX2hnckJySUx1ZU9lZDRpQTZjRmFDaGhIZkwxb0RzZy1Ra2VuUzdUVGdQcVJJRUZFbnFjWFhpSk90MWJ6TnN5ZWktZUtqcW1sMm1fUW9aVFg1dlJNM0Z2cXJzLU9JSlFXSzEwajR6RURPSWZmM05oS0pLLUNGalAtbVZINUJsWWVuc3B6RUkzMWpsTll6TlRFaHQwYVpfX3E4ZUR6aGxCbjlrek9Eb2o0UnpGYV9TTjYtamNNMmNMOGNickJBUERmZEdzVmNuc3F6UE5pa2hoUzhYR05uOVVUekdmYTdGQ202VVdmeDRnMnFwVGNTZ183c1dWN0lPT3dOeUFURkE4S1MxTHhib05vZGNFU1QwN1JiUjdJcGprdkNJaExkRWNlS0N0WEE5eXNPT2pkOHdURjhmaGF5RVZVakdGRGluRHRKOTNvNzlUbV9OVTNDVE1uQ1hQU3UyRDV4OW5FN3V1OEpFYWpQdw?oc=5"
     },
     {
-      "title": "比特幣 2027 年如何能重拾上漲動力？ - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KR1dvcnhjU1ozU2F4dTl5ak9zZFpJQXdKLW85RTVMSkg3Q2tYelB6NTZaRllWT2JiTlMtakRPSVRON1JhazExNXR1YkFGZ00?oc=5"
+      "title": "【1221台股盤前】輝達暫時過關激勵台美股齊揚，挑戰月線差一步！央行升息半碼外資回頭買超208億元，營收亮眼法人買鎖定【長華*】【聯發科】【天鈺】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMinAZBVV95cUxPRzFvc013eDNFXzQ1Ul9MaHhmV1g3dXd6cnI3NU85UTFtQ2k1aXQ1eTJ0enllTFg2eG5Kb1I2azBnVmh1SExfcGJiUXE5dFJ6LWFrRWpqRlVHdDVYR00yci1fcDYzUks3OEVTZF9wWXNQazNBLV9ZN1ZNbk0wVHQ4MV9TZlBMMTBjS3ctX2VXNm9OZy1OWG1tZVFITTBQTDBfTktHXzZxYTEzNTJrQXVEMkc3M2pGQmFfaWVZdks3UWxwSnhIcDlXdjJTSEN4N2ZrTnpnLUZlMC1lcFUyN3lZSEFpdGJLOXJqcnRieHdhX2sxTW9wOGhsMEdlcmFCTTdtUFFDTFJJblpsY1FkbHlocXZtUklrQVRJN1pKNXFvcC1BWkxSc3A5WkhOZDQ0LXBJS1V2cE5YX0w3NUROX2xGTDFQZlZ0blkwRXlaRUZ1UjNuMnVaMkh3dkY5TFppT1Y4aGNUYXdlYm9oVnFHOUFJSGVkdWFGT1JvcDRkTnMtWmxqNFhwYkVvSjdEclBlYXE1N3hpbTNpaGl5VWE2bndlQnltOElheFpPVVpJY24wbXJyWWx6eUdfclJPWjVodHpCUG4yaGYwZUJUS1VZbkJkWWNlckRkVjZCd01NblBnSnBLbks4ZnJkbGZDbHBCVmloUmRVUmN3dFU3MXFWcFNBTGFaQnRjdHRrcmVXUUd3aVJObjJBNG9UMEM1OWQtUENpeFpwY3NscnRsLUthVFVxcFNiQUZzcnM1Q1AteEtLYWNONThYOXBIZlNmQ3U3NmV2TGYybXRya1lZRjdwNzluYV9YYXpLdjlxblJxOExVam12VEpHQmI1Y0RNekItbHdPZi1KRFdXY2xzSDFZaURiR1NHeE45RW43cTBkam44ZWhKckc0R0FZTHoyd21lUzJqNHEtMWwtRnVBU3d6SnMtQnVjWWxQSHdPNmh2UmJCaXhPZnBtcnQ1X2dha0dNN2NoNEFyeHFzc3hGeWpQQUpxX2dNdldaeC15bmJoeTN6aVk3SmhhYk5pdGdNYTRESGhEcVNMQ0ttT1diOHBI?oc=5"
     },
     {
-      "title": "美股連四日收紅創10月來最長連勝 標普500指數抹平12月跌幅 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQV2k4RlI5bU4yOUlKOW9XdksxZlBmWElyazk0dlQ0Ump0WHJUYW1rWWZXSERoQ0xVZjVlZTNvR1luT2FneFdfclZlV2RRUWZLTjA3OGdiM3hrS1RwbVFPT0lWb2M4RElfVDB1d0R6Q0xtVXUySUdqdUp4R3g1ZW1SVWNhZkJrbTRRSWVBY2p2djB0ZTJMTnpOU3lOdnRXR2RXN1VmYTR3WVdfZU80WFdTMzNwaXV2UDliNEZJZUxJZUE3eUl1T3ZYSVNmemtkY3JmY3M3cnluQkZRaDdGelZkelNCaEU3QVNaU29VR1FjTzVWdy12LWdiTEVSUEZ2ZWJZRkV4bm9OR3lUdmxjSURTSkotQ1NrMGlmWlczbFcyT3c0WmtqVVdPSHVvNnJlS213eEJteXFmenhDaWRXRlJKd3dITWJncWFzZnBnTmJsU2FZeDJXU21Ec29XeXlVdFBLR2xJaWhfVDZmb1RfZE5uSDN5LXJkUWRkZGc?oc=5"
+      "title": "2027年黃金最新目標價出爐！ING揭「這時候」重頭戲上演 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ObDB3MENWNFYybmJaMVZUTFY2YnEyajdyODFUek42SmtoOG1pVU00Q2FiLUZSRXFjRGM3S3EzYVhtVkJxa1ZGc0xlZlduTU1NNzVtWHhJODVVNmMxQkxF0gFkQVVfeXFMTXBVMHNOa2hoa2NxV2RnNGFmZWtyZlBQa1VMVHo4NkhvVnhtQmstOW41LU1peG83MkJBX0xKZHpIdUQ2dFZHdVlYcDdZUEtTczJ6RThfNjNwZkFGSHRuUHI5emt5Tg?oc=5"
     }
   ]
 }
