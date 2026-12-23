@@ -1,36 +1,36 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/23 09:09",
+  "updated_tw": "12/23 15:14",
   "taiwan": {
     "2330": {
-      "price": 2145.0,
-      "change": -50.0,
-      "changePercent": -2.2779
+      "price": 2065.0,
+      "change": -80.0,
+      "changePercent": -3.7296
     },
     "2454": {
-      "price": 3730.0,
-      "change": -100.0,
-      "changePercent": -2.611
+      "price": 3510.0,
+      "change": -220.0,
+      "changePercent": -5.8981
     },
     "2317": {
-      "price": 225.5,
-      "change": -2.5,
-      "changePercent": -1.0965
+      "price": 219.5,
+      "change": -6.0,
+      "changePercent": -2.6608
     },
     "0050": {
-      "price": 90.45,
-      "change": 0.5,
-      "changePercent": 0.5559
+      "price": 87.05,
+      "change": -2.95,
+      "changePercent": -3.2778
     },
     "00878": {
-      "price": 27.97,
-      "change": 0.24,
-      "changePercent": 0.8655
+      "price": 27.45,
+      "change": -0.21,
+      "changePercent": -0.7592
     },
     "00919": {
-      "price": 26.15,
-      "change": 0.58,
-      "changePercent": 2.2683
+      "price": 25.87,
+      "change": 0.23,
+      "changePercent": 0.897
     }
   },
   "us": {
@@ -72,44 +72,44 @@
   },
   "crypto": {
     "BTC": {
-      "price": 47345.76,
-      "change": 2361.4397,
-      "changePercent": 5.2495
+      "price": 47279.48,
+      "change": -704.0395,
+      "changePercent": -1.4673
     },
     "ETH": {
-      "price": 1522.59,
-      "change": 36.916,
-      "changePercent": 2.4848
+      "price": 1521.0,
+      "change": -24.0103,
+      "changePercent": -1.5541
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.086,
-      "change": 0.0703,
-      "changePercent": 0.2129
+      "price": 33.104,
+      "change": 0.0883,
+      "changePercent": 0.2674
     },
     "JPYTWD": {
-      "price": 0.2024,
-      "change": -0.0018,
-      "changePercent": -0.8703
+      "price": 0.2026,
+      "change": -0.0016,
+      "changePercent": -0.7724
     },
     "EURTWD": {
-      "price": 35.424,
-      "change": 0.0836,
-      "changePercent": 0.2366
+      "price": 35.406,
+      "change": 0.0656,
+      "changePercent": 0.1857
     },
     "CNYTWD": {
-      "price": 4.939,
+      "price": 4.9437,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3618.9,
-    "twd": 3850.0,
-    "tael": 144359.0,
-    "twdTotal": 119735.0,
-    "changePercent": 0.3216
+    "usd": 3607.3,
+    "twd": 3839.0,
+    "tael": 143974.0,
+    "twdTotal": 119416.0,
+    "changePercent": -0.0
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,32 +117,32 @@
   },
   "news": [
     {
-      "title": "美股別只押AI晶片！00924年度換股洩訊號：4大產業正接棒 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQX3VIMnFBRU4zZlMxNFl6T0liZnY0dnhsMGVUdDVESFYxN0xfcmFpaGJMSWZxeEJKZDBjaG1PVGRKbTJPU3dXd0JyWnhsRDh2cWMxN0s2QTZ0VUU0ZzhIZTVZZUk5OVpjRmpLbzRNaW1ZWkNNd2w2LV9OdUdHOF9QOHNJMUtwU215ak1qOXAySzFOYlZ6Z09qVUhSWXVHenZaSVJUZ2FTd0xRb2pTdnZaR1JJcXE1RHJjN1JWckp5MGF2WjcxMUFVcFF4TFVXTjY1bEJ1SmEweDJqZzFpLVhfeVFyTGdVekxhUU1aaWFaM3ZQZUl1b0lBM096TUx6U1lQY1E1QTlNNE5GVkltWk1IRUdSZTFETkp3aU93R1BpZFp4TDFRR0JMa1ZnWlM5LW40VFlqZERkTWJSeEdTSHZnX0dhNHVSMXZpZnEyalFmc280UEVnQmxuVg?oc=5"
+      "title": "美股盤後｜擔憂晶片出口管制前景、輝達信評遭調降，四大指數收黑1223｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPYjd1X0V6WlNpSVZCNk8zZXVMakNiWmpjdzJ4TlJ6VUtGRU1WcldPcGdHSzFTU3NOaTIxazRxT2JnVW92WGZkRXRPQ3ROQm9ZT24xZXFUOWtoS0swVEU5RUlmTmdzdjFYREVjQXE2bVlSMnNwSXBZVFNvRUxzZzA2anBxRml5bGY2c1ZvU0k4NE9aNkw2em9CbWdGaEptcnVrUEZYQzFWX0ZGbHVfTkN3UVl1eGk2YTVHaHo0NnJZcWNfd2FyN2tlR3ZXalJIeENxRlRWekJ1OTZ2UGhaaXdGZWNIZ1JSeHdlNEhuR0pwanp2Nk9ldXZxd0FDTHZ0bGl5azRDX2xEZ1dpd201N0N2WTAwdnY5UERkeXVaV0M1aGlGZWtPbXJ2bFV6UzU1dndPQW0wVEwzT3BzTUpuWm1neFJiT2N6VlRLT3pUTUNhUkpLWHlXVVdabzIyLVdXQXc1UGJIOVB5SG9ZSnJXcXpsdy1LUzFTeW9ZMjVIZWRDcFg5c3NGeGpaT2NZei1OZ3pySXZlb191bU9EZzNkRXl6ZkpLSHo5OVJaM3NYN2NEaVBId29NOG5iRGN0NHVMWWllcTE5VGVrV2lOcWhzZTNjLU1tQQ?oc=5"
+    },
+    {
+      "title": "美股回檔恐迎熊市 逆向投資策略逢低尋找安全邊際 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQSFpIdVdUUDc3NzZSMzF6bklPQWZqb1hVZnFDdV9fMlM3N1Y2dmFzajB5cnhhVU15blp1UnhzTXFHaGprWUFmaDJWYUgxcnRWZGtyck91SGp0RWlvcG9uQ0EycVBLZWN5cGJCeTNKY3duODJnSTM2N3A3N2tBblloYnJWVnBUZkFoYmlqanIwZ216T2RHYmlBb1dZNlQ1WGhqT1B1TF84dFViMDVOWjZtZ3FKNVdMcU9Dem5kcVpRdHVpT3ZySElORXlUX2x4ZHk4LTdoYThwSS00Vlo5YzRkQ1djOXMxaTk4bjl2ZDJqam92d1NvcVdMTEtXQ05xd2lRQWR0Tnd0Sk5SRWl1TmtHTWZ1dGlubnhfOUtZN3JVSDZKV1lIc3Q3Y2xYbEZ6SjJxUzhfZ3hzUUtIZ3lRd1F1QUFpUE4zQ2EzNEN6bnowR2Q2U0hnTGluU3hWaDFMMGxkUmFEOA?oc=5"
+    },
+    {
+      "title": "美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SaVZHTlc0YjA0MExWWVJLM2xicjN5MHBGdFhuR0NOS05XWU1jOHBhMFR1YVpFWGVuQVFFYWZKZHhEM05mZl8xTThtWHVwZDdlRVE1S2lhcXBveTU00gFiQVVfeXFMTVlTcW9faGZ0bjFMQnJNTmVUSzBVU1hJdTJPM19HRXFoRkJrMnVRZUFoOEZqalpBN3I4Z2tpQnRXZUhCX1JJWC1lYUtITnNyNnZfdmdNMVlwY2oyVFVveVF2TlE?oc=5"
     },
     {
       "title": "美股收盤》晶片管制法案衝擊！費半重挫4.57％ 台積電ADR跌逾3％ - 自由財經",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKd2NxckRiUVhueG9ueHNuWGJwQldKUXFURWFwVERTOUdBa2xCSEN3YnF5QnhMTE4wR3Q3N0taQTdSQTI5VHlVeHptZGxMRTJ6cUJkSWpKZHVBMUZRZ2400gFkQVVfeXFMTXA0VEFUcmFCaVpEby1ubVQ1N09QM1FmaGN0ekNPZXBEaUZ3MmRNdDB2Y2pTbkJpWGktRWpkSDJ3dzUwMXV3RmZPbUlJS0tSU0kyWjkzM3JUQXYxUlg4RTZTdUl0Uw?oc=5"
     },
     {
-      "title": "美股進場良機來了？外媒曝台積電內部人士最近在「這價位」買進| 全球財經| 全球 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3S19YSFR5dVI4SE4yNDdicm1vNXBHZHNnc3BMeVEtaFZpbnJLY1ZrYlA3OW5YN0Z4Xzk1TUdKdVpKUkZleHQ0Rkptc2poSHFO?oc=5"
+      "title": "黃金反彈可能搶跑美聯儲！道明證券勾勒2027年5000美元路 - 群益期貨",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaDZEWXJ3aWRkdVBzQlYxOElSN01sMnlaQlF5d19DSUVTWXRZZmNPU1laQ1JSSEZqX0xuS2ZnQlNBeW9hd29XZGdtZFBjOW04cDlWb2RCQXJVQkp4X1pnNE1Qbm4tNXhnTTVGLUp0RTNScWlucmFSa052R3R2eWRia2hhb1VWbEh6S3BqRTQzYw?oc=5"
+    },
+    {
+      "title": "美股別只押AI晶片！00924年度換股洩訊號：4大產業正接棒 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQX3VIMnFBRU4zZlMxNFl6T0liZnY0dnhsMGVUdDVESFYxN0xfcmFpaGJMSWZxeEJKZDBjaG1PVGRKbTJPU3dXd0JyWnhsRDh2cWMxN0s2QTZ0VUU0ZzhIZTVZZUk5OVpjRmpLbzRNaW1ZWkNNd2w2LV9OdUdHOF9QOHNJMUtwU215ak1qOXAySzFOYlZ6Z09qVUhSWXVHenZaSVJUZ2FTd0xRb2pTdnZaR1JJcXE1RHJjN1JWckp5MGF2WjcxMUFVcFF4TFVXTjY1bEJ1SmEweDJqZzFpLVhfeVFyTGdVekxhUU1aaWFaM3ZQZUl1b0lBM096TUx6U1lQY1E1QTlNNE5GVkltWk1IRUdSZTFETkp3aU93R1BpZFp4TDFRR0JMa1ZnWlM5LW40VFlqZERkTWJSeEdTSHZnX0dhNHVSMXZpZnEyalFmc280UEVnQmxuVg?oc=5"
     },
     {
       "title": "【美股盤前1222】 Alphabet與Meta帶動漲勢？PCE將是觀察重點｜豐雲學堂 2026 年 12 月 - 永豐金證券",
       "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNUGNQaEU3c2JRUUpwOGZFdFdBVTNYdWRwdFFtSVhJazRFLU9lMkZtY2JRM2FlMmRzb2JXbk5MRFUyVkkwYXJKTy1NZVI4aDJlZDM4YjAyUW9waDFJXzdQRERWejZsTDhtbF9LVjdWSlhXUk1ralhyS2tIeUx4VWhNbGtRcTRDNUJ4clZWRnc0YTRWbkcxNEN4VTdQdnFTMjBKNFlISTVYRjMzRkpXYVU5eGpEWUNjcVoyMUt6akxYcVpBUUhSaXhPNkd2cG5TMmZqdjJLbEQzamV5UTFOS1hHb1d2MV9QaV9KQV9xNk1LVzdyTjdGdWx5MzBJWVZMRktDS01CTkRXM1ZmYmV4MlE1cHZqZ0FKak04cjVvQnlTT1FlT1hWa19BbUUtZE14eTQtTHpmTjFPZUZrT3lROE5neEw1dTBmUm1tZnh3MGZrWnVaZ2xNc2Rv?oc=5"
-    },
-    {
-      "title": "〈美股盤後〉輝達遭標普降評重挫4.6% 費半摔逾4% 那指終結連四紅 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqTUJMS2VlSEtMaXVhN05tLWFYLVZiLXdDd0pmRVhQNEhYSE1TZkh3M2JoUW5JdVViS2twQ0pFekVuTjhWelp1emFBckNlQVE?oc=5"
-    },
-    {
-      "title": "美股收盘光模块/高速互联、半导体与存储普跌，Coherent跌超12% - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EZ3gwV2NWMlVkdG94SUZDM3JSU2JhclFuRU9rYU1VQllfLTNsN21RMDNGUC1lTTR4c1EweXlSOUEwWkYwNTFrbVkxZ19oSk9fSTNoaUpUWlQ2SExTdmcyY3dxcUd2Zw?oc=5"
-    },
-    {
-      "title": "Anthropic襄助抗量子攻擊 比特幣爆軋空 Zcash飆 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHZFZEJNTHVGR0xkMG44QS14cGlRRVota0hqeHVieFk2eC1rUmJfU1VmZXdUZFdTOVFVbUhvanFHNUJpV0VDdDFKUURQY25oNmx1SGtZSHpiNllwUDVpdy11U1N4YlJzeEFncDNGSG10MGxEVE5BV0xkQlo2NkN4N2tiZEx2VjFWTnBMbm9hbjlCdw?oc=5"
     },
     {
       "title": "美股早盤／晶片管制法案引擔憂！美股3跌1漲「費半重挫5%」 ASML跌5%、台積電ADR也跌4% - Yahoo股市",
