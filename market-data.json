@@ -1,21 +1,21 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/23 04:57",
+  "updated_tw": "12/23 09:09",
   "taiwan": {
     "2330": {
       "price": 2145.0,
-      "change": 20.0,
-      "changePercent": 0.9412
+      "change": -50.0,
+      "changePercent": -2.2779
     },
     "2454": {
       "price": 3730.0,
-      "change": 100.0,
-      "changePercent": 2.7548
+      "change": -100.0,
+      "changePercent": -2.611
     },
     "2317": {
       "price": 225.5,
-      "change": 3.0,
-      "changePercent": 1.3483
+      "change": -2.5,
+      "changePercent": -1.0965
     },
     "0050": {
       "price": 90.45,
@@ -35,81 +35,81 @@
   },
   "us": {
     "NVDA": {
-      "price": 134.905,
-      "change": -6.535,
-      "changePercent": -4.6203
+      "price": 134.93,
+      "change": -6.29,
+      "changePercent": -4.454
     },
     "AAPL": {
-      "price": 341.5,
-      "change": -0.51,
-      "changePercent": -0.1491
+      "price": 341.54,
+      "change": 3.78,
+      "changePercent": 1.1191
     },
     "TSLA": {
-      "price": 392.207,
-      "change": 0.667,
-      "changePercent": 0.1704
+      "price": 392.16,
+      "change": -1.17,
+      "changePercent": -0.2975
     },
     "QQQ": {
-      "price": 669.6,
-      "change": -8.39,
-      "changePercent": -1.2375
+      "price": 669.19,
+      "change": -8.71,
+      "changePercent": -1.2849
     },
     "SPY": {
-      "price": 728.95,
-      "change": -2.53,
-      "changePercent": -0.3459
+      "price": 728.7,
+      "change": 1.31,
+      "changePercent": 0.1801
     },
     "SCHD": {
-      "price": 34.365,
-      "change": 0.175,
-      "changePercent": 0.5118
+      "price": 34.34,
+      "change": 0.15,
+      "changePercent": 0.4387
     },
     "VOO": {
-      "price": 670.23,
-      "change": -2.27,
-      "changePercent": -0.3375
+      "price": 669.94,
+      "change": -0.76,
+      "changePercent": -0.1133
     }
   },
   "crypto": {
     "BTC": {
-      "price": 46913.86,
-      "change": 1929.5397,
-      "changePercent": 4.2894
+      "price": 47345.76,
+      "change": 2361.4397,
+      "changePercent": 5.2495
     },
     "ETH": {
-      "price": 1520.4,
-      "change": 34.726,
-      "changePercent": 2.3374
+      "price": 1522.59,
+      "change": 36.916,
+      "changePercent": 2.4848
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.112,
-      "change": 0.0082,
-      "changePercent": 0.0248
+      "price": 33.086,
+      "change": 0.0703,
+      "changePercent": 0.2129
     },
     "JPYTWD": {
-      "price": 0.2026,
-      "change": -0.002,
-      "changePercent": -0.9886
+      "price": 0.2024,
+      "change": -0.0018,
+      "changePercent": -0.8703
     },
     "EURTWD": {
-      "price": 35.476,
-      "change": 1.089,
-      "changePercent": 3.1669
+      "price": 35.424,
+      "change": 0.0836,
+      "changePercent": 0.2366
     },
     "CNYTWD": {
-      "price": 4.9443,
+      "price": 4.939,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3612.9,
-    "twd": 3846.0,
-    "tael": 144233.0,
-    "twdTotal": 119630.0,
-    "changePercent": -0.6326
+    "usd": 3618.9,
+    "twd": 3850.0,
+    "tael": 144359.0,
+    "twdTotal": 119735.0,
+    "changePercent": 0.3216
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
+      "title": "美股別只押AI晶片！00924年度換股洩訊號：4大產業正接棒 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQX3VIMnFBRU4zZlMxNFl6T0liZnY0dnhsMGVUdDVESFYxN0xfcmFpaGJMSWZxeEJKZDBjaG1PVGRKbTJPU3dXd0JyWnhsRDh2cWMxN0s2QTZ0VUU0ZzhIZTVZZUk5OVpjRmpLbzRNaW1ZWkNNd2w2LV9OdUdHOF9QOHNJMUtwU215ak1qOXAySzFOYlZ6Z09qVUhSWXVHenZaSVJUZ2FTd0xRb2pTdnZaR1JJcXE1RHJjN1JWckp5MGF2WjcxMUFVcFF4TFVXTjY1bEJ1SmEweDJqZzFpLVhfeVFyTGdVekxhUU1aaWFaM3ZQZUl1b0lBM096TUx6U1lQY1E1QTlNNE5GVkltWk1IRUdSZTFETkp3aU93R1BpZFp4TDFRR0JMa1ZnWlM5LW40VFlqZERkTWJSeEdTSHZnX0dhNHVSMXZpZnEyalFmc280UEVnQmxuVg?oc=5"
+    },
+    {
+      "title": "美股收盤》晶片管制法案衝擊！費半重挫4.57％ 台積電ADR跌逾3％ - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKd2NxckRiUVhueG9ueHNuWGJwQldKUXFURWFwVERTOUdBa2xCSEN3YnF5QnhMTE4wR3Q3N0taQTdSQTI5VHlVeHptZGxMRTJ6cUJkSWpKZHVBMUZRZ2400gFkQVVfeXFMTXA0VEFUcmFCaVpEby1ubVQ1N09QM1FmaGN0ekNPZXBEaUZ3MmRNdDB2Y2pTbkJpWGktRWpkSDJ3dzUwMXV3RmZPbUlJS0tSU0kyWjkzM3JUQXYxUlg4RTZTdUl0Uw?oc=5"
+    },
+    {
+      "title": "美股進場良機來了？外媒曝台積電內部人士最近在「這價位」買進| 全球財經| 全球 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3S19YSFR5dVI4SE4yNDdicm1vNXBHZHNnc3BMeVEtaFZpbnJLY1ZrYlA3OW5YN0Z4Xzk1TUdKdVpKUkZleHQ0Rkptc2poSHFO?oc=5"
+    },
+    {
       "title": "【美股盤前1222】 Alphabet與Meta帶動漲勢？PCE將是觀察重點｜豐雲學堂 2026 年 12 月 - 永豐金證券",
       "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNUGNQaEU3c2JRUUpwOGZFdFdBVTNYdWRwdFFtSVhJazRFLU9lMkZtY2JRM2FlMmRzb2JXbk5MRFUyVkkwYXJKTy1NZVI4aDJlZDM4YjAyUW9waDFJXzdQRERWejZsTDhtbF9LVjdWSlhXUk1ralhyS2tIeUx4VWhNbGtRcTRDNUJ4clZWRnc0YTRWbkcxNEN4VTdQdnFTMjBKNFlISTVYRjMzRkpXYVU5eGpEWUNjcVoyMUt6akxYcVpBUUhSaXhPNkd2cG5TMmZqdjJLbEQzamV5UTFOS1hHb1d2MV9QaV9KQV9xNk1LVzdyTjdGdWx5MzBJWVZMRktDS01CTkRXM1ZmYmV4MlE1cHZqZ0FKak04cjVvQnlTT1FlT1hWa19BbUUtZE14eTQtTHpmTjFPZUZrT3lROE5neEw1dTBmUm1tZnh3MGZrWnVaZ2xNc2Rv?oc=5"
     },
     {
+      "title": "〈美股盤後〉輝達遭標普降評重挫4.6% 費半摔逾4% 那指終結連四紅 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqTUJMS2VlSEtMaXVhN05tLWFYLVZiLXdDd0pmRVhQNEhYSE1TZkh3M2JoUW5JdVViS2twQ0pFekVuTjhWelp1emFBckNlQVE?oc=5"
+    },
+    {
+      "title": "美股收盘光模块/高速互联、半导体与存储普跌，Coherent跌超12% - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EZ3gwV2NWMlVkdG94SUZDM3JSU2JhclFuRU9rYU1VQllfLTNsN21RMDNGUC1lTTR4c1EweXlSOUEwWkYwNTFrbVkxZ19oSk9fSTNoaUpUWlQ2SExTdmcyY3dxcUd2Zw?oc=5"
+    },
+    {
+      "title": "Anthropic襄助抗量子攻擊 比特幣爆軋空 Zcash飆 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHZFZEJNTHVGR0xkMG44QS14cGlRRVota0hqeHVieFk2eC1rUmJfU1VmZXdUZFdTOVFVbUhvanFHNUJpV0VDdDFKUURQY25oNmx1SGtZSHpiNllwUDVpdy11U1N4YlJzeEFncDNGSG10MGxEVE5BV0xkQlo2NkN4N2tiZEx2VjFWTnBMbm9hbjlCdw?oc=5"
+    },
+    {
       "title": "美股早盤／晶片管制法案引擔憂！美股3跌1漲「費半重挫5%」 ASML跌5%、台積電ADR也跌4% - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQNEpVNDVxcWpud1dKNHowT0w2OGh4NUpKMjVpaVMyT1RnZ2RxZGk0Mm1jZk12aDlXTDA0eExubWswdGotT21Zcko2RGgyWEN6Q1VSVmF3TjA3akYzSzFlWVk1MkNnZmF4clVBekxoenF1emtxTnAwaFVKUnZqaFVuUVpPMzNPUkxjTXN2YUM5ckNoQkR3QV8xU3ZZS3BxYjE5b0EwWVJaeGRtNHIxM2tBbV8xRl9qWFZMQ2ZWNDZVcGx0d1RHSnh6ZnhxaDVpcWttS2hubXJLVWJ6Wi1hUTNsUUVsdnVocTJucldPNjRrQ0RoRkpfYXFsTTFPNWZ4SWpjNTNiRjBUVFNyakNxMk1MSlhjZkxCdU9oZHNBTGY0WmVKU1Q2S3V6V0d3LVNlak10bTlyT2hMcU5IWHRMa1VJelp3eWVZZV9lV2szaE1DU2lOa29IQ0UzZ29oY2Fnc0psYmFJX1YzLTBCYU1SSHpXdkZYWQ?oc=5"
-    },
-    {
-      "title": "美股早盤／晶片管制法打斷年末行情 費半重挫5% | 美股動態 | 國際 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzbm9KMXdnRnZEVy01Zm1PRmtwT01PSHppeFh3d0ZpeWc4YXhHU21vdFhTVlJDMmxjazVsdWhtWlpMdUE3S25PVGN5azI1a2NRQlpBTEtxZFpmSVVz?oc=5"
-    },
-    {
-      "title": "台股挫咧等 晶片管制法案恐慌 那指期貨重挫 台指期狂瀉逾800點 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50b2wxSkQyQUZsNWFBZnJ1Z3ZaS21UOWVwVDREZkI3MWg0RklodFd4TXU0NWI3eUJWSE1kSkc2R3hoUDJscnJJeUZCNjhUbnB6d2xWSlpXeFJldnM5dnhV0gFkQVVfeXFMTnVyVW8xMFFVSmpHUnRhc251THdFX3c0WG5VTjVfRmpzSXc4TllCRGVXRVktSEN2ZFh0T2hpMi1XelBMelZ4OURKampfbzU3dm5OLTJTQy04RXN4UkJpdUx6d2N5Qg?oc=5"
-    },
-    {
-      "title": "【美股盤前】晶片禁令升級，台積電供應鏈躲得過這一波？（2026.12.22） - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcTg0NGdERmNDU2RrenhFU0pVY3ZBcUhPZmhjWDNVSW5MQ25KS1MzbjhsbEFPd0ROQmxJVVdKQ0hub0U1WWt4ajI2S2V4cjM0SDB1UWlidEVZbVViclZrb0h5U1JIdkxxTmZoQ01NZlNuS3VJLWRIeVNiUXNrSjVZM090YzktOG8tRkE3QWdB?oc=5"
-    },
-    {
-      "title": "美股若崩盤恐重創加拿大經濟 經濟學家示警2027年將極具挑戰 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNZDZiNklyOTJzbWdfcUp4bGJ3QUdaRm9LejVGWTZxYmQwX2hnckJySUx1ZU9lZDRpQTZjRmFDaGhIZkwxb0RzZy1Ra2VuUzdUVGdQcVJJRUZFbnFjWFhpSk90MWJ6TnN5ZWktZUtqcW1sMm1fUW9aVFg1dlJNM0Z2cXJzLU9JSlFXSzEwajR6RURPSWZmM05oS0pLLUNGalAtbVZINUJsWWVuc3B6RUkzMWpsTll6TlRFaHQwYVpfX3E4ZUR6aGxCbjlrek9Eb2o0UnpGYV9TTjYtamNNMmNMOGNickJBUERmZEdzVmNuc3F6UE5pa2hoUzhYR05uOVVUekdmYTdGQ202VVdmeDRnMnFwVGNTZ183c1dWN0lPT3dOeUFURkE4S1MxTHhib05vZGNFU1QwN1JiUjdJcGprdkNJaExkRWNlS0N0WEE5eXNPT2pkOHdURjhmaGF5RVZVakdGRGluRHRKOTNvNzlUbV9OVTNDVE1uQ1hQU3UyRDV4OW5FN3V1OEpFYWpQdw?oc=5"
-    },
-    {
-      "title": "【1221台股盤前】輝達暫時過關激勵台美股齊揚，挑戰月線差一步！央行升息半碼外資回頭買超208億元，營收亮眼法人買鎖定【長華*】【聯發科】【天鈺】｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMinAZBVV95cUxPRzFvc013eDNFXzQ1Ul9MaHhmV1g3dXd6cnI3NU85UTFtQ2k1aXQ1eTJ0enllTFg2eG5Kb1I2azBnVmh1SExfcGJiUXE5dFJ6LWFrRWpqRlVHdDVYR00yci1fcDYzUks3OEVTZF9wWXNQazNBLV9ZN1ZNbk0wVHQ4MV9TZlBMMTBjS3ctX2VXNm9OZy1OWG1tZVFITTBQTDBfTktHXzZxYTEzNTJrQXVEMkc3M2pGQmFfaWVZdks3UWxwSnhIcDlXdjJTSEN4N2ZrTnpnLUZlMC1lcFUyN3lZSEFpdGJLOXJqcnRieHdhX2sxTW9wOGhsMEdlcmFCTTdtUFFDTFJJblpsY1FkbHlocXZtUklrQVRJN1pKNXFvcC1BWkxSc3A5WkhOZDQ0LXBJS1V2cE5YX0w3NUROX2xGTDFQZlZ0blkwRXlaRUZ1UjNuMnVaMkh3dkY5TFppT1Y4aGNUYXdlYm9oVnFHOUFJSGVkdWFGT1JvcDRkTnMtWmxqNFhwYkVvSjdEclBlYXE1N3hpbTNpaGl5VWE2bndlQnltOElheFpPVVpJY24wbXJyWWx6eUdfclJPWjVodHpCUG4yaGYwZUJUS1VZbkJkWWNlckRkVjZCd01NblBnSnBLbks4ZnJkbGZDbHBCVmloUmRVUmN3dFU3MXFWcFNBTGFaQnRjdHRrcmVXUUd3aVJObjJBNG9UMEM1OWQtUENpeFpwY3NscnRsLUthVFVxcFNiQUZzcnM1Q1AteEtLYWNONThYOXBIZlNmQ3U3NmV2TGYybXRya1lZRjdwNzluYV9YYXpLdjlxblJxOExVam12VEpHQmI1Y0RNekItbHdPZi1KRFdXY2xzSDFZaURiR1NHeE45RW43cTBkam44ZWhKckc0R0FZTHoyd21lUzJqNHEtMWwtRnVBU3d6SnMtQnVjWWxQSHdPNmh2UmJCaXhPZnBtcnQ1X2dha0dNN2NoNEFyeHFzc3hGeWpQQUpxX2dNdldaeC15bmJoeTN6aVk3SmhhYk5pdGdNYTRESGhEcVNMQ0ttT1diOHBI?oc=5"
-    },
-    {
-      "title": "2027年黃金最新目標價出爐！ING揭「這時候」重頭戲上演 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ObDB3MENWNFYybmJaMVZUTFY2YnEyajdyODFUek42SmtoOG1pVU00Q2FiLUZSRXFjRGM3S3EzYVhtVkJxa1ZGc0xlZlduTU1NNzVtWHhJODVVNmMxQkxF0gFkQVVfeXFMTXBVMHNOa2hoa2NxV2RnNGFmZWtyZlBQa1VMVHo4NkhvVnhtQmstOW41LU1peG83MkJBX0xKZHpIdUQ2dFZHdVlYcDdZUEtTczJ6RThfNjNwZkFGSHRuUHI5emt5Tg?oc=5"
     }
   ]
 }
