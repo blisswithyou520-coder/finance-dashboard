@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/25 08:32",
+  "updated_tw": "12/25 14:59",
   "taiwan": {
     "2330": {
       "price": 2120.0,
@@ -72,43 +72,43 @@
   },
   "crypto": {
     "BTC": {
-      "price": 49150.8,
-      "change": 2152.0148,
-      "changePercent": 4.5789
+      "price": 49704.45,
+      "change": 2705.6648,
+      "changePercent": 5.7569
     },
     "ETH": {
-      "price": 1557.06,
-      "change": 32.9478,
-      "changePercent": 2.1618
+      "price": 1572.17,
+      "change": 48.0578,
+      "changePercent": 3.1532
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 32.996,
-      "change": -0.0577,
-      "changePercent": -0.1746
+      "price": 32.983,
+      "change": -0.0707,
+      "changePercent": -0.2139
     },
     "JPYTWD": {
-      "price": 0.2017,
-      "change": -0.0026,
-      "changePercent": -1.2543
+      "price": 0.2015,
+      "change": -0.0028,
+      "changePercent": -1.3522
     },
     "EURTWD": {
-      "price": 35.384,
-      "change": 0.1004,
-      "changePercent": 0.2845
+      "price": 35.349,
+      "change": 0.0654,
+      "changePercent": 0.1853
     },
     "CNYTWD": {
-      "price": 4.9503,
+      "price": 4.9409,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
     "usd": 3646.7,
-    "twd": 3869.0,
-    "tael": 145072.0,
-    "twdTotal": 120327.0,
+    "twd": 3867.0,
+    "tael": 145015.0,
+    "twdTotal": 120279.0,
     "changePercent": 0.7765
   },
   "fed": {
@@ -121,32 +121,32 @@
       "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxNZjFQVlBDU2JuLXp5TUNINE9CZV9lOEJkQTRXQ1B0RVRRMUZpaWVXVVhQVUdzVWJYRi1GcVlld3lUWlRYM204VzU1cXUwalNmVjFkVzlocmpQODVKVW9QY012Qk4xcVNpb0s1dXhtckNkenZZQU9rTmlTY0V4NS1PaGVZU19RdHdBb05peEgwczdDLU1qLXVXSlotdWdhVGtSeGRNR0UxSFBXNGhkVnZhOVluei0yanJmUTFtNXNPbDE2c283bTYwZWVMejJvcGxDdTBpTkgyM3g4R2hUMjZiVkd5S1pIRTBSRXI2Z2t0TzBGbWFzV0FpYzEtT2N3SHZFMFNpQmgxc0gxWnJPMTZZZEhYdXNSSWV5ZnJNR2RjRmV6SDllRGkyYllCVGRaRnZ0ZjlBa1VWajNNdGpMV09zNWNLek41ajBDWDZYenIxZHFJa3dSYm5jd2xsWWJlWW9MQUxaTS1EaTA4TmNBQkhZWk5YSHVnRW1PVnpJdmZDUHlRa29oeF9SX1ZaUHE1ZWliLXZsYW1RUnR0cEZvVk9qY05wNlZwTUJhZDhsLQ?oc=5"
     },
     {
-      "title": "美股收盤》迎耶誕行情！道瓊上漲432點 台積電ADR反跌 - 自由財經",
+      "title": "美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低 - 自由財經",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMEdZbm1wR0pQWjVQSHp0Z1BOWS1zWHhVWnZ4SHU4Ui1oSTVLMHItUUpzSWlTZVdubGxmSE9oczFYMThhdzJHLWdXdHpIc3hLZl9CS0tOZmZPdkxnaC1Z0gFkQVVfeXFMTjhSM0lFOXFtOUg5OXM4NmJSaTVBd0t1cTNveHVyR2ZYZnFLdkd2RGROSFRWRmxsd3VGZlZrVy1hd2QxSy1tcDBxY1pBcGU3d0VYZHBfeHZGMHl6MUh2bFMwRy1uag?oc=5"
     },
     {
-      "title": "【1224台股盤後】外資回補強彈逾768點，台股重返38,000大關！明日台股休市，外本比鎖定【材料-KY】、【瑞祺電通】、【中磊】 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxOaklHR0dFZzRrMkhGZUhkYlpXQi1OLUJyN21WN0Z5YkY5dERnR01uNU85UnpJMEJWOF9fdENESnNEbnVReEU4YjU0MmM2SDVCalN6V1A2b2kta210MXZXRjVfbTR2WExyNnd6VWFrRy1rV0ZPRG83ZDdQS0ZaUDZFQTZDNDlucGZsMklUeGxmVVFMd292WUVHVGxqRk9QUHAxM25qYU10bHVJVVg3SmlNcFZPd1ZKMVUxcnFJNUt3SUFWMnBDaXVWZzJxQnpLTnBoTHVUMWFUMkhjcUdpcXFidF9pdFdZVFJvdUNGbk1Id29LMTVKWFc2R3dqTE5YbWFJRnMwMTZ2Y3E3d0lhcm5RazNOaHlyOFExeTh2SFNMWEJNV3k4MXpTX0hlcVpMQ0dQNE5UWkl2azd6eTd0ZFJKN3hyUGxjbXEtTlVYWVduNy1PaU02QWNOSnV4QkRhNXV5YVpVVmtiVHNJSUV5cktFNUlHRGt1NXRNcG1Ddk9GTUFtRlFKM1dSNnludm5VMlN0aWVSUF9KVUdGZ01yQkYxSEpNdDN4Rjg1bG9UTkNLbTE2cTBaNkE1MjYzQTh5YjBwbktxYUVWYzFPaFROb1VVUmUxcW5RQnBBRzFCTjc1WFlOVHEwTmlxeHdzdXJyeHhsTXZacXB0VnBwd2VIaDJKcFkwNFRoREFFRERMUWJEcTZDaWNnQ1B2TkswRTdtVXF6Rk10RFEwVHJuR0FISFJGZzdMOGtuc2VTVVVGQ0M2WFJaMk45Sy1sN0hzZV95Y0JDMWxnbHJhSUEyWDN6NTZFcWhISTg?oc=5"
+      "title": "美股早盤／美股今天提早3小時收盤！四大指數均震盪 晟碟漲逾3%、台指期夜盤上漲200點 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxOTkt0eUFvUXRmQldSdXppc2hEdWktaGNyT0wtb08yLU0zM1MtN3hRREU4SGtsck5fZEc0eTRIZy1Lb0JhUHM2SnJrUGpxTDgtRGsxMG9VeXA0bnByaU44M28wbHpsbXEtMnhKTE9LYWtNYVB6eDZGVDJsUFVDdGR4eFNGTTc0RWdpTVFGSGlZbllDNmd0eG4wSF9JTHB5d2ZMUWprR2lmdFBpZDFOWmdQUzNGVGFpekl4YzRiZ25IRXh4amZmdlF6WnRqeXlqcElGcHFmYURQOHkzNGtpVGJJTm5lUFdfM19IQkpmTENrelRpZWVZdDRmd2xvQjJaVC1qRXYxR2NBLWNjdW1oejQ2VGFnVzJlbVF4YVlTYldZUU5iUXhWZ1Vwa0dFNkstTWZvcDJmQzBraTZPMGloaWlueDdUM19hTE9ybnBfVTk5ajI1cUl4dHhuMW0wVmlIdjIwWWM4S1g0TDVhdm1KMVpadkpKdmlOaExxc040MndRR2pDaWU5a1UwMzRGRGtiY0dvZVp5NzhnMlFiSms2R1Vyc01DM0NualRabXV2ZUJwU2VGTUVZRHdXVTUzZGZUZ3AtNko1T3otT2VpYjA0d0N2M3FVNjRpRldrcUhwQWs1cXlTajlZVWdMLXV1a2xrLTZKWjNZ?oc=5"
     },
     {
-      "title": "美股明年9,000還是7,000點？華爾街多空差近三成AI盛宴面臨兩大考驗| 全球財經| 全球 - udn",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13Tnh4VG5seXNWSEJBOXU3ZVE1OG11WGtZYlQtWlRxVDlsejRRbUI5YWxsbzEwU1d6MVRnbWN6UmlBOHRvRUtYUUQxWFNUcEdm?oc=5"
+      "title": "台股狂彈768點別急著進場？陳嘉偉回補一半空單 下周鎖定這2檔補跌股 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOV21zMEdrYkF4OXM2Vk8tcWY1MVZ6Nnl0Uk1hWmpOSWRiQzRyVWM2eEdLVnFXTGZCclVhSHVYOW9FZEk2X3RGOEVlNVdsMkFVdmY3SEdlZHY4SWtaY1RYaHVfdnRUWXY1V2ZZbHBENUFVeU83UGU1R0txcV9OdnZiN0QyY1Z4RWJZNm4yRnZ3U21Ka3ZxZDZMbHZqYk9wQ2VUOHRpSGEwSWlwa1E0Nm8xTGRwSnZmNHE5Xy05LU9VNWQyWF9TR2llaVVScS1YYjNSZVhXZkZpWF9zYThmSHJ3NkVzNnh0cGpaWFBoOUxNUHhTRm9FcnlUa2t3Qjl4WHBVbnl5UmhpczhiZGhpbDVIS01SUmEzLV9ST0p2QXVUM25UcHAzVElPQWtDSGQydlplWmY2RTRiWlVFVkZLUERsbzlsWFdlY3IxYzV3eGZqTVRKQkJYMEJzNkJBWUxDWFNEVEltWTBIaVJQcW9qS3gzVnExbDl3YmNMSmUwNUJHLXlQQk15R3RrZE9HSkd0ZDZOSWV4bW5BenpjcmpQekhrSnFsOUJZR25C?oc=5"
     },
     {
-      "title": "量子破譯疑慮降溫 比特幣週四強彈近6%逼近5萬美元 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNaWJuRFBHUjFrLUpEVHRZaWJRMDhnUUNUWUVVYldtZXVDSXpVT0s1cU5MMWpwOVgzQUQ3ZldsVXpDZ1BWczFvSGM2Qk03MjdscEtIOXhkVVZSZlJfOTl4cEhybVBDTlR3NG82UFo0aGVEN1VyMTJOMlZOeWhVam1NT0dOcERQQ3VQc2JPck1SVjE0Q0hlM3FrcGdGelRFVnhRMG1FMzhQaHlEVkxjNEYxLUZmSnZ4TUk2eW10NUZqUXliaFkzTmY1SDdOSnI5SzlWMUt5RkFaZEhLYUZtdmRySmFwRk0yTnFQUU1lM3d0N2tiWXFza0JFWi1qd1otelFQOG5iZDNuSmlWNmVCNEdDS0hWbFFRQTFXNWF5dElod2VqYzI2UmN5RE9qS3pOUnVNWmZ5c3RCQXpsYkprbk1wajEyNmJodThvTU9Hb3RDcXBpblROT1E1ZERjaTQ?oc=5"
-    },
-    {
-      "title": "【1221台股盤前】輝達暫時過關激勵台美股齊揚，挑戰月線差一步！央行升息半碼外資回頭買超208億元，營收亮眼法人買鎖定【長華*】【聯發科】【天鈺】｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMinAZBVV95cUxPRzFvc013eDNFXzQ1Ul9MaHhmV1g3dXd6cnI3NU85UTFtQ2k1aXQ1eTJ0enllTFg2eG5Kb1I2azBnVmh1SExfcGJiUXE5dFJ6LWFrRWpqRlVHdDVYR00yci1fcDYzUks3OEVTZF9wWXNQazNBLV9ZN1ZNbk0wVHQ4MV9TZlBMMTBjS3ctX2VXNm9OZy1OWG1tZVFITTBQTDBfTktHXzZxYTEzNTJrQXVEMkc3M2pGQmFfaWVZdks3UWxwSnhIcDlXdjJTSEN4N2ZrTnpnLUZlMC1lcFUyN3lZSEFpdGJLOXJqcnRieHdhX2sxTW9wOGhsMEdlcmFCTTdtUFFDTFJJblpsY1FkbHlocXZtUklrQVRJN1pKNXFvcC1BWkxSc3A5WkhOZDQ0LXBJS1V2cE5YX0w3NUROX2xGTDFQZlZ0blkwRXlaRUZ1UjNuMnVaMkh3dkY5TFppT1Y4aGNUYXdlYm9oVnFHOUFJSGVkdWFGT1JvcDRkTnMtWmxqNFhwYkVvSjdEclBlYXE1N3hpbTNpaGl5VWE2bndlQnltOElheFpPVVpJY24wbXJyWWx6eUdfclJPWjVodHpCUG4yaGYwZUJUS1VZbkJkWWNlckRkVjZCd01NblBnSnBLbks4ZnJkbGZDbHBCVmloUmRVUmN3dFU3MXFWcFNBTGFaQnRjdHRrcmVXUUd3aVJObjJBNG9UMEM1OWQtUENpeFpwY3NscnRsLUthVFVxcFNiQUZzcnM1Q1AteEtLYWNONThYOXBIZlNmQ3U3NmV2TGYybXRya1lZRjdwNzluYV9YYXpLdjlxblJxOExVam12VEpHQmI1Y0RNekItbHdPZi1KRFdXY2xzSDFZaURiR1NHeE45RW43cTBkam44ZWhKckc0R0FZTHoyd21lUzJqNHEtMWwtRnVBU3d6SnMtQnVjWWxQSHdPNmh2UmJCaXhPZnBtcnQ1X2dha0dNN2NoNEFyeHFzc3hGeWpQQUpxX2dNdldaeC15bmJoeTN6aVk3SmhhYk5pdGdNYTRESGhEcVNMQ0ttT1diOHBI?oc=5"
-    },
-    {
-      "title": "美股收盤／耶誕行情來了？標普六天漲6.6%創紀錄川普將簽晶片管制法| 全球財經| 全球 - udn",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3WnBwNkFlcWxteGxsWnp6blh5dDljb3NIUzFUUkFwWnRxR3NLcUdiejVxdUJOUVc5TnJEbHlneG5jOFlvY0xndXRLRWZCM00t?oc=5"
+      "title": "台股跌不下去也漲不上去！他問「限空、跌幅限制全拿掉」會更好？ 內行曝真相：這樣會崩回一萬點 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNYnMwOXhqMXFTaUozbnJVYVViREcteEN4UUJWa2gwTGtNVm9RbVZVbVdJdWJjZ3RfQlNSOHo0a0F2Q1owQjU2RUFqRm1EdGRsN3hlVktLUDVHYk9udGZUTElYRHB2Rm9HcmttVzVsTFNxUzEzVHZ4dU1ObHpVSHR1b3Izd0RKVHI0YldGTWpLOFFTY3p2TGJVUkNuWExkTnJmZ0w3TDR6WHU2TEFPNE1LS0lkUkFQTWVaUDRnYVlRUE1oVU1FQ2RobjhSUkd1RTJTekF4SVl6cDl1TXRIcl95Rk9XaDEtcEoxclZFaEtUcU5qbVd5UVBGNGJxTFUtbzRfd0NYNWpGVmpLbDc2Zms4bjlTcmtNTzhicWNtd2ZPYTVkalR4akdWSUgzRjNUbXM1VC1YQ3cwM2VIVkxFbUo3cmhDQ19qTExNalo4dlZkbHJUZGVDN1VJZ0gwcHRNYjItLVhEcmk5TnFGTWtTc2pPeE5CVlJ4OEstZVl5NDJGTmNlTi0xcGJHT0Vydng?oc=5"
     },
     {
       "title": "90億美元比特幣選擇權耶誕到期 華爾街休市恐爆劇烈震盪 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPaEVJUHZGYUN4Ql9DQ3hnQmxNTmdVd0R2X0Z1Uzg0T2c3c0RMNGxwREEwMno0TlhadnZHZXpCNnBpZHN4OFBPYTlrNElRR0xJMDFlcHp6ZzZLeFNHWENsOWxMWU5GWXkyZzVyU0RqeWcxakFFbWdsb3J4RWE3QzNHcGlKZzNYUERyY3F4LVpCcnhsZmMycWVGcWlLMERiQjV5NzAtVEdodWplaWRPUldFSWo2cURfM2tGZVY4VVNmNUFKZVdwalY3NkIzbTNSU1hBWm5aSlBhSjZGYmc1WDVOT3J2anF1Q3hIOEdSRmg1MU1nZGFsYzlZaGFRR2N4bFdEVHpVakphbXR5TG5mN05oZmZuWG1icl8xQXFEbXFlV3pDX3poaFB2S2dHZHp5VjRHblZvMUJlUkROMmxWaGFPODRaclNuZWpOam1sS2JrMkp0VnNkVFZWRXpRa29jdEFKNW1Pd0lkdF9GQWllUEVIREdDS2w2ZWc1b2llUXowWQ?oc=5"
+    },
+    {
+      "title": "台股有夠震還能狂賺75.7%！14檔基金、ETF報酬率破5成 半導體ETF霸榜 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOQVBGbUVZaHFmZFF5SUxZSC1FM0Q5YjdiVmZQTVZLRjVkVWhDV0lTR0l0bmk0STRMM05FTW82bXBxcjlFazQ2blhQVE43WUQydnNfTkNKUks3c2Y1OVp6YUdNYWwwdXpjY29pQXJaTHptaVdZZkZHQldZU2tkMW9raFNBc09vb3FMZGpqQmJMQ1lXS3hwLW9IUDduQU5nOXktcHNTMGlfN2t2UjlieXRUdU5nUDdhMFFKVVJXSTBrNUVNLU1rbnNoM3E1ajQxS2tlYXYtTDdJQUtibzZOSkF1SGNnM3o4MmxYTzduS040Tk9LT3NsaHhaUG5VMy1zalgyUGpQYmIwV1A5NFpHbXNhb1ZsVTd5RnoyY3JSam1meUc1MnFwSkRmRzg1azJHcWJDS1lvZHJfN3N2U1dlNGx2RXV6MUVMMkpJa29ubnAzVFZsakhMZnpnRm9wdGZWSUxMQ3E0b3VmNGN0dFk4MXdyRU1TeUtXWU1U?oc=5"
+    },
+    {
+      "title": "台股暴漲768點上演慶祝行情！國家隊出清「瑤池金母師兄弟」1.1萬張 再砍0050捲3.7億元 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQYUlwWFJ0cEpIZ25TUkR3MlIyM0NDNXVLeXdFOURRaGlEc2c3TTl1OVBacTdfa0hwVmMwLUpRakdPVGREMFVIMlJmZmJ2d3d2emRwMjhHMXMzQWl4REJtODc2ME5kQjc5UjdEXzZEV3haR01mbHNyMVhsaWE1MURUNi1ITUNqaUNubV9JeHVRaU56M0Q0dFhNZ1g4RjdGUHFtV2RPMmlvNFpNcXdoNlAzanJxc0tHU0ZCa01Rdk1VVmFGNXUxa2E1UW5xZWV1UjlIZzB5UmI3Um9HZnlYNWh2YjltWHd6M09DN1VvMFcyRkd0WTdpM1RCVFJtdGRiQ3laTGY1dnM4cDhvWUNCZ21HTndaZHRGZ0lxNE1ZRjdQeXRrem11QXlXUWo0MkpCR3BDZmtZdUF0ZDFPTzByZFctNGNHZGRnb0d3Q2NmQXU0ZEpDYXlYby1vU1g5M2o1dENYZDZNLTBlTW9ZX0YwVk95eWhGR3h5bXRocFJILVpPczFpcnFKX2hUQ0N4bDI4WHdjUUxR?oc=5"
     }
   ]
 }
