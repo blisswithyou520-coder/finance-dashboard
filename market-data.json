@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/27 08:46",
+  "updated_tw": "12/27 14:51",
   "taiwan": {
     "2330": {
       "price": 2120.0,
@@ -72,14 +72,14 @@
   },
   "crypto": {
     "BTC": {
-      "price": 49348.53,
-      "change": -507.5989,
-      "changePercent": -1.0181
+      "price": 49291.19,
+      "change": -564.9389,
+      "changePercent": -1.1331
     },
     "ETH": {
-      "price": 1580.23,
-      "change": -7.5947,
-      "changePercent": -0.4783
+      "price": 1580.85,
+      "change": -6.9747,
+      "changePercent": -0.4393
     }
   },
   "fx": {
@@ -105,11 +105,11 @@
     }
   },
   "gold": {
-    "usd": 3646.7,
-    "twd": 3867.0,
-    "tael": 145015.0,
-    "twdTotal": 120279.0,
-    "changePercent": 0.7765
+    "usd": 3651.5,
+    "twd": 3872.0,
+    "tael": 145206.0,
+    "twdTotal": 120437.0,
+    "changePercent": 0.9092
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
+      "title": "台股封關前3劇本！小心殺千點 南電、欣興PCB止血4訊號 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQVXNjYmdna0Itc044VW94QjgxWXBMb1d2ZFNxcExROXJsZEkwaHNwXy1jSm1GbjN2MW9JR09YX1AzMUZaTS1Xd1phTnlzRVBfX3lJaVE5anpZS3plUjlacnpGZENIV0MyaUJvanlGZ013OG93dUVhaFVKNDBpa0poRWVRVjBxcHJrcnZGZHZxT0dtU0tzWjJMNXBRZm11S1E3bm42X3ZpODlJclNmcFpxRkFIcEtSWVlVWU93ZDJLNDFZS3NydXNsVlJ3SlhwYnNmMXVrR1lNRjk4NjZreWhHLXZuQkNMNlR3NW5McFNoT3hYNm5fdWxDM1BIRkFabGMtakl6ejloVmlZTTNaajlOdm1qMzd3aUpRWjMzTXNQV0RMWWpJN2J1aGd1cE1rclhxUEpNMHl6MW8tTExvV3F2c0V0SjJuQmpnOG5zX2FQVDFTNGdpUEE?oc=5"
+    },
+    {
+      "title": "觀點：比特幣處於震盪區間上沿，站穩5.1萬美元有望重新轉向看漲 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pX3E3SzF3dVhTWWVlVWRpMDNrVHZPNTVNN0xoYzc3THpFQ2xjal9wRjQwMjZJUmJRSzVweE1zeEVoSFh6Y09MY1o2R3pwcTQ?oc=5"
+    },
+    {
+      "title": "外資狂賣3.4兆元也擋不住！台股今年暴漲9076點 5大歷史紀錄有望一次刷新 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IWm13Ti1YTUhMU3ZXQzU2Rld5cDRSVXh1T0E3dWxyeWVrVnp0NDVBVVVzaGszYzM0OWdYWEFFR2JURDJ5WEF5SmExZWxhM2FJNnJHUnhEaE83OTkzQmh30gFkQVVfeXFMUEQ1N296RkpRbUY2elF0NHBENE4yZmo0enJ5eHBiRWlKbWpMWERyUVZ5T1pRMU1NTUhtb2Z3MnlBXzd2bUlnWV92SDFaWkY4NUFwS2J6ak5weGp6ZUpJUGZXQTYtSQ?oc=5"
+    },
+    {
+      "title": "美股多收高台指期夜盤跌投顧：晶片管制添變數| 產經 - 中央社 CNA",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zNVRQbGtMWnF0ZVlMdHc5ZWdmQzhjckxROXRISTJDckVERE8xTFNSUlA1OWRWLWpfR0Vhd1dYbkh2OVJ5MTdQaDI1YzZEZ3lQSWxvMzFXYk9UdDRKV0E?oc=5"
+    },
+    {
+      "title": "買台積電不再怕買貴！2027年7月台股2大新制上路千元股改1元1檔省很大| 台股雜談| 股市 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yRGhYcXBWR2k4M0FacU5iREF3anktVGEwOEN3aGFvOXIxRFdlc0F4Y3NhVlFMajFlNXpfS3pNUnhodzFUeVFBaXZsT3h3ZWhGNmc?oc=5"
+    },
+    {
+      "title": "台股重返3萬8慎防量縮！專家點名2027鎖定「這3大族群」 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOVmFOVm9tb3Z6cjViQ0lpUWlxZXhoRXFEV3ZzTGd6S0pyVnNUTzc0dXFMcnpDTFRyT1hBMEwtQzd4aXNIWWZyUWVKRXZpcHZOMkU0NXZWM2pRNTNjSTd2RUs5UUIxZURHRVd0TGRyZW9mVzZWbTdQNHpkZ3Rmb2JGT3AtOUNXYXNQMkFSWGlzTFNUTWFLTXBtNUVYTmJYa3Y1c0s4bFlXR3lFcERhaElDVnZnd2dzVEpneTBJU3VONllnRFZ5WnFDZ3g5V21lTFNDQUdJeUxUcERoUUFGaktkZlZfQkF5dW5TWFRVNnp0OE5tZEQzeFZabXQ4Nm1wUXlvbHNaaVFZLUJNdjdzam1xT1JGcXlFQVRRck5RbTZRWlVTQnNSQm9LRS1kUmxvZmJhelJaQ3VoYXJWMENsX3ZlNEpWeDd0dVd0U0h3?oc=5"
+    },
+    {
       "title": "DWS 投資黃金貴金屬股票 USD LC - 鉅亨網",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOTFNSVZTQ2kybUxab2JiUmFnSFpVQWFzQzJBLVZqS0xQT2hZYjRaek1WR3BET3BWRkZNVGJzdXlsTlZZSWg1RWtGY054cGF2bVFySFJkUXVLcWVmamhra1lMaTRDd09OX0Vtc0NfQnFyU19wdUhRUFFNM1dpbmRPeWhWcHZHaXdVQXRwT3NUb0ZjanNUTXV4eWR3RlQwTWRERVFRLWx6U2VSbnFOOE5rcHJ0RU9raXkzdWNMUmZoa2JpOS1UQkxTTm5pWHBUSDc5T2U5SHJYU05uUTJmV1JybENpVQ?oc=5"
     },
     {
-      "title": "晶片禁令重擊科技股 美股卻逆勢走揚原因「大公開」！ - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbmprTkZ1bjlDcHJkN2dHY1RMSXg4NTAydGUyUWJ2RklLQUVraGFRVUZNU0RKV1l6MjYwYnFkOXlmMnpTeGZIbkVacnYxNUl0OHYtd21qb2ZXSThoXzFuY0swNEZkRFdWZVdpLXBiVjd1M0VxNjZEY0dlQjZHQkE2TVItSDhtSlBick9kU0hDcWdlQkpzVExXOGk0QzVqS1UxUEhzeTItMXpMSEhBLWxXTnFkeDRMWFIzS21PV3VwaFBXT3BEWG0telRPNF81aDhDTVVWaGdOMTRScEFUNmdTVnBvMkdjbzlraDNpZDJoTnRzVGlTd2VuLWFhRjZXOXExOHBtcFVnYXBZMDAxYjF6UmRjaGZ0eElWM0l5TGVaYTVFN3paUVBNX0pRbHRVZkdQb0o5X3pwcklrdnJ0ako4ZVN2SUExSjBic3VfRDROeTlGYUVvcHhPdnRn?oc=5"
-    },
-    {
-      "title": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xdVhtczFMbnY3U1V0RE5FczBLUWVSNHBmWVlKT1dicmRmd1pFVmdUbW1NcVpMQkNjeDdhbmtCenhESjd0WGV2NkVxNzNXYlhoaWF4eXJzRFBZUdIBX0FVX3lxTE16RWNkbmNSUkwxc3Izd2lET1NBdUQ0dHpDeW9vTVg3V25qSWhMSEdtNXpuT2VWaEdxVElLMEZ3ZlVpNC1ZaXo4TFJHZzN2QWhVVVJqbk9KMVFDLTRjU3lJ?oc=5"
-    },
-    {
-      "title": "【1223台股盤前】週五台美股休市！盤中衝高走低跌853點、明晚美PCE與GDP登場，主本比鎖定【東捷資訊】【啟碁】【安碁資訊】｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxPM1RlTEZ4a2U4MnVLOHZSQWNIMXdJdTRGVEJ6MTNZRER3WExxTHVZQUVKUkVlaWptcUhQTjkzb2FhM29wOG5Za3RIT0hCcjhuejAzTE1fZm10NmFzUHVwVGh0bnA0OHo5cW9YeGh6OU5zU3Etc2FQTXBUM1A4YjdhZlVpazFJeTFLcHhLMWt3RTlyOFprNk1qSUZGVjZIZzlFM0FpLVN0WG9Mc0FZd0h3V1FVcjlRNkVLZVh2VkZydVRVV3pUZ1RGQm9Nd1FVRG5uLVo2QUZ3VkdyNHRLc1hwZk1GbXpqbDBiZGdUY0thSDJHSTBEMFNyTjRfcWpMXzJ4WHhKcjE4d25ScUdydUNNWldaUFhuMnZ1VVJEMTNuSUhzcElmS0FSSU4wYU5QNmlQZ3V4YzctQnpZMWg2T1E5czNvUjBmSTBTdTZpTnc4MzRmcGZ5UkdjUm9mTEcwNUNrRzNlaVNhSnNNZmZRTmNZQnFZX0JOTk1vZnRGREdBa0tja0phTkJjU2JSMzZVU2ZOSHJNcU1Kb1NWVTNvTzE5OWw3TEFjVGZBa0tTY0tzVVp5RmU5aVFOLU9xcGxSbjBzcnBHNUFvVENUaU9YeTVBNEpwbDh0RW9MS29FQndGNEt2bEJGNC1LdnkydzN0NFVyS1EzLUp3akJnWVlZeXdBNWdVNmU3cmcyaURSMDhRcjhzQjNLbHEtTDZHUmlqWGJvM0RnLU1DaklkTS1ROXJaaWRZcVQ1eF93aUhXbndpVGxNYkFtSGVOMVo3cWlMa01fYnBocU5yaTY3c2pyc0pTcERWQ0RmbnBQdmY1ZHVXdUpoXy1NUFhxZ3hjcUNPYXJ0MXc?oc=5"
-    },
-    {
-      "title": "分析師對美股後市看法- 投資理財 - 香港文匯報",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZlFyYjJxMThheXZQSGJ5a3o2Yk5Dd1ZGanBnSkc3TXEweGc3MVUxcS02b2lSVlB2UEtKb1U5UzRfeXB0cWdEV1JiMDkzeFZiSjZtcFBNdW9GOU5wOThfY21xUGhTTzFRb0pheDNiTFZ5ZkhfSWI0?oc=5"
-    },
-    {
-      "title": "2027年美股還能漲？專家：別掉進「漲多就該跌」的賭徒謬誤 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOUngxY3dWbGZueXNyYXhjZHpCbFktVk8xejQ2bWNiWTl2WW9adGxTTXllNDcta3ktN1k5QVk0Q0RtOG04dUJkalhnS0ZOWmx0TkY1eFpOcjdlZ2hEczNmQW9lMy15a2Z3LVJweFZha1ZfV3NQRXNTNE51a1Jabm1aYjBTZGNZQ0w4bmxWNFY1Mm8tQ21aY2M4dEc4cFpxMFVyRGNRTGdVRkwyZndvdGxYZ3NUQzJKZXVhU3BWLWRVNEZKSFlsR045cnlBQ2c0NFBwcDNSMHY0VGxlejhMbUhLeExDZFRubS1ZTXBpMk5ySmpyaHVWNkZXZTFJMnFFSkF6R1BxYUgtNGVTTEdkTXV2YndQVTVCSUhxa0tvcFJhWlRCR2JaSjVmLVFocXpGejlvclFsUzAxdFM2X2FzRmVKaDBhY0ZHZHFHVWJaTlZzQ0w0b3picHJRTllMb2ZFTlBYc2c?oc=5"
-    },
-    {
-      "title": "美股強彈慶耶誕 半導體卻黯然 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qcnljRUZJb0JKY09Eem5LRlo3dXZaTXlxLUkweGc1UE1DN0t5V25kQzBTcmtlQjdyMVI2clNWMWhCRzF2TmpHUFkxcVE4WWd60gFWQVVfeXFMT3M5VzZTWjJiWEd1VWF4YTlkWFl6YjE0OFFOTEd4bkdfSzBac3ItVzR4ZVlIVGZMeUlhOFh3d1RHNHZBamE2ZUpkampSNXBGMnpsRW9lOFE?oc=5"
-    },
-    {
-      "title": "台股ETF新兵！00428A 1月4日開募2026最後3個交易日看這裡年初換股效應要注意聯準會12月升息會議紀錄出爐揭露2027升息節奏關鍵細節中油宣布油價凍漲！｜投資早知道 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMigAdBVV95cUxOQkEyMTZJZ3hXZEpUcXpoY2NyZnBqVjNCVmNBSFlQclExWXJkeVYxX05iVUhKTzBzUmlQbXRrclFyRTIxUW9MZXhRY0lJejRjNW1xNnp2b3M1cHpmZVdzUHQ4QkJJd3pIRWJ3aldKZnhJaDFMNWhESDhDVUpzcmJhQUp0OVRNdkFjTkVfWTVrLTc1b1pxZE1FZlV1RGM3elQyREMxY1UwZ2pmTkhXOEZyckFfYlpCQXpNVnFuaHRtMlhRbXlMRDhTSkhaOVc0cVk0bG5rRmJqM3NGaHd4XzRQQkNtWUhTNjhoc1lnVk5INVNVNnQwdXYwbUZOSkoyU1ltQnpUaXo3QTN0UWFqQ0NYU25hU3Vwc0szelJLeXhIdEVuc0JNVVZTcW9pQmtWMDUwb0o5T3NDWWo2ODBTNEFLcVU4RzVYVTE1anVMMzBLMWNoRFFNWjU4VGpYRWF2bGxFYUlDQ1FwSmpHbGJfcU10STNROXRnWng3bEJvWkNvVFZkWmNaYmZXclBKV24yZXAyNGozNVBKc0VieGxpQ2tVZ1N1MWp0RGVnTkxMZi1zX0s5Wl8xdDctX3M0VXBIZjUzQk55cHpGUEw4S25RbGpMVnJDYlZCV3B6emNDX2FUUHdLZEZmdFNPN0gtLWJoSmRwT1U5VEFoR3Z0ZDJsNDI3NDJ0TDdxMnVwOXlGMFI2TTQzOUlQZUJXZUgxQTFieTgxTmZMMFE3LTBLNlkyXy1WeW8ybHVMWVh1bVRIcXdzRENjaThSOGJpbURvR2dFX0ZQQXZ1VkhJc2Iwdlowem9hSWgwSnNPaENUMGZGQzhJRGRGVjdKLWhERHVyd3JLZnhSLUNkeHhyU3FjbS13WmVFQ3AwanladjNycUtDQW1GZHp0bUVFV3FyTjJ0NzVqOW5kelRpLXBudS1Ea0hTZ3c4NFF1TV9lQWRtdXVFRGV3X1RWVDY1MVhjVG00MWJ0QmxZVjBHRHRCZFVQWkI1LXEzUzRsMnotNVRRdnZqLUJacW16a0o3ekU4QUhnbmV1YzZIaDJMcmRMaU1GUkJEUEV1b0xpWnEwa3hOc2lXRWZRVVFBbXRMemp0NUdKVlV6VnpWNWE1d0hoLTA2VnV1ZWdJSlh4eVcwWEF2RWZpWXN4dmlhMHV2cDBhc2tpeGR2blNUeG1NN2dpQzBocC1uZTZMbA?oc=5"
+      "title": "2027美股審慎樂觀 AI軟硬體並進締造新局 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rLVlpbU05UkhBbkRJaW9GNnpkZVUxbmZmRDY1a0FYY2tZc2FLWTB4SXk0X1piWmJMaHdCUE1oMXdZcW53a0FDOWk2ZTlmbVByOG5kZ0M5T0ZPNVVQV3JJ0gFkQVVfeXFMTU9CelZqcXNYZklSa01GdGVac0FLNHVpYjRMUE44Z09EU0Fsczh4UXg3a1ZvT3RIYy15TWdGck10d1I4WktwYmJEVlZBQkw3YjE3cWZtVGRBME5TT084UDhtTFA5Qw?oc=5"
     }
   ]
 }
