@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/27 22:14",
+  "updated_tw": "12/28 02:55",
   "taiwan": {
     "2330": {
       "price": 2120.0,
@@ -72,21 +72,21 @@
   },
   "crypto": {
     "BTC": {
-      "price": 49795.95,
-      "change": 498.3055,
-      "changePercent": 1.0108
+      "price": 50161.13,
+      "change": 863.4855,
+      "changePercent": 1.7516
     },
     "ETH": {
-      "price": 1592.02,
-      "change": 13.9394,
-      "changePercent": 0.8833
+      "price": 1606.75,
+      "change": 28.6694,
+      "changePercent": 1.8167
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 32.983,
-      "change": -0.0707,
-      "changePercent": -0.2139
+      "price": 33.018,
+      "change": -0.0357,
+      "changePercent": -0.108
     },
     "JPYTWD": {
       "price": 0.2015,
@@ -99,16 +99,16 @@
       "changePercent": -0.2102
     },
     "CNYTWD": {
-      "price": 4.944,
+      "price": 4.9492,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
     "usd": 3651.5,
-    "twd": 3872.0,
-    "tael": 145206.0,
-    "twdTotal": 120437.0,
+    "twd": 3876.0,
+    "tael": 145360.0,
+    "twdTotal": 120565.0,
     "changePercent": 0.9092
   },
   "fed": {
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "台股回檔正是買點？達人曝「高股息三雄」領息攻略 再點名1檔配息大黑馬 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNYm5ucGJmZmNIUHVHZHFlb0NuN05NQmF3aUVraG44eHV0U2lfZDBhczZiTnB4ekdoZW10UnBCZTR5bWRORVlyblp3X1hKdy1lSkx5UkFiWTFqMDFJM016dmlUcUtYYTF2amhDM2VXY2pfSC1nNWxWR282djZ1Q2NEa3h5QW0zN1RFeFZSUzA5NlZ6eXdyeXZ3ZlBfSjFvYXlqZWhGNC1XT1hzTm9NNllyYS1LVXBreHJtcFRFNmtfZVdpMjdaUjZhMTJmS09pYWZ1RzdaaHNidFRQOTVTQ3FpcnJ3S3Z5MGxlbWVHVnR2SVE4WUk2bjl1SnlsOVJRRlI0TVhEUHN3SkVaenI3TFZfRVZvdnlncThFZWtpRDB5RVMyVmFHV0wzVjN1ME9ETHhqME1VSVFkU2NaZklBZGxaaHM3ek1QU05OaXN4aVFYVU5BOTE2eGlYUEVWT0o4VjdRb3lmZWh3TElpTmRhcl95aFY5dlp2bmtBYUttZlhNS1NRQ0gtdktFaVlpRnBIN1o0VDZzbTZ0aGwzalk4QndZVTBsMTYzS0RhN0NWcmozbWxWMlV4aTVBZjZmNzZVQQ?oc=5"
+      "title": "【2026-12-28】《商傳媒｜美財經一週大事》通膨高掛下的美股年末反彈脆弱難續 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWtnTHhFNjd3REFOMkJVQU5MNmFRdWhLR0dILWxrcktzTk55T0VISzMxYl9vVTlFeGx5WHczYmlDU0kyUXlGTHJzcXFtWHBKTnZtTndwT0hwd0o4bmE5djVnNGdZWWRaMWptVlNkMV9CMjFPdGJ3bVRJSFNaU2lBaVJCRGxvNjRWQlZtanFHUlFPTndrT2w3a2ppQm9PSVZGWlN5aFJhOXczMDZ4VExqeHlwZw?oc=5"
+    },
+    {
+      "title": "AI榮景下的美股兩極化：指數狂飆、投資人卻可能被「燒到見骨」 - CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU09PNDlzNF92THF4RzczVUstX1RjOG52NWpQWGZRdzU5dnA1VmIzZEhkWjdhTTFmMzczTDBEVHB1R1NxSURUcnNPV3B0VUo3V1NhYnVIdmdiM01JR0tRQ09vX2Z6c3ZKcVIwM1I3RlNKVzBOTVNudGpvTm0yeGd2eVJqbXlkYjMxeVhjTUN3?oc=5"
     },
     {
       "title": "DWS 投資黃金貴金屬股票 USD LC - 鉅亨網",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOTFNSVZTQ2kybUxab2JiUmFnSFpVQWFzQzJBLVZqS0xQT2hZYjRaek1WR3BET3BWRkZNVGJzdXlsTlZZSWg1RWtGY054cGF2bVFySFJkUXVLcWVmamhra1lMaTRDd09OX0Vtc0NfQnFyU19wdUhRUFFNM1dpbmRPeWhWcHZHaXdVQXRwT3NUb0ZjanNUTXV4eWR3RlQwTWRERVFRLWx6U2VSbnFOOE5rcHJ0RU9raXkzdWNMUmZoa2JpOS1UQkxTTm5pWHBUSDc5T2U5SHJYU05uUTJmV1JybENpVQ?oc=5"
     },
     {
-      "title": "分析：比特币连续50天跌破原版彩虹图最低“比特币已死”区间 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81aU1JWnFpTENOSlk4NDVObGlmOTRlU25vaFRVZzhnc2VGb3lSMGduQVBqb21mMnJNWjkyT2tDNE1TYXBENTZiQVM5R2VDbVRhZ1NTZmpKbmRwN3J3XzRyYkNvbVY1Zw?oc=5"
+      "title": "台股五大助力衝刺年終行情 力拚4萬點亮麗封關 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PTnhXRHJBLXY5S010MTlxLXRxWktDZ0p2RkdPWWk1bmxtemgtVjZTN2kwNUo3T2pmYkpheUNBc05obEo3QTRJbEtmZ0ZsSDFlc0h0UFlIREdZZ9IBX0FVX3lxTE5lS2RtUDZtOC14a25Va0o2M19rUjZNd1NsVS1fT1MtZW9fcUlHNTI5WG82Smt3SXM3M1NIVEplSE5OamRmUF9LRDhLNVgwYkZWa2ZRZGY5dXNnQ0N6Z0ln?oc=5"
+    },
+    {
+      "title": "台股最後交易週利空連環炸！川普再出手、中國準備反制 股民哀嚎：要跌多久？ - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNRFpuRzg4ODZlSkR4azNCa0xkbldPTWFKYXoySFZnbVlwaFZnVldGRUwteS0xRkRaVlI1T3dnakFsWHN0bXhiRUpMbXhNUUFvYWlrY3lPOFF5YjhOamJhTHRIQldLWkZxdFludFJxU1RDOGVaWEYwV29kUndBZWEzX1FOUTRiZ21aQmszMGpMSGEzNTVGQmFCaWdKbWpIbV9Gb0xXdWxvbEZVd3lfOHdseG5OaTRhSUlhVEw4MmhrZHVHYzdnN3hVVGp0cDlZTVVSRWR6SHhYZ3VHY0drTHZ2VFowTHY4YlJlN281VmlZOGVwMGU3Sm5wTjR1WmNRLTJNRlhBZno3dUZubmx0UTJWbGFtcDlDcERMdHJUTE83QWRFM1ZHVUJXOTFCZy1CS25JS1p0cEpUWTl3MHJNWnVYN1BaUkRVeWVEVG1pVHBfb3BEQ3BCYmJrYmI1RXd2VThVVW9lMGdCRVFtU2dfM2Q0LVpjWFh5S2JFZnF2XzM4WXdsRl93YmIzbjB5aHRXV21tNF8zbGVZSUo2cmZ2LVdGZ0tpcnltNml4Q2Q1cS1DQWFHS250X1o2REsyUXZCWDdubjFtOGRkdE1mRXBzRXM1UExQNi0?oc=5"
+    },
+    {
+      "title": "台股年底要攻四萬點？法人點名這三大族群 亞翔、凱基金等逢低偏多布局 | 市場焦點 | 證券 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnRkhueUhZejYtR2g0N2NYSjdBTHA1UEZybWF4cDZfcW9hc2xFWkplQlhSTHRGckNXOVp5ek9xdFNleTZ0THhiQ2FiUnpGVU1sdmo5NlhyTlktQQ?oc=5"
     },
     {
       "title": "【即時新聞】台積電資本支出指引牽動台股！投信揭第四季回檔逾20%後反彈契機！ - CMoney投資網誌",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVDJtRU5ieTlOR081dnRDaXlzY0xrbjktVXd2cU1NaG4xSloybnNPLXRneEo0NktSVUd2cGVKQ216YmFmbEE3WWpldkU4UEZyaHB2QnFxbHJuOU9SVzBPYjdfUE1NOWYxdFVqdnE0R3VrV3dtd2JMcFdrSDFPYkNhZG81N2hGZEVjblNtLWpDdE8?oc=5"
     },
     {
-      "title": "台股封關周拚收復月線 法人示警三大變數、估高低差達5000點 - udn",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EbTh4VXd1U3ByLTlrS2MwUEhQVFRYYnZNQl9ldnBaNFN6ekd2WjdFV2t5X0l4SFFQQ0oyaWJuajlBZkV2eWxjdk5ZQmNfekhu0gFWQVVfeXFMT3liRmR2d3hDalkyRm9TTWZ6MUtsUm1TLTdsNnE4a2NqOFR3YUppNTZkNDY5UGNkNTRFZ1BMWUQxT0hFcjV5NS1PNnVzYnlxQmVRTnBHNUE?oc=5"
-    },
-    {
-      "title": "外資狂賣3.4兆元也擋不住！台股今年暴漲9076點 5大歷史紀錄有望一次刷新 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IWm13Ti1YTUhMU3ZXQzU2Rld5cDRSVXh1T0E3dWxyeWVrVnp0NDVBVVVzaGszYzM0OWdYWEFFR2JURDJ5WEF5SmExZWxhM2FJNnJHUnhEaE83OTkzQmh30gFkQVVfeXFMUEQ1N296RkpRbUY2elF0NHBENE4yZmo0enJ5eHBiRWlKbWpMWERyUVZ5T1pRMU1NTUhtb2Z3MnlBXzd2bUlnWV92SDFaWkY4NUFwS2J6ak5weGp6ZUpJUGZXQTYtSQ?oc=5"
-    },
-    {
-      "title": "台股封關前3劇本！小心殺千點 南電、欣興PCB止血4訊號 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQVXNjYmdna0Itc044VW94QjgxWXBMb1d2ZFNxcExROXJsZEkwaHNwXy1jSm1GbjN2MW9JR09YX1AzMUZaTS1Xd1phTnlzRVBfX3lJaVE5anpZS3plUjlacnpGZENIV0MyaUJvanlGZ013OG93dUVhaFVKNDBpa0poRWVRVjBxcHJrcnZGZHZxT0dtU0tzWjJMNXBRZm11S1E3bm42X3ZpODlJclNmcFpxRkFIcEtSWVlVWU93ZDJLNDFZS3NydXNsVlJ3SlhwYnNmMXVrR1lNRjk4NjZreWhHLXZuQkNMNlR3NW5McFNoT3hYNm5fdWxDM1BIRkFabGMtakl6ejloVmlZTTNaajlOdm1qMzd3aUpRWjMzTXNQV0RMWWpJN2J1aGd1cE1rclhxUEpNMHl6MW8tTExvV3F2c0V0SjJuQmpnOG5zX2FQVDFTNGdpUEE?oc=5"
-    },
-    {
-      "title": "分析師：比特幣本輪熊市已持續至少425天，創歷史最長紀錄 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TWTMxTXNEZ1ItaDl1M211TkltS2hYWjFJNTRrSllTSHdzeDd5a3Q1V24tWFJBM3hpa1hjYVl6ZGpEYTBHM1RjOGVmRTJiUlU?oc=5"
+      "title": "台股回檔正是買點？達人曝「高股息三雄」領息攻略 再點名1檔配息大黑馬 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNYm5ucGJmZmNIUHVHZHFlb0NuN05NQmF3aUVraG44eHV0U2lfZDBhczZiTnB4ekdoZW10UnBCZTR5bWRORVlyblp3X1hKdy1lSkx5UkFiWTFqMDFJM016dmlUcUtYYTF2amhDM2VXY2pfSC1nNWxWR282djZ1Q2NEa3h5QW0zN1RFeFZSUzA5NlZ6eXdyeXZ3ZlBfSjFvYXlqZWhGNC1XT1hzTm9NNllyYS1LVXBreHJtcFRFNmtfZVdpMjdaUjZhMTJmS09pYWZ1RzdaaHNidFRQOTVTQ3FpcnJ3S3Z5MGxlbWVHVnR2SVE4WUk2bjl1SnlsOVJRRlI0TVhEUHN3SkVaenI3TFZfRVZvdnlncThFZWtpRDB5RVMyVmFHV0wzVjN1ME9ETHhqME1VSVFkU2NaZklBZGxaaHM3ek1QU05OaXN4aVFYVU5BOTE2eGlYUEVWT0o4VjdRb3lmZWh3TElpTmRhcl95aFY5dlp2bmtBYUttZlhNS1NRQ0gtdktFaVlpRnBIN1o0VDZzbTZ0aGwzalk4QndZVTBsMTYzS0RhN0NWcmozbWxWMlV4aTVBZjZmNzZVQQ?oc=5"
     }
   ]
 }
