@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/28 02:55",
+  "updated_tw": "12/28 06:46",
   "taiwan": {
     "2330": {
       "price": 2120.0,
@@ -72,31 +72,31 @@
   },
   "crypto": {
     "BTC": {
-      "price": 50161.13,
-      "change": 863.4855,
-      "changePercent": 1.7516
+      "price": 49479.16,
+      "change": 181.5155,
+      "changePercent": 0.3682
     },
     "ETH": {
-      "price": 1606.75,
-      "change": 28.6694,
-      "changePercent": 1.8167
+      "price": 1582.23,
+      "change": 4.1494,
+      "changePercent": 0.2629
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.018,
-      "change": -0.0357,
-      "changePercent": -0.108
+      "price": 32.993,
+      "change": -0.0607,
+      "changePercent": -0.1836
     },
     "JPYTWD": {
-      "price": 0.2015,
-      "change": -0.0032,
-      "changePercent": -1.5508
+      "price": 0.2016,
+      "change": -0.0027,
+      "changePercent": -1.3032
     },
     "EURTWD": {
-      "price": 35.328,
-      "change": -0.0744,
-      "changePercent": -0.2102
+      "price": 35.352,
+      "change": 0.0684,
+      "changePercent": 0.1938
     },
     "CNYTWD": {
       "price": 4.9492,
@@ -106,9 +106,9 @@
   },
   "gold": {
     "usd": 3651.5,
-    "twd": 3876.0,
-    "tael": 145360.0,
-    "twdTotal": 120565.0,
+    "twd": 3873.0,
+    "tael": 145250.0,
+    "twdTotal": 120474.0,
     "changePercent": 0.9092
   },
   "fed": {
@@ -117,16 +117,28 @@
   },
   "news": [
     {
-      "title": "【2026-12-28】《商傳媒｜美財經一週大事》通膨高掛下的美股年末反彈脆弱難續 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWtnTHhFNjd3REFOMkJVQU5MNmFRdWhLR0dILWxrcktzTk55T0VISzMxYl9vVTlFeGx5WHczYmlDU0kyUXlGTHJzcXFtWHBKTnZtTndwT0hwd0o4bmE5djVnNGdZWWRaMWptVlNkMV9CMjFPdGJ3bVRJSFNaU2lBaVJCRGxvNjRWQlZtanFHUlFPTndrT2w3a2ppQm9PSVZGWlN5aFJhOXczMDZ4VExqeHlwZw?oc=5"
+      "title": "比特幣週日微漲逼近5萬美元關卡 現貨ETF平安夜湧入2.8億美元 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPOWpVUGxyVFppNmdEd1F4T3lsSHF0T3NTNkgzYUxwNWc1S0Qwb2NLSjduR0M0cWduNTctMlRFcWhGbFFjOVNwSmJLWmNIemhZaDdreU1nb1RoRk5vZ1JVcEU3NG9RLVNUX1Y4NUlWVVNUNWZ5ZW54THdVOWROcFRsb2tiVTN1T1BjbzY2RUc1dG9OUGlZblpWeEhUSXUyVXlIcW5QVUEzdlZqb3M4ZHFWckhMd3lnNTlvMHAzLUtvcTNZSnJwQm9fNEVOZXBaMXhwbWVfWjd3MU1WQjJsblR4Z1hsa2huOWxuUFZLczEyN1RBaVR0YUlZRmU5bkJFaFJZMzR3cDFUbk9WNURnOFBYNFNaUktvV1pscVJPTEJYZDdXNGFYTjk2R3NNOFo3Z0N0QVJFRjE5eFBmN3J0cGQ5OW4tanhQMmdHaWFDSHdZSElzTktXaWtLTW9ud05TdTZyRlhPSUN2X21HV2lzbm9KRW1YVGhYRnI5R1F1S2lZM0pfTDgwRkE?oc=5"
+    },
+    {
+      "title": "DWS 投資黃金貴金屬股票 USD LC - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOTFNSVZTQ2kybUxab2JiUmFnSFpVQWFzQzJBLVZqS0xQT2hZYjRaek1WR3BET3BWRkZNVGJzdXlsTlZZSWg1RWtGY054cGF2bVFySFJkUXVLcWVmamhra1lMaTRDd09OX0Vtc0NfQnFyU19wdUhRUFFNM1dpbmRPeWhWcHZHaXdVQXRwT3NUb0ZjanNUTXV4eWR3RlQwTWRERVFRLWx6U2VSbnFOOE5rcHJ0RU9raXkzdWNMUmZoa2JpOS1UQkxTTm5pWHBUSDc5T2U5SHJYU05uUTJmV1JybENpVQ?oc=5"
     },
     {
       "title": "AI榮景下的美股兩極化：指數狂飆、投資人卻可能被「燒到見骨」 - CMoney投資網誌",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU09PNDlzNF92THF4RzczVUstX1RjOG52NWpQWGZRdzU5dnA1VmIzZEhkWjdhTTFmMzczTDBEVHB1R1NxSURUcnNPV3B0VUo3V1NhYnVIdmdiM01JR0tRQ09vX2Z6c3ZKcVIwM1I3RlNKVzBOTVNudGpvTm0yeGd2eVJqbXlkYjMxeVhjTUN3?oc=5"
     },
     {
-      "title": "DWS 投資黃金貴金屬股票 USD LC - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOTFNSVZTQ2kybUxab2JiUmFnSFpVQWFzQzJBLVZqS0xQT2hZYjRaek1WR3BET3BWRkZNVGJzdXlsTlZZSWg1RWtGY054cGF2bVFySFJkUXVLcWVmamhra1lMaTRDd09OX0Vtc0NfQnFyU19wdUhRUFFNM1dpbmRPeWhWcHZHaXdVQXRwT3NUb0ZjanNUTXV4eWR3RlQwTWRERVFRLWx6U2VSbnFOOE5rcHJ0RU9raXkzdWNMUmZoa2JpOS1UQkxTTm5pWHBUSDc5T2U5SHJYU05uUTJmV1JybENpVQ?oc=5"
+      "title": "巴隆：美股將迎圓滿收官 明年領漲主力換這族群 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wM05oc2ppbHFuXzl6UWs5Z01IdUgySFI1Ul9YM01QVlBaakZXNkxlYzVZOGFfQnBUN0RLZzByZjlnNS0yNVJfdW5JS1JIblZyZDh6VUdIdjk4Skd00gFiQVVfeXFMUHc3dnZvSktFZTlkcGFiTWNKd2dCMEZEd21Pdkxpb1dZbUtEZ0lGQWlybm1EbWROQmdCcjQ2TnBSam1PMV84elIySmR0aDdGT25Ycm0yTGc0a3ZiNDRRYXp4c2c?oc=5"
+    },
+    {
+      "title": "【1223台股盤前】週五台美股休市！盤中衝高走低跌853點、明晚美PCE與GDP登場，主本比鎖定【東捷資訊】【啟碁】【安碁資訊】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxPM1RlTEZ4a2U4MnVLOHZSQWNIMXdJdTRGVEJ6MTNZRER3WExxTHVZQUVKUkVlaWptcUhQTjkzb2FhM29wOG5Za3RIT0hCcjhuejAzTE1fZm10NmFzUHVwVGh0bnA0OHo5cW9YeGh6OU5zU3Etc2FQTXBUM1A4YjdhZlVpazFJeTFLcHhLMWt3RTlyOFprNk1qSUZGVjZIZzlFM0FpLVN0WG9Mc0FZd0h3V1FVcjlRNkVLZVh2VkZydVRVV3pUZ1RGQm9Nd1FVRG5uLVo2QUZ3VkdyNHRLc1hwZk1GbXpqbDBiZGdUY0thSDJHSTBEMFNyTjRfcWpMXzJ4WHhKcjE4d25ScUdydUNNWldaUFhuMnZ1VVJEMTNuSUhzcElmS0FSSU4wYU5QNmlQZ3V4YzctQnpZMWg2T1E5czNvUjBmSTBTdTZpTnc4MzRmcGZ5UkdjUm9mTEcwNUNrRzNlaVNhSnNNZmZRTmNZQnFZX0JOTk1vZnRGREdBa0tja0phTkJjU2JSMzZVU2ZOSHJNcU1Kb1NWVTNvTzE5OWw3TEFjVGZBa0tTY0tzVVp5RmU5aVFOLU9xcGxSbjBzcnBHNUFvVENUaU9YeTVBNEpwbDh0RW9MS29FQndGNEt2bEJGNC1LdnkydzN0NFVyS1EzLUp3akJnWVlZeXdBNWdVNmU3cmcyaURSMDhRcjhzQjNLbHEtTDZHUmlqWGJvM0RnLU1DaklkTS1ROXJaaWRZcVQ1eF93aUhXbndpVGxNYkFtSGVOMVo3cWlMa01fYnBocU5yaTY3c2pyc0pTcERWQ0RmbnBQdmY1ZHVXdUpoXy1NUFhxZ3hjcUNPYXJ0MXc?oc=5"
+    },
+    {
+      "title": "【2026-12-28】《商傳媒｜美財經一週大事》通膨高掛下的美股年末反彈脆弱難續 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWtnTHhFNjd3REFOMkJVQU5MNmFRdWhLR0dILWxrcktzTk55T0VISzMxYl9vVTlFeGx5WHczYmlDU0kyUXlGTHJzcXFtWHBKTnZtTndwT0hwd0o4bmE5djVnNGdZWWRaMWptVlNkMV9CMjFPdGJ3bVRJSFNaU2lBaVJCRGxvNjRWQlZtanFHUlFPTndrT2w3a2ppQm9PSVZGWlN5aFJhOXczMDZ4VExqeHlwZw?oc=5"
     },
     {
       "title": "台股五大助力衝刺年終行情 力拚4萬點亮麗封關 - 經濟日報",
@@ -135,18 +147,6 @@
     {
       "title": "台股最後交易週利空連環炸！川普再出手、中國準備反制 股民哀嚎：要跌多久？ - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNRFpuRzg4ODZlSkR4azNCa0xkbldPTWFKYXoySFZnbVlwaFZnVldGRUwteS0xRkRaVlI1T3dnakFsWHN0bXhiRUpMbXhNUUFvYWlrY3lPOFF5YjhOamJhTHRIQldLWkZxdFludFJxU1RDOGVaWEYwV29kUndBZWEzX1FOUTRiZ21aQmszMGpMSGEzNTVGQmFCaWdKbWpIbV9Gb0xXdWxvbEZVd3lfOHdseG5OaTRhSUlhVEw4MmhrZHVHYzdnN3hVVGp0cDlZTVVSRWR6SHhYZ3VHY0drTHZ2VFowTHY4YlJlN281VmlZOGVwMGU3Sm5wTjR1WmNRLTJNRlhBZno3dUZubmx0UTJWbGFtcDlDcERMdHJUTE83QWRFM1ZHVUJXOTFCZy1CS25JS1p0cEpUWTl3MHJNWnVYN1BaUkRVeWVEVG1pVHBfb3BEQ3BCYmJrYmI1RXd2VThVVW9lMGdCRVFtU2dfM2Q0LVpjWFh5S2JFZnF2XzM4WXdsRl93YmIzbjB5aHRXV21tNF8zbGVZSUo2cmZ2LVdGZ0tpcnltNml4Q2Q1cS1DQWFHS250X1o2REsyUXZCWDdubjFtOGRkdE1mRXBzRXM1UExQNi0?oc=5"
-    },
-    {
-      "title": "台股年底要攻四萬點？法人點名這三大族群 亞翔、凱基金等逢低偏多布局 | 市場焦點 | 證券 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnRkhueUhZejYtR2g0N2NYSjdBTHA1UEZybWF4cDZfcW9hc2xFWkplQlhSTHRGckNXOVp5ek9xdFNleTZ0THhiQ2FiUnpGVU1sdmo5NlhyTlktQQ?oc=5"
-    },
-    {
-      "title": "【即時新聞】台積電資本支出指引牽動台股！投信揭第四季回檔逾20%後反彈契機！ - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVDJtRU5ieTlOR081dnRDaXlzY0xrbjktVXd2cU1NaG4xSloybnNPLXRneEo0NktSVUd2cGVKQ216YmFmbEE3WWpldkU4UEZyaHB2QnFxbHJuOU9SVzBPYjdfUE1NOWYxdFVqdnE0R3VrV3dtd2JMcFdrSDFPYkNhZG81N2hGZEVjblNtLWpDdE8?oc=5"
-    },
-    {
-      "title": "台股回檔正是買點？達人曝「高股息三雄」領息攻略 再點名1檔配息大黑馬 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNYm5ucGJmZmNIUHVHZHFlb0NuN05NQmF3aUVraG44eHV0U2lfZDBhczZiTnB4ekdoZW10UnBCZTR5bWRORVlyblp3X1hKdy1lSkx5UkFiWTFqMDFJM016dmlUcUtYYTF2amhDM2VXY2pfSC1nNWxWR282djZ1Q2NEa3h5QW0zN1RFeFZSUzA5NlZ6eXdyeXZ3ZlBfSjFvYXlqZWhGNC1XT1hzTm9NNllyYS1LVXBreHJtcFRFNmtfZVdpMjdaUjZhMTJmS09pYWZ1RzdaaHNidFRQOTVTQ3FpcnJ3S3Z5MGxlbWVHVnR2SVE4WUk2bjl1SnlsOVJRRlI0TVhEUHN3SkVaenI3TFZfRVZvdnlncThFZWtpRDB5RVMyVmFHV0wzVjN1ME9ETHhqME1VSVFkU2NaZklBZGxaaHM3ek1QU05OaXN4aVFYVU5BOTE2eGlYUEVWT0o4VjdRb3lmZWh3TElpTmRhcl95aFY5dlp2bmtBYUttZlhNS1NRQ0gtdktFaVlpRnBIN1o0VDZzbTZ0aGwzalk4QndZVTBsMTYzS0RhN0NWcmozbWxWMlV4aTVBZjZmNzZVQQ?oc=5"
     }
   ]
 }
