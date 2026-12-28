@@ -1,21 +1,21 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/28 18:24",
+  "updated_tw": "12/29 04:58",
   "taiwan": {
     "2330": {
       "price": 2120.0,
-      "change": 0.0,
-      "changePercent": 0.0
+      "change": 55.0,
+      "changePercent": 2.6634
     },
     "2454": {
       "price": 3475.0,
-      "change": -40.0,
-      "changePercent": -1.138
+      "change": -35.0,
+      "changePercent": -0.9972
     },
     "2317": {
       "price": 223.0,
-      "change": -2.0,
-      "changePercent": -0.8889
+      "change": 3.5,
+      "changePercent": 1.5945
     },
     "0050": {
       "price": 88.85,
@@ -35,81 +35,81 @@
   },
   "us": {
     "NVDA": {
-      "price": 141.83,
-      "change": 1.02,
-      "changePercent": 0.7244
+      "price": 141.87,
+      "change": 0.04,
+      "changePercent": 0.0282
     },
     "AAPL": {
-      "price": 345.67,
-      "change": 3.24,
-      "changePercent": 0.9462
+      "price": 343.85,
+      "change": -1.82,
+      "changePercent": -0.5265
     },
     "TSLA": {
-      "price": 393.52,
-      "change": -0.5,
-      "changePercent": -0.1269
+      "price": 385.7,
+      "change": -7.82,
+      "changePercent": -1.9872
     },
     "QQQ": {
-      "price": 680.84,
-      "change": 3.58,
-      "changePercent": 0.5286
+      "price": 678.99,
+      "change": -1.85,
+      "changePercent": -0.2717
     },
     "SPY": {
-      "price": 740.23,
-      "change": 5.79,
-      "changePercent": 0.7884
+      "price": 738.68,
+      "change": -1.55,
+      "changePercent": -0.2094
     },
     "SCHD": {
-      "price": 34.82,
-      "change": 0.31,
-      "changePercent": 0.8983
+      "price": 34.925,
+      "change": 0.105,
+      "changePercent": 0.3016
     },
     "VOO": {
-      "price": 680.68,
-      "change": 5.29,
-      "changePercent": 0.7832
+      "price": 679.23,
+      "change": -1.45,
+      "changePercent": -0.213
     }
   },
   "crypto": {
     "BTC": {
-      "price": 48270.84,
-      "change": -966.1483,
-      "changePercent": -1.9622
+      "price": 48576.3,
+      "change": -660.6883,
+      "changePercent": -1.3419
     },
     "ETH": {
-      "price": 1534.92,
-      "change": -42.6326,
-      "changePercent": -2.7025
+      "price": 1552.09,
+      "change": -25.4626,
+      "changePercent": -1.6141
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.052,
-      "change": -0.0017,
-      "changePercent": -0.0051
+      "price": 33.057,
+      "change": 0.0033,
+      "changePercent": 0.01
     },
     "JPYTWD": {
-      "price": 0.2007,
-      "change": -0.0036,
-      "changePercent": -1.7438
+      "price": 0.2009,
+      "change": -0.0034,
+      "changePercent": -1.6459
     },
     "EURTWD": {
-      "price": 35.361,
-      "change": 0.0774,
-      "changePercent": 0.2193
+      "price": 35.301,
+      "change": 0.0174,
+      "changePercent": 0.0492
     },
     "CNYTWD": {
-      "price": 4.9503,
+      "price": 4.954,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3613.3,
-    "twd": 3840.0,
-    "tael": 143987.0,
-    "twdTotal": 119427.0,
-    "changePercent": -0.9159
+    "usd": 3606.2,
+    "twd": 3833.0,
+    "tael": 143726.0,
+    "twdTotal": 119210.0,
+    "changePercent": -1.1106
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "【1228台股盤後】量能急縮至5000億、盤中震盪逾千點！本周緊盯AI出口法案，主本比策略鎖定【瑞祺電通】【其陽】【雅特力-KY】｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOWVFoWWVlc3l3QXhzTHlZVU56UUlCWE1qcnptdjhMc1lkM2g5bEViR0FadDVaSXZWbTdJT3ZkUDZWWnlESmlfYWt1R213dWFrYXdaT1NqM3VvRUFhMF8wTzJiSmVpc1Q2WTlGXzgtNkRpVm8tcEdyNjhRYmg4WW8zSTMyWlhrQ1luRTVYc0REQldvekhxZ2Ffd0ZtZUwtc3o4V2NxSS1kblBXZGpOLUxIcHVFMGFuaV9nbC1odlZlZklZTzZ0MlY0RE9sMjZZRDJKY0pjb2FRZzlBekVOeWxsbXlWQ0hCZGtHMmVYUHpUZ29iWDRlRThEWGdMMVBhX25IbWJYQXFoOFFMZGpmR3FQV3FXUVhGLTlBNzhTN1hRZnB3aFEwN01Wbkp3clNMT3E5dkk4QUZFcl9wT0ZEWnhzSEhwVXhDUTNHUHNfejBfYjZqZVk1bmJ5M3RWdzFHTkNQSnJQV1o0ektJMExwWHJpeHh0Q2ZCampPb29QWjhhRUU5Z0VRblZ5SDk1OGV2c2lrTG5pT0JpZWFYVTJmM2tsR3QyeUt6QUJsUEJnRm9JS2JGVEp1bVlfOHNEUDVzQmFnaXFwaE5xdE9hOFNuOFNDOW5hMW5MN01jTVF1LVF4RUk3VElQcHhxNG9seU94QVFtR2hLOVgxRkR4RnAxc3c0M3Z5N1B3OHB4UjNQLS1aTmFFaXhORW04VUZXS1VTRmhNUUJESXdfQkxCR0F2aDRrdHNBbDdPUVlBX1d1b0xXcjdJdW9FMVVUU3pnVVlHMko5SDYyWFZsN1R4M2hZMFBmR3JNM0JLcElBeWF0QVQyb1FTZkdzbkdPakZuNEtHbW5MNjNpa0RjcFl5c3Q4NlE?oc=5"
+      "title": "快訊／美軍空襲古巴震撼美股！四大指數全開黑「費半跌1%、輝達挫2%」 台積電ADR、聯電ADR齊跌 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOQjFqWU5PNE1vOVlIdkJ5SFJaWmdibG5Ed255RmZZUFFQRTZZS0R6ZDlFal9XZzlfVzhOdmsyMXJ1MGdLT3YzcVF6UElpeVhXRnB4OUIwaklvNE1pa01NZ1JGVzRvcGhFYmF2N3pycGZ2dkwzYVJfOUc2eDNrcnFKQ2Y3N1VnakFTLWZETC1FdlB6LUVSRU4zUE5DRHRYMXpsdTRyemdOd3R3YmpmMm13RmRBd2lEdFNnVnNBanBGVzJFcmpLOHRBUUhZck5VX2p0aXBDSXpfRFZrT0RpdDZ5X0N3MDhMSjFCWGcwMTdIZ0FrQXZOWExBbk9XdzdQalFOUmxYZVpUSW5zMkJmWHUwNnRMS1o1RGhMTVFxZ1RfNzNuY2JKU0MtenF4d1V1MHlGNnZGMTJyY3JJS3VzUnlRN2RMaUFydVc3dTl1dHU0UW1MTDM3VGxaZmZpczNwb0dRbzYzR1VsRjdJWnFmYTdYRy1VQUplLVgyTjBzYjdnRkVxQlVFSm9BY1FXLUNKeFU?oc=5"
     },
     {
-      "title": "川普打古巴...台股夜盤跳水500點！國泰證期名師：影響暫時有限 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQclFGdkx2Y0NIMjBPRmI1cVJuWDBYVFRKbmQ1Q1VFc0xnQmpSTHdRdTNHNGE3WEpwRFVVQ1ZoZm5zVTB5YWNTVVA0c2R5RnJUekVVc3dFa0hUNlZTeEwtZ0VGdzdSS05EX0tpdVlOVWhKWVNGR0VNZUN6ejJGemplR2MtRmdfZl9vNGk0cTBjTEhfZHl0UHZNOWN1QUJ1VVI1TkpmcHVZMXFEZDFPQ1YxVlh6LXRMYUExM0hBZW91aUlST2J2ZnR3U1V2M2Q5VUdpVmdaZzJYSl9mYzMtOVo2aVlSR0QtckpoQW1zazNwNTFrOVhPTi1UNG9iNGNSVGNXdmpvYURfZ2gxMTFHWDhma29NTGNkQ3NjZktWODE2anpEZ2VUYlA4Z2lZb1VEWkZjNVBaV0x4eDNBcWtoUEhpVm1kdE51RlVwQ3B5blJqRk1KRERNYzJ1aHh3c2MwYWRERVMyTnlMaHpRRmIyc1dQUlhHVUxHdHFRYUhmeUJHSE9ES3ltNk9mNHpPYjh2NExDYkd0aDVqYw?oc=5"
+      "title": "2027美股投資行事曆！美股休市時間、美股開盤時間（含美股期貨）、美股夏令冬令對照台灣時間表｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMixARBVV95cUxNbTJWaFREZjh2VDRyTW9BY3d4YUtuYm03TnJ4T2lQd3FKYVU4Uk1vb0pucldRZWl2YkNGU3dFQUxmNC1CMk9pRUxsajN0S3ZwLTZwQzBfemwwT2lBa3ppdVo0WFlXSlNoZXI0ZVFMYTk2WUxNZzVkUHp6R0Q2OTEyVG1nV1oxMU9rc2ZqMGZLWW90ZkgyeGZ4d3pXMDZYQ0hCbW9wdWUzckNNbFY0UGU5V213T0F5ODRnbzdpVUhQOXNaY2FfOUEyc1VBSzBLRDNxRlM3eWZoN3pWQnBfZmN0RDV0WDY3aFd0eXNVTG1GWFNYcUpYWjBNNFMxcUNzZGJYaGJIT0hDaHBTUVdwbWJRMHY2Q25RWjdWb0haSUJ1SnhVNUF4ellybXgybm8ySko4anRveHFEZGh1VDRkSng4Y0NaX21NQW5heGVISGYyNXhDcC02RDh1Y21Ja0czUnVJTWZObUVjUDMwazB1QzBUS3YyaWp5aVNJdmIzdVkwX3oteDVwZUZfRGpJQWdTOXlRNThTTUVRcFgtQUoxcU1SYjdEMFUwaGhZVXBBRF9kV1oyRjFFcWZ2ellHd3NmYlVjVEEyUk1nQXd4eTU0YW8tUjhhTmJ2c1FYd1NUdUZsLTRjUm8zbDFhYzczeVRVVi1nSUhpTkJXM3hqVXk2aG1PYTFhLUdPbW5kekdxejhWVlhrZVJkdjdTeVpHa1g1U0c4Y0dYNGs4R21ITVoxVjZEcjl6ZGZoRnRmZWdjUks5cWZ2cld6?oc=5"
     },
     {
       "title": "央行買金潮還沒完！下一波黃金買家曝光 金價「這時」挑戰5000美元 - 自由財經",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZbXppNlNzVm5ESVV4d3BQekFNUENHREhqdk5xQkgtbk1zQkxQam5hWXBQX09tSF9pZHVNZF9oeDNaSlh2eUdDekg1Smw1WVkwa2plMVhhVUk5dnNPNHVV0gFkQVVfeXFMTjZKRGxFY01oWE9zQUdzUjhLenJPUXRGUFBwODZmYmVadFRaRHBuLTFxYV93U2lWblViNm8zNV9fM0EyanlGcWJodGUyMGhlWllJb1BGS25fbEV4YjBPVHdGSEU5UA?oc=5"
     },
     {
-      "title": "2027 美股留意1月上半月？S&P 500、那斯達克你該注意甚麼？｜美股評析｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNTFJubXZZR1FjY29VTEprZFk3QmV5SjJ5d2ZTWmVvd3BMQkVkckNTcmNESEpUTlF5cllNVU02MmFZdEJVc09jcEFBVU9SMGRNY3NzemNNVUJjcjBDZl92eWhkMTRrNS13WEdBUGNDTHBGdWk1ZmlwdWRTN3JJdFN0ZnZYYW9IclpTdHlxZ3JzZ2lJTmtSNE1aUXc5Zy1ramVaMlVNVHBSWEVyMEQ2c2hSNUExXzdDLUNEdmtyb19SOTBKWjMxem40UU96SHdzNkh0Q09GRmN5NnRZMWoxdUdrVjVtSjRfNHdodVBIYmRTY0g4bXFRaFVDT3JuUEszeFJ3WTN2dURkaGY0alk5dDBWSWR2VzVYZDNyc3hKZGZCb1pUV2ZwaDZIbU93aXJvSzJTa2ltNzl3UzB1MkFmQ0pSTnMya2llX1A0ZFBtQUdQclVldmlLdE5NVUVQVy1xa1A3OS1tYmtES0EzOG1qT05ZemJ3U0lzZnMwSzFock4zRVJuQWY2eUpDSHNlWVp2cXJSRU5KNlBUWEhpVzNyVVNiMUE2UQ?oc=5"
+      "title": "【1228台股盤後】量能急縮至5000億、盤中震盪逾千點！本周緊盯AI出口法案，主本比策略鎖定【瑞祺電通】【其陽】【雅特力-KY】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOWVFoWWVlc3l3QXhzTHlZVU56UUlCWE1qcnptdjhMc1lkM2g5bEViR0FadDVaSXZWbTdJT3ZkUDZWWnlESmlfYWt1R213dWFrYXdaT1NqM3VvRUFhMF8wTzJiSmVpc1Q2WTlGXzgtNkRpVm8tcEdyNjhRYmg4WW8zSTMyWlhrQ1luRTVYc0REQldvekhxZ2Ffd0ZtZUwtc3o4V2NxSS1kblBXZGpOLUxIcHVFMGFuaV9nbC1odlZlZklZTzZ0MlY0RE9sMjZZRDJKY0pjb2FRZzlBekVOeWxsbXlWQ0hCZGtHMmVYUHpUZ29iWDRlRThEWGdMMVBhX25IbWJYQXFoOFFMZGpmR3FQV3FXUVhGLTlBNzhTN1hRZnB3aFEwN01Wbkp3clNMT3E5dkk4QUZFcl9wT0ZEWnhzSEhwVXhDUTNHUHNfejBfYjZqZVk1bmJ5M3RWdzFHTkNQSnJQV1o0ektJMExwWHJpeHh0Q2ZCampPb29QWjhhRUU5Z0VRblZ5SDk1OGV2c2lrTG5pT0JpZWFYVTJmM2tsR3QyeUt6QUJsUEJnRm9JS2JGVEp1bVlfOHNEUDVzQmFnaXFwaE5xdE9hOFNuOFNDOW5hMW5MN01jTVF1LVF4RUk3VElQcHhxNG9seU94QVFtR2hLOVgxRkR4RnAxc3c0M3Z5N1B3OHB4UjNQLS1aTmFFaXhORW04VUZXS1VTRmhNUUJESXdfQkxCR0F2aDRrdHNBbDdPUVlBX1d1b0xXcjdJdW9FMVVUU3pnVVlHMko5SDYyWFZsN1R4M2hZMFBmR3JNM0JLcElBeWF0QVQyb1FTZkdzbkdPakZuNEtHbW5MNjNpa0RjcFl5c3Q4NlE?oc=5"
     },
     {
-      "title": "星期幾買台股賺最多？股海老牛統計今年漲跌 驚呼「1策略」報酬翻倍 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPaGM4U3ItWm9HNXZfNmVoTHZFM0NTeWMtdFp1V2UtM1pnaG5sd0dteDFGUG5pVGlzV19kTGxzMEJpbzh1LW1ldTJ0SVotNDA0OWJ5VHVTSGV3cWcyWjNXazVhYUdJWXgyR0JtLUdwMk1LMFhncDZ2dXlQc09Ub3ZmeTdkUndxNFZSTXBEcEk2Mkh1RVd0S21hbnNNZ1RDNVJJaTlPQW1sQUkyTV9vcUNkSW9jVlo3X2dpUFJUdnNaT2t4M3ZLS1BZUTR2NWx2SDVMN0pLeFRpZ21fNEtnVjNQbldaWkIwdThxaGNmX01tUWcwUWZtYVZ3T3lwZmRoQTNGVE1za0pEc2ttc0tVSjFGM3FFOUJkRTlxbTRtYnRWWG1wUnlmZDJIaUI1YTRBa0tXczY2MjhQdDZsY3gwaUV0emZBWk9TRk9ORmZFOEMydXRyWjcyczcwOXVpNGs3RlFUOUdNQzVZYUM4TVg0eHZpX1NBRFZteV94S0drRFR3TWhFYWwyRG1YWDFVREk4NjYxS1dXSlV3NmpvTTVMZDBra2hLZEY4QQ?oc=5"
-    },
-    {
-      "title": "2027 年終獎金怎麼用？要扣稅嗎？台股美股 ETF 配置一次看｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPcENfMTd3TDlnMUFHRUFsbjdOWS1wVWRyRVdhc0Ywb1BrRlZsajlLSW9maHRISDA1RGdpdFNLN0Z5ZTNjanVaWEE0a1ZhNGtvS19KMnBqWGM0V1RwZFI1RVpZamFUSmFYY01YNFRPVUR0Z1FHRTJnaE5NWDFMM0JkcVhibmJhZUozWF9HQ0ZEUE9TU1JfMmtQUEtLUmJUMjRLZDRiajZOREJaaTVpdnlVUXg2cVFXMzZpYlhhSUNVM25fSkQ2NVUteUVEU1RaS2Yzbm1weWJpb3lGcGhwVGluZTBfbm43SjdJc19zejZJRHNrSU84YUtkN2VVN2oxemlZN21QU09kVUJPM1pIR29CZ1VMUVk5bjM2X09RMEgtdXRKaVB4ZjQtNmlkMk5WR3lVcWZTbnpuUnQ2ZUljamZkc0xheFJQWXNLdGFUV2F3Q3dTZFlnZGp0UWd3Z0YzeElVT0JIVWpQYmJaMHJmOGhUd2owVWhockxSVDFv?oc=5"
-    },
-    {
-      "title": "「要嘛畢業，要嘛套牢」成交量急凍！台股V轉收黑丟3萬8｜Yahoo財經掃描 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxPMUhKcXVHZ0ZMaE1YY1lCdHUzM1lLT21fTWpJR0ItV2pVSmZFdFc3NV9jYTQ0Zm9yNlZuek9hOVJFMGJaZzdoWDRqU21uclBZSTAxNjdDRFpyaEZpYzQzZGlGVFZqWmMyX0UwV1hra21NQUxNNV8tY0lNVU4xTmdhaHE4V0MxZDhtbkJxUmx0MXdSbkNlOFcwSFcxMTZ5NV9HTjI2SVFfTjU0MVZDcl85ZVB0R2hFOFlfV2lzSVhXS3hNSUtmcmRrNHlfZkp0cGlISmdxanF4eTh4OWgzZjVkVHVGOHlhVkppRldGN3ZUZ0dJZklXV2RvdFU5UERtYkdMLTRDLUxMVkFzeTIxU2NJT1VTRTh3a3hOM0w0SC1xN1lNaVBsRS13b3VCTXBVYUs4cG9DNXdsYXY5VjRXN0hsaHlkX2N3VWFwTzVHNEw5cnVfYWFYZmFvUlRBS2l1cGs4RHNydnl5alozeFdkSjlSOC1sR1M4T3hWUkF4M1JoQ25KMkhqeG5QeUdndGppdE9acnpPQ3VFVm9QdmwtbmtsR0l2Sm42ZjBBbmZfX1lSenVwNFA3blRlVHZBNGtudkx1WUE?oc=5"
+      "title": "資金大舉轉向舊經濟股？美股指數績效揭穿板塊輪動迷思 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxObTlHNWtIYjJIRFVaQnR4WTlwSzdMN3dwSHVZcGpEVGNpRUFnOVZfX3hHeEpLWjlYVVowVWxyTlNJS1JWOXBYUmF6RWpnWnBNa3pseDEyRnloZzlCOFdFMVpNZTFvN3FGelJyLXVYd3hPSUFtUWlpNGJCTDRQbnNsYlV1cHhEZGEweEZHbUtOcThrTnE0SFp5TGY2cE1JV0V2amtSX1BrbzA0c1dLWVlnV0N0REVYVm05TEprZEVvZGR4RUJ3MUFpeVlSUHBOS2U1N010X19jOFY5cWotTXIyTzBBRzhLTGdiWFJiRjh1WlhOZE9RUFNoRnhPNDFZTWJqdFVkVi1PUGgxTWdCZEFOWjk0a0lpRUR4Z2tiQlFPbndHdHhHOVJRX1V2WlI3Y2lEMml6LTY1b3ZaZC1ZcWxnd21nY3k0bnN4blpzdFhaMmVFcjVBanU4TUUtLUtWWjZCU0JMY3N1cnBiMlZ5dWc3QnhNYjhDMzZjSUh3bA?oc=5"
     },
     {
       "title": "【美股盤前1228】 川普不簽署但允許法案通過？Meta與Alphabet成亮點？｜豐雲學堂2026 年 12 月 - 永豐金證券",
       "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxOay1pMkpHYlVLNzFXdXdRWi1RSFI0R3FnbF8tT29jWDh1a0hkdDU5bUZzRkE4bERTalR2Vy1QZ2hJRnNlRGVOTWk2WmVzR0NYQXd4R2xXMUYtTUQ4V2IzN1pPaURocjl1bVF1d1hPQXB0TkthQl8wVXk3NE0yRkhranBpYy01NzBXdHg0cnAxNHVZWm91UTduR19wUTN3M3Z3NDZBa2F4U3dVREIwN3Q4M3FrblpFc21RZWJscldja0tZam1Sc0hJR1AyVVBRQWxUaVZQS3dLdmg0d0ZpWU9pT2tKZk8xWUFBQzdiVXZCUjhUWHFlN0VxT1Q3cS1Sblh4eDNGTG1pZEJidVctQ2lPbmUwSkU2UTgta2xjNE1VVUJvNFVNbV9EMG1CcnZyRnl5VXJtNl9qczVsRDA5MGltaXppZUlPT0xZVEJrR2U4NGVKMVZUVERBdmh5dTNxcDlQbDZjcEkwSFJEX3g1NWlaNTNZZ1VLYkQybHVCV2M4Yk1fanBhRVJyRWpVOUF2R0Rr?oc=5"
+    },
+    {
+      "title": "企業比特幣儲備策略現分歧 微策略持續加碼與同業清倉變現成對比 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxOMzc5MWJTa05wNkZnOFBkd3dVaFdKamlZb1o5ZUZNRDdzWXFVaGE3YUhqdnRiS3ZicC04S2RlUmtfbS0xVWdBbzZPLVFNaUpEeGNURm9DaWFpNFdaMU5ld1IxU0NsNjFaMlQtQXFMd0phaE1pWDlHWXNJc3Fya0swZmM0Z24xTmczWlBuazZQNnhJeGU1eGtDdVBLdzBfWkxMVXFTMURfQVBYcmY4X3JZbGU3dU92M0owREJHNElzWEJRWGcyemhrTXdQQk5tUXBfZDVScGltdEU2N3R3MkxYTG9ETVNnUW4taGNlcU5JUTZRZjMyUnZaT2Z3VFRkUVdNVllOb3BVMFJabmRySzZzWHh5X0xCOFFkdWUwdkpQMi1aX25uU3FKV0FDQ002TmdlM0VDMUVfb042cFlQT0k3NkZxMTdSVzRuQWR6ZHpQR2U1bnNPTHFHRFp1amU2b3kxbmFtbGxBSlB4VEtIYy1SZElmYjJleGd1bDlUSHMzVVhiM0psNnRDWjd2dkxIRGY5c2VvbjRTOHl5Y21VT0tQRFBaQ2RlM21sbVpFeG83RXJzTEhLVkxDcg?oc=5"
+    },
+    {
+      "title": "2027 美股留意1月上半月？S&P 500、那斯達克你該注意甚麼？｜美股評析｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNTFJubXZZR1FjY29VTEprZFk3QmV5SjJ5d2ZTWmVvd3BMQkVkckNTcmNESEpUTlF5cllNVU02MmFZdEJVc09jcEFBVU9SMGRNY3NzemNNVUJjcjBDZl92eWhkMTRrNS13WEdBUGNDTHBGdWk1ZmlwdWRTN3JJdFN0ZnZYYW9IclpTdHlxZ3JzZ2lJTmtSNE1aUXc5Zy1ramVaMlVNVHBSWEVyMEQ2c2hSNUExXzdDLUNEdmtyb19SOTBKWjMxem40UU96SHdzNkh0Q09GRmN5NnRZMWoxdUdrVjVtSjRfNHdodVBIYmRTY0g4bXFRaFVDT3JuUEszeFJ3WTN2dURkaGY0alk5dDBWSWR2VzVYZDNyc3hKZGZCb1pUV2ZwaDZIbU93aXJvSzJTa2ltNzl3UzB1MkFmQ0pSTnMya2llX1A0ZFBtQUdQclVldmlLdE5NVUVQVy1xa1A3OS1tYmtES0EzOG1qT05ZemJ3U0lzZnMwSzFock4zRVJuQWY2eUpDSHNlWVp2cXJSRU5KNlBUWEhpVzNyVVNiMUE2UQ?oc=5"
     }
   ]
 }
