@@ -1,36 +1,36 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/28 06:46",
+  "updated_tw": "12/28 10:40",
   "taiwan": {
     "2330": {
-      "price": 2120.0,
-      "change": 55.0,
-      "changePercent": 2.6634
+      "price": 2110.0,
+      "change": -10.0,
+      "changePercent": -0.4717
     },
     "2454": {
-      "price": 3515.0,
-      "change": 5.0,
-      "changePercent": 0.1425
+      "price": 3500.0,
+      "change": -15.0,
+      "changePercent": -0.4267
     },
     "2317": {
-      "price": 225.0,
-      "change": 5.5,
-      "changePercent": 2.5057
+      "price": 223.0,
+      "change": -2.0,
+      "changePercent": -0.8889
     },
     "0050": {
-      "price": 89.25,
-      "change": 2.2,
-      "changePercent": 2.5273
+      "price": 88.35,
+      "change": -0.9,
+      "changePercent": -1.0084
     },
     "00878": {
-      "price": 27.71,
-      "change": 0.26,
-      "changePercent": 0.9472
+      "price": 27.44,
+      "change": -0.27,
+      "changePercent": -0.9744
     },
     "00919": {
-      "price": 26.16,
-      "change": 0.29,
-      "changePercent": 1.121
+      "price": 25.9,
+      "change": -0.26,
+      "changePercent": -0.9939
     }
   },
   "us": {
@@ -72,21 +72,21 @@
   },
   "crypto": {
     "BTC": {
-      "price": 49479.16,
-      "change": 181.5155,
-      "changePercent": 0.3682
+      "price": 48625.86,
+      "change": -671.7845,
+      "changePercent": -1.3627
     },
     "ETH": {
-      "price": 1582.23,
-      "change": 4.1494,
-      "changePercent": 0.2629
+      "price": 1560.77,
+      "change": -17.3106,
+      "changePercent": -1.0969
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 32.993,
-      "change": -0.0607,
-      "changePercent": -0.1836
+      "price": 33.045,
+      "change": -0.0087,
+      "changePercent": -0.0263
     },
     "JPYTWD": {
       "price": 0.2016,
@@ -94,22 +94,22 @@
       "changePercent": -1.3032
     },
     "EURTWD": {
-      "price": 35.352,
-      "change": 0.0684,
-      "changePercent": 0.1938
+      "price": 35.358,
+      "change": 0.0744,
+      "changePercent": 0.2108
     },
     "CNYTWD": {
-      "price": 4.9492,
+      "price": 4.9511,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3651.5,
-    "twd": 3873.0,
-    "tael": 145250.0,
-    "twdTotal": 120474.0,
-    "changePercent": 0.9092
+    "usd": 3621.8,
+    "twd": 3848.0,
+    "tael": 144295.0,
+    "twdTotal": 119682.0,
+    "changePercent": -0.6828
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "比特幣週日微漲逼近5萬美元關卡 現貨ETF平安夜湧入2.8億美元 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPOWpVUGxyVFppNmdEd1F4T3lsSHF0T3NTNkgzYUxwNWc1S0Qwb2NLSjduR0M0cWduNTctMlRFcWhGbFFjOVNwSmJLWmNIemhZaDdreU1nb1RoRk5vZ1JVcEU3NG9RLVNUX1Y4NUlWVVNUNWZ5ZW54THdVOWROcFRsb2tiVTN1T1BjbzY2RUc1dG9OUGlZblpWeEhUSXUyVXlIcW5QVUEzdlZqb3M4ZHFWckhMd3lnNTlvMHAzLUtvcTNZSnJwQm9fNEVOZXBaMXhwbWVfWjd3MU1WQjJsblR4Z1hsa2huOWxuUFZLczEyN1RBaVR0YUlZRmU5bkJFaFJZMzR3cDFUbk9WNURnOFBYNFNaUktvV1pscVJPTEJYZDdXNGFYTjk2R3NNOFo3Z0N0QVJFRjE5eFBmN3J0cGQ5OW4tanhQMmdHaWFDSHdZSElzTktXaWtLTW9ud05TdTZyRlhPSUN2X21HV2lzbm9KRW1YVGhYRnI5R1F1S2lZM0pfTDgwRkE?oc=5"
-    },
-    {
-      "title": "DWS 投資黃金貴金屬股票 USD LC - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOTFNSVZTQ2kybUxab2JiUmFnSFpVQWFzQzJBLVZqS0xQT2hZYjRaek1WR3BET3BWRkZNVGJzdXlsTlZZSWg1RWtGY054cGF2bVFySFJkUXVLcWVmamhra1lMaTRDd09OX0Vtc0NfQnFyU19wdUhRUFFNM1dpbmRPeWhWcHZHaXdVQXRwT3NUb0ZjanNUTXV4eWR3RlQwTWRERVFRLWx6U2VSbnFOOE5rcHJ0RU9raXkzdWNMUmZoa2JpOS1UQkxTTm5pWHBUSDc5T2U5SHJYU05uUTJmV1JybENpVQ?oc=5"
-    },
-    {
-      "title": "AI榮景下的美股兩極化：指數狂飆、投資人卻可能被「燒到見骨」 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU09PNDlzNF92THF4RzczVUstX1RjOG52NWpQWGZRdzU5dnA1VmIzZEhkWjdhTTFmMzczTDBEVHB1R1NxSURUcnNPV3B0VUo3V1NhYnVIdmdiM01JR0tRQ09vX2Z6c3ZKcVIwM1I3RlNKVzBOTVNudGpvTm0yeGd2eVJqbXlkYjMxeVhjTUN3?oc=5"
+      "title": "【1228台股盤前】外資回補強彈逾768點，台股重返38,000大關！周五台股休市，外本比鎖定【材料-KY】、【瑞祺電通】、【中磊】 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQeWpTWlUtTlQ3VUMxQzZObERRem1GV2xHVXdRVnRCU3RHOEJrMkhzc1plVkk2enlxQmxqbGFLZU9mOWtpSEVObnJtcFJHTWpnSTZqNVFkanNYVWtILXlHTS1lVDA1THI0TzFudzVqWXY0aVNiZ0RvODVxdHRjYmNJblptWW1USTBDOHNGYXlJNi0xTFUtUV9xTkcwVmctT2NpZlkxMVMxMk5Ua3hiUENVeGw3dE11Yy12NDJjU2pEa05CMzh1NFd1anNBM05LdnZwUW5JVWFmOTNDQUVkb1pTNi1tT1QtSFFzeVRsSmFDeUtMeTVjbmhkTURISEdPSndPa2xUWDBkWVRkaVgwN3UzOXAySUxtSzZKN1BaQ2pHRERfVWNJOVdOTjF5ZVV6cS1qb044TzA1bE81MmU3azBGRTR3aG96S1FGMVAtUlpwODNTWWFiUkM2NW5SbFN5M0dWRlpPcW9OOXZuaElJRDAzbjhoenEtaXpUSEdTUENoeUNvOXhWTmV4UjdqNjlCd1NHa0Fyc19lY1Mwd293UVhSckx5SUlhV3NmZFVQVDNLb3JrRXpydFAtaGo2aW8zaDhGTlg5eU9xak1fOGRXOFJPYTdncVJqOEVqWTVKdTRUQkk3eGZmVTFZa216aFJpS3VnUGRQdXF3ZDdBTzBncEVBYlQ3eXFZRXlkaF9fODFZV0xqOHYyUG9OLTI4cUpEZ085dHpISEJrUmV0NkxIaEhXX20xNGc5M19yZTFYY1p0bzVOM1U4OGp2MmxfbzEtQnRCZ2U4cFlPMENQOXY3dzdBWkJnRlA?oc=5"
     },
     {
       "title": "巴隆：美股將迎圓滿收官 明年領漲主力換這族群 - 經濟日報",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wM05oc2ppbHFuXzl6UWs5Z01IdUgySFI1Ul9YM01QVlBaakZXNkxlYzVZOGFfQnBUN0RLZzByZjlnNS0yNVJfdW5JS1JIblZyZDh6VUdIdjk4Skd00gFiQVVfeXFMUHc3dnZvSktFZTlkcGFiTWNKd2dCMEZEd21Pdkxpb1dZbUtEZ0lGQWlybm1EbWROQmdCcjQ2TnBSam1PMV84elIySmR0aDdGT25Ycm0yTGc0a3ZiNDRRYXp4c2c?oc=5"
     },
     {
-      "title": "【1223台股盤前】週五台美股休市！盤中衝高走低跌853點、明晚美PCE與GDP登場，主本比鎖定【東捷資訊】【啟碁】【安碁資訊】｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxPM1RlTEZ4a2U4MnVLOHZSQWNIMXdJdTRGVEJ6MTNZRER3WExxTHVZQUVKUkVlaWptcUhQTjkzb2FhM29wOG5Za3RIT0hCcjhuejAzTE1fZm10NmFzUHVwVGh0bnA0OHo5cW9YeGh6OU5zU3Etc2FQTXBUM1A4YjdhZlVpazFJeTFLcHhLMWt3RTlyOFprNk1qSUZGVjZIZzlFM0FpLVN0WG9Mc0FZd0h3V1FVcjlRNkVLZVh2VkZydVRVV3pUZ1RGQm9Nd1FVRG5uLVo2QUZ3VkdyNHRLc1hwZk1GbXpqbDBiZGdUY0thSDJHSTBEMFNyTjRfcWpMXzJ4WHhKcjE4d25ScUdydUNNWldaUFhuMnZ1VVJEMTNuSUhzcElmS0FSSU4wYU5QNmlQZ3V4YzctQnpZMWg2T1E5czNvUjBmSTBTdTZpTnc4MzRmcGZ5UkdjUm9mTEcwNUNrRzNlaVNhSnNNZmZRTmNZQnFZX0JOTk1vZnRGREdBa0tja0phTkJjU2JSMzZVU2ZOSHJNcU1Kb1NWVTNvTzE5OWw3TEFjVGZBa0tTY0tzVVp5RmU5aVFOLU9xcGxSbjBzcnBHNUFvVENUaU9YeTVBNEpwbDh0RW9MS29FQndGNEt2bEJGNC1LdnkydzN0NFVyS1EzLUp3akJnWVlZeXdBNWdVNmU3cmcyaURSMDhRcjhzQjNLbHEtTDZHUmlqWGJvM0RnLU1DaklkTS1ROXJaaWRZcVQ1eF93aUhXbndpVGxNYkFtSGVOMVo3cWlMa01fYnBocU5yaTY3c2pyc0pTcERWQ0RmbnBQdmY1ZHVXdUpoXy1NUFhxZ3hjcUNPYXJ0MXc?oc=5"
+      "title": "人勒？ 台股下跌65點 預估成交量僅4100億 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNN01ILXVvNXNTSEFCZWNqck5KWDNNWHphdGFOMUhSQVExRmpOOER4N2s4R1BEczRXR0FaSThLNlNNQnEzZmp5LVBodm9FalVEVUZ3TzA4TkJ1Z1dHRV9VRF9zLWFFdUpVeVJfODkwaVBkMk5SOVZySG5XSk5ncVpuS0x0dkRwNl9OYmFIQ1ZrbVNOQmwzTXNseEJYQmw5c1BPVTF6dkhCQ2VVSkJ4Y1M4akIzNFFoX1V1SVZNcnVLSl9VeXZqSUhZX20za0wwdGp1bWdPSTFuZ0lNMzRMeTYwTzFlZ3hiaW5aZUJtUjJJMlhGTFJCekEtZkNxdURZLXE2NzRCV3RGRzZaSGpVUGc?oc=5"
     },
     {
-      "title": "【2026-12-28】《商傳媒｜美財經一週大事》通膨高掛下的美股年末反彈脆弱難續 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWtnTHhFNjd3REFOMkJVQU5MNmFRdWhLR0dILWxrcktzTk55T0VISzMxYl9vVTlFeGx5WHczYmlDU0kyUXlGTHJzcXFtWHBKTnZtTndwT0hwd0o4bmE5djVnNGdZWWRaMWptVlNkMV9CMjFPdGJ3bVRJSFNaU2lBaVJCRGxvNjRWQlZtanFHUlFPTndrT2w3a2ppQm9PSVZGWlN5aFJhOXczMDZ4VExqeHlwZw?oc=5"
+      "title": "《美股》道瓊指數上週漲約2% 年底行情升溫 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWMwaUxwQVNveEpfaVF4VDhkNnhzc2FhdmJmeFU5VWE4MExDdzB2bkpCWl9rQmltc0VudHFZMWFKRVYtSVNOVU5uSUhZb3Bld2dseHNjRXlsTmtFdkZMcGktVVBucExXOXNidlQ0NGkwZjNMUW1YeFhEeVNkVFZFXzZnanExXzF0anp5SEF5MmtBUQ?oc=5"
     },
     {
-      "title": "台股五大助力衝刺年終行情 力拚4萬點亮麗封關 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PTnhXRHJBLXY5S010MTlxLXRxWktDZ0p2RkdPWWk1bmxtemgtVjZTN2kwNUo3T2pmYkpheUNBc05obEo3QTRJbEtmZ0ZsSDFlc0h0UFlIREdZZ9IBX0FVX3lxTE5lS2RtUDZtOC14a25Va0o2M19rUjZNd1NsVS1fT1MtZW9fcUlHNTI5WG82Smt3SXM3M1NIVEplSE5OamRmUF9LRDhLNVgwYkZWa2ZRZGY5dXNnQ0N6Z0ln?oc=5"
+      "title": "DWS 投資黃金貴金屬股票 USD LC - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOTFNSVZTQ2kybUxab2JiUmFnSFpVQWFzQzJBLVZqS0xQT2hZYjRaek1WR3BET3BWRkZNVGJzdXlsTlZZSWg1RWtGY054cGF2bVFySFJkUXVLcWVmamhra1lMaTRDd09OX0Vtc0NfQnFyU19wdUhRUFFNM1dpbmRPeWhWcHZHaXdVQXRwT3NUb0ZjanNUTXV4eWR3RlQwTWRERVFRLWx6U2VSbnFOOE5rcHJ0RU9raXkzdWNMUmZoa2JpOS1UQkxTTm5pWHBUSDc5T2U5SHJYU05uUTJmV1JybENpVQ?oc=5"
     },
     {
-      "title": "台股最後交易週利空連環炸！川普再出手、中國準備反制 股民哀嚎：要跌多久？ - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNRFpuRzg4ODZlSkR4azNCa0xkbldPTWFKYXoySFZnbVlwaFZnVldGRUwteS0xRkRaVlI1T3dnakFsWHN0bXhiRUpMbXhNUUFvYWlrY3lPOFF5YjhOamJhTHRIQldLWkZxdFludFJxU1RDOGVaWEYwV29kUndBZWEzX1FOUTRiZ21aQmszMGpMSGEzNTVGQmFCaWdKbWpIbV9Gb0xXdWxvbEZVd3lfOHdseG5OaTRhSUlhVEw4MmhrZHVHYzdnN3hVVGp0cDlZTVVSRWR6SHhYZ3VHY0drTHZ2VFowTHY4YlJlN281VmlZOGVwMGU3Sm5wTjR1WmNRLTJNRlhBZno3dUZubmx0UTJWbGFtcDlDcERMdHJUTE83QWRFM1ZHVUJXOTFCZy1CS25JS1p0cEpUWTl3MHJNWnVYN1BaUkRVeWVEVG1pVHBfb3BEQ3BCYmJrYmI1RXd2VThVVW9lMGdCRVFtU2dfM2Q0LVpjWFh5S2JFZnF2XzM4WXdsRl93YmIzbjB5aHRXV21tNF8zbGVZSUo2cmZ2LVdGZ0tpcnltNml4Q2Q1cS1DQWFHS250X1o2REsyUXZCWDdubjFtOGRkdE1mRXBzRXM1UExQNi0?oc=5"
+      "title": "比特幣週日微漲逼近5萬美元關卡 現貨ETF平安夜湧入2.8億美元 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPOWpVUGxyVFppNmdEd1F4T3lsSHF0T3NTNkgzYUxwNWc1S0Qwb2NLSjduR0M0cWduNTctMlRFcWhGbFFjOVNwSmJLWmNIemhZaDdreU1nb1RoRk5vZ1JVcEU3NG9RLVNUX1Y4NUlWVVNUNWZ5ZW54THdVOWROcFRsb2tiVTN1T1BjbzY2RUc1dG9OUGlZblpWeEhUSXUyVXlIcW5QVUEzdlZqb3M4ZHFWckhMd3lnNTlvMHAzLUtvcTNZSnJwQm9fNEVOZXBaMXhwbWVfWjd3MU1WQjJsblR4Z1hsa2huOWxuUFZLczEyN1RBaVR0YUlZRmU5bkJFaFJZMzR3cDFUbk9WNURnOFBYNFNaUktvV1pscVJPTEJYZDdXNGFYTjk2R3NNOFo3Z0N0QVJFRjE5eFBmN3J0cGQ5OW4tanhQMmdHaWFDSHdZSElzTktXaWtLTW9ud05TdTZyRlhPSUN2X21HV2lzbm9KRW1YVGhYRnI5R1F1S2lZM0pfTDgwRkE?oc=5"
+    },
+    {
+      "title": "信任不能靠增發：2026年末比特幣觀察 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HSTJIRG5XSy0tSnhKVDhwY3lEcGVhSUpzeVI5RXJvdUNJdXl6cDI5NEZVUDROaC00cnZyOTloaFpuaHlyUkNMYjhUWGlsY1k?oc=5"
+    },
+    {
+      "title": "外資回補強彈逾768點，台股重返38,000大關！明日台股休市，外本比鎖定材料-KY 瑞祺電通中磊｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiswRBVV95cUxOMDJ4clIwU0tiSUF1dWEwYWRnaHR1eGlmY2RKUGVocGplSjlyZDJaR1NlTm9rd0dEMy1Id3dGV0V0aUgwdl9rTUdzc18zb2hsOTJZRkVLa0QxalNtRElJdllsYU5CUVpSVHJIRWc0Ym5Hdnd0dGx0UEd3TGhrb3VtNTBZMjFqUS1KXzZWMWFicXFOanVPYVh2UHI1VW8tZmEyWXJRNk1WUndjOGpqRFlqbzhhTHdHeEE0b05RVlhPQ3RlNWN6Uk9sWWNTY0toWnZuQnp3N2ZoWXQwUURjWTE2NEFWUTlXb212QWJ3azBhQm95QWFodUN5aHZ3VmJRd2djRlhNYnd2RGh2TFNXNkZCMUtIMF9ScXFLcllMMUgxY3MwTWoyQ1lLMFFQdG1idU0tVXBBWVdPRU4yZnE1VWpnNnFRUmdfMjRNRDBBNlE5YU04Y2llLWtXNUdKSU45amhmMUducGpBNjAzUGJQVm9hMW1VLTc5anMtQS1WdGpzTW9tT3BjcHA5dWM3cE9IeVZkNDJoTmxldkRiMnJGWVZUTDdYa3JmUUN3b3dtVE55Nk5OTktvd3pDQWYzTUhsWXI1ZHlzUkxQVEVfYmlMa1hzNjRxcHJjSFpiaW5wb1c1RDNHV3hIa1U2WXhqMHRKOEo1Z3hHNTRTWTJoaFFzdUF5UDN1LW9XdE1qNHlEUlR0aVZEcE03ZlBJMFNSS1NMTURKQWh2UmhsSnhFbmRHZzl3bkRrOA?oc=5"
     }
   ]
 }
