@@ -1,36 +1,36 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/30 08:38",
+  "updated_tw": "12/30 15:19",
   "taiwan": {
     "2330": {
-      "price": 2140.0,
-      "change": 20.0,
-      "changePercent": 0.9434
+      "price": 2175.0,
+      "change": 35.0,
+      "changePercent": 1.6355
     },
     "2454": {
-      "price": 3675.0,
-      "change": 200.0,
-      "changePercent": 5.7554
+      "price": 3720.0,
+      "change": 45.0,
+      "changePercent": 1.2245
     },
     "2317": {
-      "price": 229.0,
-      "change": 6.0,
-      "changePercent": 2.6906
+      "price": 225.5,
+      "change": -3.5,
+      "changePercent": -1.5284
     },
     "0050": {
-      "price": 90.8,
-      "change": 1.55,
-      "changePercent": 1.7367
+      "price": 91.5,
+      "change": 2.65,
+      "changePercent": 2.9826
     },
     "00878": {
-      "price": 28.27,
-      "change": 0.56,
-      "changePercent": 2.0209
+      "price": 28.42,
+      "change": 0.8,
+      "changePercent": 2.8964
     },
     "00919": {
-      "price": 26.3,
-      "change": 0.14,
-      "changePercent": 0.5352
+      "price": 26.37,
+      "change": 0.4,
+      "changePercent": 1.5402
     }
   },
   "us": {
@@ -72,44 +72,44 @@
   },
   "crypto": {
     "BTC": {
-      "price": 48063.51,
-      "change": -901.5212,
-      "changePercent": -1.8412
+      "price": 48509.16,
+      "change": 476.0819,
+      "changePercent": 0.9912
     },
     "ETH": {
-      "price": 1540.42,
-      "change": -32.4696,
-      "changePercent": -2.0643
+      "price": 1567.4,
+      "change": 31.1686,
+      "changePercent": 2.0289
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.022,
-      "change": -0.0387,
-      "changePercent": -0.1171
+      "price": 33.063,
+      "change": 0.0023,
+      "changePercent": 0.007
     },
     "JPYTWD": {
-      "price": 0.2007,
-      "change": -0.0026,
-      "changePercent": -1.2944
+      "price": 0.2014,
+      "change": -0.0019,
+      "changePercent": -0.9502
     },
     "EURTWD": {
-      "price": 35.139,
-      "change": -0.1408,
-      "changePercent": -0.3991
+      "price": 35.173,
+      "change": -0.1068,
+      "changePercent": -0.3027
     },
     "CNYTWD": {
-      "price": 4.9543,
+      "price": 4.9699,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3555.9,
-    "twd": 3775.0,
-    "tael": 141571.0,
-    "twdTotal": 117423.0,
-    "changePercent": -1.31
+    "usd": 3574.8,
+    "twd": 3800.0,
+    "tael": 142500.0,
+    "twdTotal": 118194.0,
+    "changePercent": 0.2974
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -125,28 +125,28 @@
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uMXRLV3NDMUxOZUMtb1AyWUhfdGYxck1kREIxTTN0VUxuQWJ6VE1tbHlWTjVJeDB2cnV1MWZFMFVrVnNKLVJmVmZkVQ?oc=5"
     },
     {
-      "title": "美股收盤》AI資安危機、地緣政治緊張！費半跌近2％ 台積電ADR走低 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YT01QQTdxVmJDcnJsSVo3YWs5WWVsYjNPaWJ2ZWFMV2RKeDhaNlNaVXlJTVRyZlhkOGJaOURfX21MQTFXTG5SNG5yUVhtSWRDRTR1ZEJHT0xoek9IeFFz0gFkQVVfeXFMTWNZby1yakpEMVNFNjBvY0R1aU1YVDJHWFExd19GQUxuUTRjd1B5dkNxa3VSS3JXQ0tFYmlXb2pHX19vemZFUGRaUnotTHYxZWgtMGRRU3BVa25aLWQ1aGtzekx1bg?oc=5"
+      "title": "黃金又大跌！今年慘摔「這麼多」 2027預估價出爐 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pQWQwMlNoYkNqQ2xLOG12QllfSmdVQWdCMTBNZmR0bWF3d3ZoYWJFXzJtV0w1dmdpeGZOeGJ4aFNqandOX0VacmZzTENUZ2I1ZXZZZGJubXV0dE9rYTlF0gFkQVVfeXFMTnRObEx2QW9HWlpIZkhXV1pWaVFaVFZ4ZUhrRV92bWF1M2JMUW02S3R1VEhFR1dhUGhrcmZEOVBxeHdXV0ZDQWUxMjIzTEdlZUVwOFF0VFlTM0tIb01BR3E3YWJSVA?oc=5"
     },
     {
-      "title": "12月30日 五件財經大事搶先看 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wX2NRYTV6MHEwUFlvajVldFlxSWprOWRXVFdvUkJWbnBIU2liN2QxWlhyS1ByZ2JVb2gtWkdaLWg5YXpBZVgyMFNKenRmSWRObGJnVGZoalFtUdIBX0FVX3lxTE9Za2hYTXltaG42RDZSOFlQTXdzMVdBR014YmJiejR6bTFNT0RIaFQzbVRPY3phSFZ0Sno0WFJUYmQyS3VhWEhsV05CYzN6UXdNanFDLUpsbkpGa2YtNnlz?oc=5"
-    },
-    {
-      "title": "《貴金屬》COMEX黃金下跌1.1% ETF持倉減少 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWtqM095VnZUbnJZbmt3MkF2dU1Sd2xmcXRqVkJFWnBlZDYzQkhhX3Z6Qk5aX1Zyb3J2QnA4R1BqZ0JLSDJNQkhjNEc0eXY3ZU11a21nejZzTWJNdUZPLThKT3Fmbkxrc2xITFBYUFUtZnpXOTR5ekRnaDZWRlFXdmkxX1ZjQVdWU0JvQm1fcVkzUQ?oc=5"
+      "title": "美股盤後｜長鑫存儲獲移出黑名單、Gemini代碼遭竊，美四大指數收黑1230｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNRzcwSjhDSWJBT0RsQmYtVEhhQ3hDaklyQVNnRlg1VWlfRjFGTzBiSkdZUzZPM280c2Nhbk9nWFNYN0t4aWVaWWJQR3NCdUVCTVhzNmt5RmYxWU1TOXhjYzc5NkRaX1JFT21TVnBhZzNqcW9RR0R3U3E2b0diMi1LMVJ3b1h4SFdhZUlKcFJrenpxTjRIZk50WGhmeE55YVNFUWpLSTQ5ZS1rNjdmQ3hMNGZvVU13cmNpbTJRQUE5WElWTjFUdFhwU3FXUVRoNDZZYVphbHVpSWl5OXlKWXJOa0tXVzNlYkFvZFI1aklNX0RqSTBEVEtqRThkX2dBRDFhNFd5cWdfQm9NYW13aTZyODQ4QzMtYVFIempoYUhLUi1PRngwQTRUNkVNRGdkdEZGZkJGM2hfaEdpMk5BS1JEc1BMUjh1ZVc1UUhxbGNNaVphbjdKUXRORkl0Slg5aE1TN0wxcENEOTNMNWswUWpkSmF5YkYyZjdRbDRzczRadlAwSEhaR1ZlUlh3VXJQN0JkZ0dDRTRxXzc4bTc5NGExeDY0YTQ5NmlKVjI3UUF5X29QUjB6VzRoeGo4WVdUMWU5cVR3?oc=5"
     },
     {
       "title": "AI交易疑慮再起！美股四大指數全收黑 費半重挫近2% - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPVzc1a2FGSHFMQklEVmlvajVIaUY5MEZXdDBZMDFSdGNRTjY5d2tyRmd2a1M1aGJmMVdQM2lUUUV6NFFPUGFQQUtGSm5IZXVZV3QyOXFUQUd6SlQxOUxkWk05d1ZSUFF6dXNkaG5NWVZZZVRVd1E1bXRHaEt4cnBBeUlaSU1qblBBQ2hqQXBiTmtrNXhyY252YXRHZ0J6aXFLLTVYRzJiQ1JrZVlwSWtUVlJMYWZvc1BQdlVlMmMySzNFSm9yTE8tMXpRVkpJYVp0SzJPSmRrU0pRWFBUWVRzTC1lekNqVUtGREljTjBiRUphNWRBX2ktS3JkQWVMNG8tZm5JdUpYblQwb2plYkUwQTFLQ3FKeGVvX0t1SC0zMDVrYlZIY0t4dDJFSTJMb2N4WmNfT2p1cHR4d2dCeUdPeUQ5ejFkYTFKSUpRSFZvYU5JZw?oc=5"
     },
     {
-      "title": "【美股盤前1229】 美國古巴局勢增添不確定！費半卻逆勢上漲？｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxNUXJKUFI4bUo1VHpuMTdhbFhtUElRelMybDZrbjJVRUtZZzVjWFdpWEtGTk95djhnc190aEJLU1ZYRmFCeGh4dGJSbXNjU184WDdEMndkeGRmajlYa2RqX1pHLUk3ZXRoa3g4WmctLTdub21BdzFZdzBOdnJmSXFWeVB5LVVvTTdPV0FBdm0wcC03NmVmNEdQSEp3UUNXZDVBV0lycTl4dGlwWklKbGVDTWRWQ0RsRkhCXy0yenNBUVRybDIydXlFM0lBOU9SVVA2Q2FjTDZZcmNGUFRPcVhXbFVGSllyRTloMWN2dTdiQlJwUTh2Sm83YnJWS25kU1JBbkV4azNOVXplUlBLTFBkQ3FXX3NPelNVOU9GNUxsbERGcWtOY2V2Qk90UFFEOGZ4bkxSZjlWV00wbjVNX0w3aElmSzRGZFNiV2Nhek5mYmlIQ3J0NWc1X0FlWThTODNRMlZta2RwM1dpZzM5YkwzVzBqN0owakZKWDZuVk5ZaDR0UXBjbkZfME44T0V2WHBqS2JWakt0Y2k?oc=5"
+      "title": "美股收盤》AI資安危機、地緣政治緊張！費半跌近2％ 台積電ADR走低 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YT01QQTdxVmJDcnJsSVo3YWs5WWVsYjNPaWJ2ZWFMV2RKeDhaNlNaVXlJTVRyZlhkOGJaOURfX21MQTFXTG5SNG5yUVhtSWRDRTR1ZEJHT0xoek9IeFFz0gFkQVVfeXFMTWNZby1yakpEMVNFNjBvY0R1aU1YVDJHWFExd19GQUxuUTRjd1B5dkNxa3VSS3JXQ0tFYmlXb2pHX19vemZFUGRaUnotTHYxZWgtMGRRU3BVa25aLWQ1aGtzekx1bg?oc=5"
     },
     {
-      "title": "金十數據全球財經早餐 | 2026年12月30日 - 群益期貨",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRTBUSEQwUDVPMlBkdlc2ZTZwQ29ZallyZjExX3FXeTJPenJSQURBREktbzE2dVVrRVhwemF6MEVwYXZXQmsxNUJ6TEllQjFOMmlBSjJIN1I0YmpWVkpLTVI1b25sZDBaNUVISmxNdUpKaWVtaUx1anZEOXNqbURXWU1GNnA4d192WEdmejBORQ?oc=5"
+      "title": "台股開盤不妙？美股四大指數全收黑 台指期夜盤重挫 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQVVBGdmlMbzBYN29ENXpsY0FsYW1BYk1IM0hrbDJXRG1fdTZJY3hpbkhDTHNndzhSNXlWeG1iZklpcjdSUHJKVktaRUpDQ051cUduUHAwbElvWUlMMnVaRV96S3RBSkVWWXU3Z210TjYxOC13MEdVa0pURU1iSDNBcmV1TTlJOXZsZmc5ZzF0Q21ndE5MQWdEZWpoTmJ1amdoNGpkSGV6SlNUcFFlYmRGamxOZ2VPZDJoZ1hFZ3Y4aHRWOGNLdi13dWl2bi1fdHJVdE1GY0FZbEFOdnJpLWZWdEdjVWxWTE9BV3M1NmxNbWhJNnI1cHR2bHV1b2dEbGVoWlMyV05ILTh5R0JsTHhtY18temFmNFJFQnEyem80Ulp1cXJJRG1DcFlydDNlR283aUhPYkZHaDJ2YkEtaDBtTllzR3RTWGpvcklmZ0lxdHlwWU9iSmVuN3M4RW9ET01BQWhtNTl3?oc=5"
+    },
+    {
+      "title": "華爾街押注美股2027年大漲逾10% 智庫示警恐重挫25% - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQV0NBRWpuNDFpek9lUmpieG9MUEpNMEhPYUt2blB1aDV5YTVXcU9WcWJNRm9aOTVUSDZsMUZ6QllzQ3NqUl9wSldLeGFKam05VVI1Vm5qTGx2dUVtSmVvR0RreDZUT3poYVdDUWYyZHphSGZUbmdMWU1ubTVWdDVMOFU2cWFCZk05cGZvQ3Bab044aF9XMEF2UUtMN0pQY0tlcWxIdDMzVmRteE5zaXFnbldpT2ZWYjZYc1BfNWlBSU1mUW5SSWdvelpjZUlPaTlaY0l1cWtETE4zNFZtTkY0cjlidkNDTTk0SUVFa01oekpVV2pnMnhSRmxvOTZqYW5VemtLSFZnQXhhUXIyV2UtdEd6TFpobElhN2hhWS03YXVwMUVidmdNTGJLUDhOakZxTjk5ZG5VSEpMUWRZRTFZ?oc=5"
     }
   ]
 }
