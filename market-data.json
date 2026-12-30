@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/30 23:25",
+  "updated_tw": "12/31 05:33",
   "taiwan": {
     "2330": {
       "price": 2175.0,
@@ -19,97 +19,97 @@
     },
     "0050": {
       "price": 91.5,
-      "change": 0.7,
-      "changePercent": 0.7709
+      "change": 2.65,
+      "changePercent": 2.9826
     },
     "00878": {
       "price": 28.42,
-      "change": 0.15,
-      "changePercent": 0.5306
+      "change": 0.8,
+      "changePercent": 2.8964
     },
     "00919": {
       "price": 26.37,
-      "change": 0.07,
-      "changePercent": 0.2662
+      "change": 0.4,
+      "changePercent": 1.5402
     }
   },
   "us": {
     "NVDA": {
-      "price": 138.145,
-      "change": -1.965,
-      "changePercent": -1.4025
+      "price": 136.67,
+      "change": -3.44,
+      "changePercent": -2.4552
     },
     "AAPL": {
-      "price": 342.13,
-      "change": -1.27,
-      "changePercent": -0.3698
+      "price": 339.98,
+      "change": -3.42,
+      "changePercent": -0.9959
     },
     "TSLA": {
-      "price": 388.285,
-      "change": 4.045,
-      "changePercent": 1.0527
+      "price": 387.54,
+      "change": 3.3,
+      "changePercent": 0.8588
     },
     "QQQ": {
-      "price": 676.24,
-      "change": 1.52,
-      "changePercent": 0.2253
+      "price": 669.63,
+      "change": -5.09,
+      "changePercent": -0.7544
     },
     "SPY": {
-      "price": 736.165,
-      "change": -0.105,
-      "changePercent": -0.0143
+      "price": 729.61,
+      "change": -6.66,
+      "changePercent": -0.9046
     },
     "SCHD": {
-      "price": 34.955,
-      "change": -0.015,
-      "changePercent": -0.0429
+      "price": 34.71,
+      "change": -0.26,
+      "changePercent": -0.7435
     },
     "VOO": {
-      "price": 676.83,
-      "change": -0.04,
-      "changePercent": -0.0059
+      "price": 670.86,
+      "change": -6.01,
+      "changePercent": -0.8879
     }
   },
   "crypto": {
     "BTC": {
-      "price": 48850.0,
-      "change": 816.9219,
-      "changePercent": 1.7007
+      "price": 48863.36,
+      "change": 830.2819,
+      "changePercent": 1.7286
     },
     "ETH": {
-      "price": 1580.25,
-      "change": 44.0186,
-      "changePercent": 2.8654
+      "price": 1568.32,
+      "change": 32.0886,
+      "changePercent": 2.0888
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.062,
-      "change": 0.0013,
-      "changePercent": 0.0039
+      "price": 33.047,
+      "change": -0.0137,
+      "changePercent": -0.0414
     },
     "JPYTWD": {
-      "price": 0.2014,
-      "change": -0.0019,
-      "changePercent": -0.9502
+      "price": 0.2013,
+      "change": -0.002,
+      "changePercent": -0.9994
     },
     "EURTWD": {
-      "price": 35.123,
-      "change": -0.1568,
-      "changePercent": -0.4444
+      "price": 35.067,
+      "change": -0.2128,
+      "changePercent": -0.6032
     },
     "CNYTWD": {
-      "price": 4.9666,
+      "price": 4.9674,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3560.0,
-    "twd": 3784.0,
-    "tael": 141906.0,
-    "twdTotal": 117701.0,
-    "changePercent": -0.1178
+    "usd": 3532.4,
+    "twd": 3753.0,
+    "tael": 140742.0,
+    "twdTotal": 116735.0,
+    "changePercent": 0.0
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -121,16 +121,16 @@
       "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNeV95c183VzROSWRFM050NERjZ3RqSzV2d1otdEU3WFdteEx0RndnbzJqdnJQR0NiVlJpaTM3eElTYzJmRFV1XzNzSUNycFMyd3loaWJ2cDRlekRzM0ZFUlpmMjNqNjlFajk5Wi1CSGl2TEdLR0NhM254eUNtaExMOUFHa3MtV2VPVS1PUnAyczFvb2kwbC1MX0U1TDlhS3I1T2FGck01U0dQU3lfbFFDaFlnUWVna1o3Wk1OelZwbnpDbEVoR0VSVDhkajJCUzRNbzJuM19PTTNUSlhRVEZra3NydzNvekdjdWFuTVp4eGxTN0J2UHoxYWV0eEd5Wk5RYk5CSDh1QXZ4M1lfUFNlRGNtcHNzamFXXzJKZVVZSUhiVVVpQzRjM2tweENvRk0xQW10VmdwbWtKVExPNjN0T1lXNlZETEdTejNEdVB4MHpwTFBfYWtNd1EtaGcySklTczROR0NsUThPS2VldmhXUzNHVXpnUEVxMGhMczA0cGxtS1RJWGZQVlVxTksxcnBmbnVMazhjalQ2d1E?oc=5"
     },
     {
-      "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4% - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uMXRLV3NDMUxOZUMtb1AyWUhfdGYxck1kREIxTTN0VUxuQWJ6VE1tbHlWTjVJeDB2cnV1MWZFMFVrVnNKLVJmVmZkVQ?oc=5"
+      "title": "AI 股回穩 美股標普500、那指開高 Fed 會議紀錄公布前投資人態度仍審慎 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtQi1vOG1ZWGo1MjU5Zk9CX2l2bS1xS2h2SWpUVkNESDVGZ1dnUGZfNEd3WUpDQVpsRXQ1RFBXV0RHbzZ5TDBiOFRzRTlsSDFsRHdNYkhZaGVwc0ZY0gFiQVVfeXFMT204amlqUDJTQllScjlBQ3BiLWM0S09BdzNCTW9UT3NnbzdWcHFnNkk4R1ZwT2hCc2lGTXZNcmw4RHdYZ0VXNGd6Y0owNHl2WVBEU2ZyRkdkOXljRlVuN1NKOXc?oc=5"
     },
     {
       "title": "黃金又大跌！今年慘摔「這麼多」 2027預估價出爐 - 自由財經",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pQWQwMlNoYkNqQ2xLOG12QllfSmdVQWdCMTBNZmR0bWF3d3ZoYWJFXzJtV0w1dmdpeGZOeGJ4aFNqandOX0VacmZzTENUZ2I1ZXZZZGJubXV0dE9rYTlF0gFkQVVfeXFMTnRObEx2QW9HWlpIZkhXV1pWaVFaVFZ4ZUhrRV92bWF1M2JMUW02S3R1VEhFR1dhUGhrcmZEOVBxeHdXV0ZDQWUxMjIzTEdlZUVwOFF0VFlTM0tIb01BR3E3YWJSVA?oc=5"
     },
     {
-      "title": "2027大家都在買哪些美股ETF？VOO、QQQ、SMH⋯10檔熱門排行榜：費用率、規模、績效一次看｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxORVcyVEtzaC01cXBJVWFyN3VWdWFjblA3b0s2UWJhZTZ5TndvWFhBUlRkeTJiQ2g5aVlyU1JXamZJa196dGZMdnRzQVlIbHVlLWxpc3owT1NpaUtETGozZDc1THRvVmRSOEdBLUd4M19YNzBXVDJLQ2I0RGxMODhLWDEzOElVZlFDeTRHOVhiX3ozZjBHUTFaWFJIVzFkYUJGZUhfSGloSktJQ2l5UC00Z3pBa25wMDV1WGdCU09iN1Q5eWVZOGFlaUkxcHlwaGFFQ1FUOUdLLTJkMk1UaTB6N0xoVjFDLXQ2OEtfenprbnY0Wl9SdFlzNkF3MHFCSjZaQ1IzTWt2WHNxcFp3SEZNR1RvRWZJT1ROWk5uU3dQREJ2MmpDSlQxbVljQ3FGUFlSUFpvaGlIY2xKcDZiQ0JzOVJZME42VW4xSVRyRDVoNkkyNzVIT3dvOS1kRGllUC1MUHNZdWdGRWhoRy1YTm9FYU80eGgyZGx1SDc2WEs4ZUMzVzNVOXM3WkxzalpmRmlnMTlPYmVTWXdGNTVjajNOajNjODRBOS0tNjNhUUUwY1dENzJUbkdGTTJFV194MC1qa2U1N21Ga2xsZTFfUEl1R3JYcw?oc=5"
+      "title": "【1230台股盤後】加權量縮站上3萬9、櫃買投信買超43億！下周拚站穩4萬點看外資歸隊，主本比鎖定【欣大健康】【中華資安】【宏碁資訊】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi0AVBVV95cUxQUVpfRVJ5eXR2RmlwaXRMQ2xtcjZxN1UyV2NVZkVjRlVSNEFjbG1MWWhNdGdCVzBERFhkMWNuTEVGNGpwdE55T2pxV2hsTno3MGNGczk5X0QtSVdnZE82cGZOWExRY1kwb0t1SFZoWVlxZFNLSnBSQTBIVmRUemstc0V0d3ByVXhXWXhXOVdRLTdBbzhDaXJHQWVBYkJMSnEyM2VmaFJCdUhjb1NvdW5NaWN3b2l0TjFUYlZDV29LSFFKYjQ2c0p1LUgtZTBvOVRHQmJjVnMycTNrSzl6V2FPN3BlQW9abUNER1A3UVNVZW9jVjFhQkhYMTYxNmpfcDFhVzJKWFVCc2wzNWZWZDFjUkxBejU3bEl6dWpRcG5HMzhUelN1TmNCakNSUXo3bmtSbXFZbjZBanI0VF9CR3VhWkliaEJpRU8wcGV1cDZpTDBFbExSbkJfMVdKd2JBNlNKcXZ4MzRvakNIa0ptU2pteXJ4b1JHcXFtVzlUbjVEMHJnNW16Y2lpMDdIS1NUb2FrRFUwVENSQkFDZ1d3bG5XSnEzUWIxSzcwTGx6aXg1QjVHMGgxeXViVVktUUlEWXM5Q295dGlqOWRfV1FYRzFqQ0FIYWhpRjFZVF9fQ3QwaVJmLXZXU3pvTzhvN3hvMkpXdmh4RE9uamVPY21JRzlQU0xYVklUZmR5eTlPaG8zRHJXZWZ6dXdSUngyUnZDZUpjUzRrVXhQSzJfRnF2UGdESDRHellGRVU5UFU2YXZ0OUV0YzlVdzdmWV9lQkhwcE00NENKOVJwZnhIcDNnazR1ZnFQNGlKaFJOckVYRktiN1BRdS1HYUlQZUFkRUk5OTN2azNUa1hPQ3NqdVpKTlRSS0JScGpXVTFQUVJIRXotWmxDZnIzSjRXYnhGR3NsM0ZPTl92OWNxQXN0b1ZodXJmME9acVF2RUhaWGxfV0dOLVg?oc=5"
     },
     {
       "title": "2027年，黃金翻身的關鍵在於什麼？ - 群益期貨",
@@ -141,12 +141,12 @@
       "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOT3lRbHRycWpyY2h3eXlVckNBdTUtZjRWQzByUmk1d1E5UGRZbndGY2s4NHdVVzB6V05KRXVqTDVoZFhNUmxlaHNpX0ZNWnRrRjk4eFQ0cWVrdnhEbGlFcFpjWFBOX1hDQlI5ajNwbjd6eTc4WGZNdDNDUmhvUTZFUm1EVHN4MVBBZVg1T2YtbmJzcjdHTXZYUWw5SjlxTkFvNm1TdEV2cGpQbTlFaW9TTUd3UlVMQVRHamx4d0lRTk03WjZ0eWpQaUZyQmVZSHExRHRQdF84al9BZFVqZ2NQRmlsTTk2aE9OQzNudWNlaEwxOXZWNGUzNzdaVEFaQVhBV1F2SFdXdU85WTRXNGpfMEhOUEdxQVBJRG40Vk8yZWdVeG5WT1VqbnVoeXJ4M0FvQjlwcWk1MjBIUGNScS1Kb2VRempnTGVrLTB3RGRtWmc5RFplcl9QMi1B?oc=5"
     },
     {
-      "title": "生老病死都需要！2027 十大美股醫療龍頭：藥廠、醫材、保險怎麼挑｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQVk9KSEw0dENaRC0zek53d09JdUYxY054NHZ6UDZsX1hhNXoySkI5cDQ3QW5zLWkzZ2lxQnhBMHBXRkthaDgxWHdvZm5CM010eHJ5V2ptRDBDMEdWWkdUaXFsd2xBdXJWWm11NHNiWWJkRy1hanlMaE1Md0ZnYUJBM3VmNUgtZTBqZVpnRXdoUWRiekh0aFBNWnV5QTZ1SkZQc0VTWG82anVYellVVFZDdy02SkpBMUNJc25veWNFU2FDUFRBblBHSjJkV1U3WGZEOUU5NlNwZ192cmRKT3RsYTZ3ajd1bzZrN0ZNMmhieDY1YUZzaFJxVHlOQlFORWFzN3RQRTVBdVVYd1I5aFl2ams1b3QtZ05RdkVBdXVKQVdtTUpOeHVHUEpDd2tDaklfUTJhLTVGUEViVkhITVZRZGN2ZzdRcy1ZWVU4d0RjeFJmakwwLWx1N2Z4by0tVjE1aDV6YS16OG5YUXgtZ3l4SmZad3R0RDc5RVJtdHNIdlRGWExMY2ExaWpsNFBZOFBOTzRFTk1SbGdQT3k5b2tHQW50Si1XMUk?oc=5"
+      "title": "國家隊尾盤奇襲 穩台股多頭信心 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ncUF3MkhWVnVoLTBYUDBUWVdMQ19LSmxMaWJqRHh3TmR2cU9CeFN1M2t6S2RUNmxYMzI1ZXl2MWJEYnJhQUU1YjVvdDFPRmNQ0gFWQVVfeXFMUHNXV0wzclJJS1dpVnF3eFg1bXRqeDR0dTdmMHdfV19GcXhJRWZLQ09kZG1YODhZd20zWDBOVlNRLWlhTGRBeE5DcFBtVlA1SXJDVGZtOHc?oc=5"
     },
     {
-      "title": "美股收盤》AI資安危機、地緣政治緊張！費半跌近2％ 台積電ADR走低 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YT01QQTdxVmJDcnJsSVo3YWs5WWVsYjNPaWJ2ZWFMV2RKeDhaNlNaVXlJTVRyZlhkOGJaOURfX21MQTFXTG5SNG5yUVhtSWRDRTR1ZEJHT0xoek9IeFFz0gFkQVVfeXFMTWNZby1yakpEMVNFNjBvY0R1aU1YVDJHWFExd19GQUxuUTRjd1B5dkNxa3VSS3JXQ0tFYmlXb2pHX19vemZFUGRaUnotTHYxZWgtMGRRU3BVa25aLWQ1aGtzekx1bg?oc=5"
+      "title": "2027大家都在買哪些美股ETF？VOO、QQQ、SMH⋯10檔熱門排行榜：費用率、規模、績效一次看｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxORVcyVEtzaC01cXBJVWFyN3VWdWFjblA3b0s2UWJhZTZ5TndvWFhBUlRkeTJiQ2g5aVlyU1JXamZJa196dGZMdnRzQVlIbHVlLWxpc3owT1NpaUtETGozZDc1THRvVmRSOEdBLUd4M19YNzBXVDJLQ2I0RGxMODhLWDEzOElVZlFDeTRHOVhiX3ozZjBHUTFaWFJIVzFkYUJGZUhfSGloSktJQ2l5UC00Z3pBa25wMDV1WGdCU09iN1Q5eWVZOGFlaUkxcHlwaGFFQ1FUOUdLLTJkMk1UaTB6N0xoVjFDLXQ2OEtfenprbnY0Wl9SdFlzNkF3MHFCSjZaQ1IzTWt2WHNxcFp3SEZNR1RvRWZJT1ROWk5uU3dQREJ2MmpDSlQxbVljQ3FGUFlSUFpvaGlIY2xKcDZiQ0JzOVJZME42VW4xSVRyRDVoNkkyNzVIT3dvOS1kRGllUC1MUHNZdWdGRWhoRy1YTm9FYU80eGgyZGx1SDc2WEs4ZUMzVzNVOXM3WkxzalpmRmlnMTlPYmVTWXdGNTVjajNOajNjODRBOS0tNjNhUUUwY1dENzJUbkdGTTJFV194MC1qa2U1N21Ga2xsZTFfUEl1R3JYcw?oc=5"
     }
   ]
 }
