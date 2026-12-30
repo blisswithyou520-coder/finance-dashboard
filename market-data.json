@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/30 15:19",
+  "updated_tw": "12/30 23:25",
   "taiwan": {
     "2330": {
       "price": 2175.0,
@@ -19,74 +19,74 @@
     },
     "0050": {
       "price": 91.5,
-      "change": 2.65,
-      "changePercent": 2.9826
+      "change": 0.7,
+      "changePercent": 0.7709
     },
     "00878": {
       "price": 28.42,
-      "change": 0.8,
-      "changePercent": 2.8964
+      "change": 0.15,
+      "changePercent": 0.5306
     },
     "00919": {
       "price": 26.37,
-      "change": 0.4,
-      "changePercent": 1.5402
+      "change": 0.07,
+      "changePercent": 0.2662
     }
   },
   "us": {
     "NVDA": {
-      "price": 140.11,
-      "change": -1.74,
-      "changePercent": -1.2267
+      "price": 138.145,
+      "change": -1.965,
+      "changePercent": -1.4025
     },
     "AAPL": {
-      "price": 343.4,
-      "change": -0.36,
-      "changePercent": -0.1047
+      "price": 342.13,
+      "change": -1.27,
+      "changePercent": -0.3698
     },
     "TSLA": {
-      "price": 384.24,
-      "change": -1.59,
-      "changePercent": -0.4121
+      "price": 388.285,
+      "change": 4.045,
+      "changePercent": 1.0527
     },
     "QQQ": {
-      "price": 674.72,
-      "change": -3.95,
-      "changePercent": -0.582
+      "price": 676.24,
+      "change": 1.52,
+      "changePercent": 0.2253
     },
     "SPY": {
-      "price": 736.27,
-      "change": -2.31,
-      "changePercent": -0.3128
+      "price": 736.165,
+      "change": -0.105,
+      "changePercent": -0.0143
     },
     "SCHD": {
-      "price": 34.97,
-      "change": 0.04,
-      "changePercent": 0.1145
+      "price": 34.955,
+      "change": -0.015,
+      "changePercent": -0.0429
     },
     "VOO": {
-      "price": 676.87,
-      "change": -2.35,
-      "changePercent": -0.346
+      "price": 676.83,
+      "change": -0.04,
+      "changePercent": -0.0059
     }
   },
   "crypto": {
     "BTC": {
-      "price": 48509.16,
-      "change": 476.0819,
-      "changePercent": 0.9912
+      "price": 48850.0,
+      "change": 816.9219,
+      "changePercent": 1.7007
     },
     "ETH": {
-      "price": 1567.4,
-      "change": 31.1686,
-      "changePercent": 2.0289
+      "price": 1580.25,
+      "change": 44.0186,
+      "changePercent": 2.8654
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.063,
-      "change": 0.0023,
-      "changePercent": 0.007
+      "price": 33.062,
+      "change": 0.0013,
+      "changePercent": 0.0039
     },
     "JPYTWD": {
       "price": 0.2014,
@@ -94,22 +94,22 @@
       "changePercent": -0.9502
     },
     "EURTWD": {
-      "price": 35.173,
-      "change": -0.1068,
-      "changePercent": -0.3027
+      "price": 35.123,
+      "change": -0.1568,
+      "changePercent": -0.4444
     },
     "CNYTWD": {
-      "price": 4.9699,
+      "price": 4.9666,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3574.8,
-    "twd": 3800.0,
-    "tael": 142500.0,
-    "twdTotal": 118194.0,
-    "changePercent": 0.2974
+    "usd": 3560.0,
+    "twd": 3784.0,
+    "tael": 141906.0,
+    "twdTotal": 117701.0,
+    "changePercent": -0.1178
   },
   "fed": {
     "rate": "請依最新官方公告",
@@ -117,8 +117,8 @@
   },
   "news": [
     {
-      "title": "美股科技股賣壓持續！費半重挫190點、台積電ADR摔1.56% 台指期夜盤跌370點 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxPUklKenQ3akM4MlN4VllmVmdwRThrX0dKMlM5R19OOHB3MXdsREVVRzJZZklucWNmWXR2bWxycjFhM0xYRVA0UGJpc05KOTFmWkZPdXEwR2lKM2NyZGZIS2dkQTJhMThiZ0JHWWkyUE1UZXlkZVAxM1BBZnBINmR1SW1CZS1kNHI0NVdhTDQ4UURVQ2NDd2pEMTREdlhQLXlZNXE3MGpGREUxYzJNeGRIMWZnazZfNXgyWUQ5c2FSSlNUWkY2WlF0clA5OTFTX3hrZHdodzZEUkFkUk84dk1oUjJoV19GSDY4SnVIbF9YVFBvbGRHVFJWUTVFWlJFMGd5MjRyNTJjOWhOZjVobXNLcjlwUFo3blFhX1l6SHhBWmdFZEdUa0tNREExMW1LMEZidWpZaW5SVW5YMktBREU3QzRaS2lUbW9EWEZlQ0l6MzkzalMyZGF6QkIwd2treENVeUZPeHRNMk1NWFFjMjc0QnBfVUhmYVZnRkkxMElQSkg1ZV9MaW5panhNSEJmSXl4WDFjTGZiZ1daZG13?oc=5"
+      "title": "美股開盤／台積電ADR漲逾1％、輝達開高後急殺！Google遭駭 資安股逆勢噴逾7％ - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNeV95c183VzROSWRFM050NERjZ3RqSzV2d1otdEU3WFdteEx0RndnbzJqdnJQR0NiVlJpaTM3eElTYzJmRFV1XzNzSUNycFMyd3loaWJ2cDRlekRzM0ZFUlpmMjNqNjlFajk5Wi1CSGl2TEdLR0NhM254eUNtaExMOUFHa3MtV2VPVS1PUnAyczFvb2kwbC1MX0U1TDlhS3I1T2FGck01U0dQU3lfbFFDaFlnUWVna1o3Wk1OelZwbnpDbEVoR0VSVDhkajJCUzRNbzJuM19PTTNUSlhRVEZra3NydzNvekdjdWFuTVp4eGxTN0J2UHoxYWV0eEd5Wk5RYk5CSDh1QXZ4M1lfUFNlRGNtcHNzamFXXzJKZVVZSUhiVVVpQzRjM2tweENvRk0xQW10VmdwbWtKVExPNjN0T1lXNlZETEdTejNEdVB4MHpwTFBfYWtNd1EtaGcySklTczROR0NsUThPS2VldmhXUzNHVXpnUEVxMGhMczA0cGxtS1RJWGZQVlVxTksxcnBmbnVMazhjalQ2d1E?oc=5"
     },
     {
       "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4% - 鉅亨網",
@@ -129,24 +129,24 @@
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pQWQwMlNoYkNqQ2xLOG12QllfSmdVQWdCMTBNZmR0bWF3d3ZoYWJFXzJtV0w1dmdpeGZOeGJ4aFNqandOX0VacmZzTENUZ2I1ZXZZZGJubXV0dE9rYTlF0gFkQVVfeXFMTnRObEx2QW9HWlpIZkhXV1pWaVFaVFZ4ZUhrRV92bWF1M2JMUW02S3R1VEhFR1dhUGhrcmZEOVBxeHdXV0ZDQWUxMjIzTEdlZUVwOFF0VFlTM0tIb01BR3E3YWJSVA?oc=5"
     },
     {
-      "title": "美股盤後｜長鑫存儲獲移出黑名單、Gemini代碼遭竊，美四大指數收黑1230｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNRzcwSjhDSWJBT0RsQmYtVEhhQ3hDaklyQVNnRlg1VWlfRjFGTzBiSkdZUzZPM280c2Nhbk9nWFNYN0t4aWVaWWJQR3NCdUVCTVhzNmt5RmYxWU1TOXhjYzc5NkRaX1JFT21TVnBhZzNqcW9RR0R3U3E2b0diMi1LMVJ3b1h4SFdhZUlKcFJrenpxTjRIZk50WGhmeE55YVNFUWpLSTQ5ZS1rNjdmQ3hMNGZvVU13cmNpbTJRQUE5WElWTjFUdFhwU3FXUVRoNDZZYVphbHVpSWl5OXlKWXJOa0tXVzNlYkFvZFI1aklNX0RqSTBEVEtqRThkX2dBRDFhNFd5cWdfQm9NYW13aTZyODQ4QzMtYVFIempoYUhLUi1PRngwQTRUNkVNRGdkdEZGZkJGM2hfaEdpMk5BS1JEc1BMUjh1ZVc1UUhxbGNNaVphbjdKUXRORkl0Slg5aE1TN0wxcENEOTNMNWswUWpkSmF5YkYyZjdRbDRzczRadlAwSEhaR1ZlUlh3VXJQN0JkZ0dDRTRxXzc4bTc5NGExeDY0YTQ5NmlKVjI3UUF5X29QUjB6VzRoeGo4WVdUMWU5cVR3?oc=5"
+      "title": "2027大家都在買哪些美股ETF？VOO、QQQ、SMH⋯10檔熱門排行榜：費用率、規模、績效一次看｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxORVcyVEtzaC01cXBJVWFyN3VWdWFjblA3b0s2UWJhZTZ5TndvWFhBUlRkeTJiQ2g5aVlyU1JXamZJa196dGZMdnRzQVlIbHVlLWxpc3owT1NpaUtETGozZDc1THRvVmRSOEdBLUd4M19YNzBXVDJLQ2I0RGxMODhLWDEzOElVZlFDeTRHOVhiX3ozZjBHUTFaWFJIVzFkYUJGZUhfSGloSktJQ2l5UC00Z3pBa25wMDV1WGdCU09iN1Q5eWVZOGFlaUkxcHlwaGFFQ1FUOUdLLTJkMk1UaTB6N0xoVjFDLXQ2OEtfenprbnY0Wl9SdFlzNkF3MHFCSjZaQ1IzTWt2WHNxcFp3SEZNR1RvRWZJT1ROWk5uU3dQREJ2MmpDSlQxbVljQ3FGUFlSUFpvaGlIY2xKcDZiQ0JzOVJZME42VW4xSVRyRDVoNkkyNzVIT3dvOS1kRGllUC1MUHNZdWdGRWhoRy1YTm9FYU80eGgyZGx1SDc2WEs4ZUMzVzNVOXM3WkxzalpmRmlnMTlPYmVTWXdGNTVjajNOajNjODRBOS0tNjNhUUUwY1dENzJUbkdGTTJFV194MC1qa2U1N21Ga2xsZTFfUEl1R3JYcw?oc=5"
     },
     {
-      "title": "AI交易疑慮再起！美股四大指數全收黑 費半重挫近2% - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPVzc1a2FGSHFMQklEVmlvajVIaUY5MEZXdDBZMDFSdGNRTjY5d2tyRmd2a1M1aGJmMVdQM2lUUUV6NFFPUGFQQUtGSm5IZXVZV3QyOXFUQUd6SlQxOUxkWk05d1ZSUFF6dXNkaG5NWVZZZVRVd1E1bXRHaEt4cnBBeUlaSU1qblBBQ2hqQXBiTmtrNXhyY252YXRHZ0J6aXFLLTVYRzJiQ1JrZVlwSWtUVlJMYWZvc1BQdlVlMmMySzNFSm9yTE8tMXpRVkpJYVp0SzJPSmRrU0pRWFBUWVRzTC1lekNqVUtGREljTjBiRUphNWRBX2ktS3JkQWVMNG8tZm5JdUpYblQwb2plYkUwQTFLQ3FKeGVvX0t1SC0zMDVrYlZIY0t4dDJFSTJMb2N4WmNfT2p1cHR4d2dCeUdPeUQ5ejFkYTFKSUpRSFZvYU5JZw?oc=5"
+      "title": "2027年，黃金翻身的關鍵在於什麼？ - 群益期貨",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMXlIdWtOSFRiNWp5U3c3WUdJYzU0dFJZMTYyRVItUEhxU19qeGNkQjdUbFJaZTJPdnczMFp1S2t6Q0FZVXN4b0g2MXlWM2F4WHNLWnRVTHM5c0xsVGZPNjRveHVYTmUwUFJtOUkzbEtody02cjhIbDhkQlBmTXUwaDBNV0JSYXVxQ0dlN25OYUs3WkRvMTBFU0FELWNXMFp6?oc=5"
+    },
+    {
+      "title": "美股盤前／台積電ADR強彈逾2％重返350美元！輝達、博通齊揚 市場緊盯聯準會升息訊號 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOT3lRbHRycWpyY2h3eXlVckNBdTUtZjRWQzByUmk1d1E5UGRZbndGY2s4NHdVVzB6V05KRXVqTDVoZFhNUmxlaHNpX0ZNWnRrRjk4eFQ0cWVrdnhEbGlFcFpjWFBOX1hDQlI5ajNwbjd6eTc4WGZNdDNDUmhvUTZFUm1EVHN4MVBBZVg1T2YtbmJzcjdHTXZYUWw5SjlxTkFvNm1TdEV2cGpQbTlFaW9TTUd3UlVMQVRHamx4d0lRTk03WjZ0eWpQaUZyQmVZSHExRHRQdF84al9BZFVqZ2NQRmlsTTk2aE9OQzNudWNlaEwxOXZWNGUzNzdaVEFaQVhBV1F2SFdXdU85WTRXNGpfMEhOUEdxQVBJRG40Vk8yZWdVeG5WT1VqbnVoeXJ4M0FvQjlwcWk1MjBIUGNScS1Kb2VRempnTGVrLTB3RGRtWmc5RFplcl9QMi1B?oc=5"
+    },
+    {
+      "title": "生老病死都需要！2027 十大美股醫療龍頭：藥廠、醫材、保險怎麼挑｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQVk9KSEw0dENaRC0zek53d09JdUYxY054NHZ6UDZsX1hhNXoySkI5cDQ3QW5zLWkzZ2lxQnhBMHBXRkthaDgxWHdvZm5CM010eHJ5V2ptRDBDMEdWWkdUaXFsd2xBdXJWWm11NHNiWWJkRy1hanlMaE1Md0ZnYUJBM3VmNUgtZTBqZVpnRXdoUWRiekh0aFBNWnV5QTZ1SkZQc0VTWG82anVYellVVFZDdy02SkpBMUNJc25veWNFU2FDUFRBblBHSjJkV1U3WGZEOUU5NlNwZ192cmRKT3RsYTZ3ajd1bzZrN0ZNMmhieDY1YUZzaFJxVHlOQlFORWFzN3RQRTVBdVVYd1I5aFl2ams1b3QtZ05RdkVBdXVKQVdtTUpOeHVHUEpDd2tDaklfUTJhLTVGUEViVkhITVZRZGN2ZzdRcy1ZWVU4d0RjeFJmakwwLWx1N2Z4by0tVjE1aDV6YS16OG5YUXgtZ3l4SmZad3R0RDc5RVJtdHNIdlRGWExMY2ExaWpsNFBZOFBOTzRFTk1SbGdQT3k5b2tHQW50Si1XMUk?oc=5"
     },
     {
       "title": "美股收盤》AI資安危機、地緣政治緊張！費半跌近2％ 台積電ADR走低 - 自由財經",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YT01QQTdxVmJDcnJsSVo3YWs5WWVsYjNPaWJ2ZWFMV2RKeDhaNlNaVXlJTVRyZlhkOGJaOURfX21MQTFXTG5SNG5yUVhtSWRDRTR1ZEJHT0xoek9IeFFz0gFkQVVfeXFMTWNZby1yakpEMVNFNjBvY0R1aU1YVDJHWFExd19GQUxuUTRjd1B5dkNxa3VSS3JXQ0tFYmlXb2pHX19vemZFUGRaUnotTHYxZWgtMGRRU3BVa25aLWQ1aGtzekx1bg?oc=5"
-    },
-    {
-      "title": "台股開盤不妙？美股四大指數全收黑 台指期夜盤重挫 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQVVBGdmlMbzBYN29ENXpsY0FsYW1BYk1IM0hrbDJXRG1fdTZJY3hpbkhDTHNndzhSNXlWeG1iZklpcjdSUHJKVktaRUpDQ051cUduUHAwbElvWUlMMnVaRV96S3RBSkVWWXU3Z210TjYxOC13MEdVa0pURU1iSDNBcmV1TTlJOXZsZmc5ZzF0Q21ndE5MQWdEZWpoTmJ1amdoNGpkSGV6SlNUcFFlYmRGamxOZ2VPZDJoZ1hFZ3Y4aHRWOGNLdi13dWl2bi1fdHJVdE1GY0FZbEFOdnJpLWZWdEdjVWxWTE9BV3M1NmxNbWhJNnI1cHR2bHV1b2dEbGVoWlMyV05ILTh5R0JsTHhtY18temFmNFJFQnEyem80Ulp1cXJJRG1DcFlydDNlR283aUhPYkZHaDJ2YkEtaDBtTllzR3RTWGpvcklmZ0lxdHlwWU9iSmVuN3M4RW9ET01BQWhtNTl3?oc=5"
-    },
-    {
-      "title": "華爾街押注美股2027年大漲逾10% 智庫示警恐重挫25% - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQV0NBRWpuNDFpek9lUmpieG9MUEpNMEhPYUt2blB1aDV5YTVXcU9WcWJNRm9aOTVUSDZsMUZ6QllzQ3NqUl9wSldLeGFKam05VVI1Vm5qTGx2dUVtSmVvR0RreDZUT3poYVdDUWYyZHphSGZUbmdMWU1ubTVWdDVMOFU2cWFCZk05cGZvQ3Bab044aF9XMEF2UUtMN0pQY0tlcWxIdDMzVmRteE5zaXFnbldpT2ZWYjZYc1BfNWlBSU1mUW5SSWdvelpjZUlPaTlaY0l1cWtETE4zNFZtTkY0cjlidkNDTTk0SUVFa01oekpVV2pnMnhSRmxvOTZqYW5VemtLSFZnQXhhUXIyV2UtdEd6TFpobElhN2hhWS03YXVwMUVidmdNTGJLUDhOakZxTjk5ZG5VSEpMUWRZRTFZ?oc=5"
     }
   ]
 }
