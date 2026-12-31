@@ -1,114 +1,114 @@
 {
   "updated": "AUTO",
-  "updated_tw": "12/31 09:57",
+  "updated_tw": "12/31 17:06",
   "taiwan": {
     "2330": {
-      "price": 2145.0,
-      "change": -30.0,
-      "changePercent": -1.3793
+      "price": 2150.0,
+      "change": -25.0,
+      "changePercent": -1.1494
     },
     "2454": {
-      "price": 3695.0,
-      "change": -25.0,
-      "changePercent": -0.672
+      "price": 3740.0,
+      "change": 20.0,
+      "changePercent": 0.5376
     },
     "2317": {
-      "price": 224.0,
-      "change": -1.5,
-      "changePercent": -0.6652
+      "price": 224.5,
+      "change": -1.0,
+      "changePercent": -0.4435
     },
     "0050": {
-      "price": 90.45,
-      "change": -0.35,
-      "changePercent": -0.3855
+      "price": 90.9,
+      "change": 0.1,
+      "changePercent": 0.1101
     },
     "00878": {
-      "price": 28.27,
-      "change": -0.0,
-      "changePercent": -0.0
+      "price": 28.35,
+      "change": 0.08,
+      "changePercent": 0.283
     },
     "00919": {
-      "price": 26.16,
-      "change": -0.14,
-      "changePercent": -0.5323
+      "price": 26.2,
+      "change": -0.1,
+      "changePercent": -0.3802
     }
   },
   "us": {
     "NVDA": {
       "price": 136.67,
-      "change": -5.18,
-      "changePercent": -3.6517
+      "change": -3.44,
+      "changePercent": -2.4552
     },
     "AAPL": {
       "price": 339.98,
-      "change": -3.78,
-      "changePercent": -1.0996
+      "change": -3.42,
+      "changePercent": -0.9959
     },
     "TSLA": {
       "price": 387.54,
-      "change": 1.71,
-      "changePercent": 0.4432
+      "change": 3.3,
+      "changePercent": 0.8588
     },
     "QQQ": {
       "price": 669.63,
-      "change": -9.04,
-      "changePercent": -1.332
+      "change": -5.09,
+      "changePercent": -0.7544
     },
     "SPY": {
       "price": 729.61,
-      "change": -8.97,
-      "changePercent": -1.2145
+      "change": -6.66,
+      "changePercent": -0.9046
     },
     "SCHD": {
       "price": 34.71,
-      "change": -0.22,
-      "changePercent": -0.6298
+      "change": -0.26,
+      "changePercent": -0.7435
     },
     "VOO": {
       "price": 670.86,
-      "change": -8.36,
-      "changePercent": -1.2308
+      "change": -6.01,
+      "changePercent": -0.8879
     }
   },
   "crypto": {
     "BTC": {
-      "price": 50805.68,
-      "change": 2772.6019,
-      "changePercent": 5.7723
+      "price": 50995.85,
+      "change": 1057.6469,
+      "changePercent": 2.1179
     },
     "ETH": {
-      "price": 1639.46,
-      "change": 103.2286,
-      "changePercent": 6.7196
+      "price": 1636.9,
+      "change": 42.3431,
+      "changePercent": 2.6555
     }
   },
   "fx": {
     "USDTWD": {
-      "price": 33.086,
-      "change": 0.08,
-      "changePercent": 0.2424
+      "price": 33.108,
+      "change": 0.102,
+      "changePercent": 0.309
     },
     "JPYTWD": {
-      "price": 0.2016,
-      "change": -0.0012,
-      "changePercent": -0.6069
+      "price": 0.2015,
+      "change": -0.0013,
+      "changePercent": -0.6562
     },
     "EURTWD": {
-      "price": 35.078,
-      "change": 0.0011,
-      "changePercent": 0.003
+      "price": 35.1,
+      "change": 0.0231,
+      "changePercent": 0.0657
     },
     "CNYTWD": {
-      "price": 4.966,
+      "price": 4.9724,
       "change": 0.0,
       "changePercent": 0.0
     }
   },
   "gold": {
-    "usd": 3521.6,
-    "twd": 3746.0,
-    "tael": 140477.0,
-    "twdTotal": 116516.0,
+    "usd": 3572.0,
+    "twd": 3802.0,
+    "tael": 142583.0,
+    "twdTotal": 118262.0,
     "changePercent": 0.0
   },
   "fed": {
@@ -117,36 +117,36 @@
   },
   "news": [
     {
-      "title": "美債殖利率升破 5% 壓抑美股 市場緊盯聯準會議事錄 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOMUNHRTRrdlRBUFY5SXJsbWgySmtqVFVIaXhWNl9yVjJCcVg0Wml6R0ptblNBNUhrRlVFZEdLTWJTT180WVAxamlTaktiMUg0QlU0ZE5YNnJlM0VLTjNmNFpFcTB5bEhGZ1lGRWFya1gxWGFDN1NPQkRpRloyRUwtcTJaWEtvSHZmcUNvZmxObHRXS2hzdWlvN2NKaWVNTXExbGVtRU5QM2xKVHFzMkx0QTRBbHExeUdlMzVuOU12YnpMV1NZNHN1Y05lS0kwb0dxQzFoclVZejQtUmhfd3VmazFHcjQyUXBzX2tmc2x5OGpuWjg1Wm5WekkxLU5LSFRjZFQ4M2d1bmRTOGdtSkQ2QUxGOUdiUFhwRUNLNmd4YnBiRWN3NjdxQmVsMEtpc0hnYzUzZUNBRW5tSXlxbVZYZWtYcTJ3dHFFbkRBUG5Rd2laWHRuZW0ySzVIY0I?oc=5"
+      "title": "12/31跨年及元旦「美股是否開盤」 2027總共休10天一表掌握 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNNklWNm5pOW1scm1BLVV4ZUozY3NwSUdhNlpuZTBrV21DeFFTN2xBZHN4SFdGZW9ySnhmVHFjTzRRdzNubkZ6YzJuZ2lrMDlsY0d3V2tHY1I1Z1d6eVhrRFA2Szk1c2hQd2dyQUk0UXN2NkgtV21mcm9OVk5pZlVoWmhockJnX004a0o4eFVQNy1uaUJ0NmtsR3JwRXE4UzBjRGZJZWpiWjJMVFQ0em1yaVBqdFFmZG1DZEZvQ2JOWGhuMGttVHFRcjMzTm04LWlTUlZEdFhDdU5HRi1Cc3FKR0tKOVpncWhfMnNmbGZHQlpPemZJZUNKWl9MS1dfeVZWUGhZREktT3N3Y2Y3UDgwODlnNDZRakdlckR0dVJlZTllY1BycERmNGFPejFldzg3dHMwcVhFT0dtLUNhREhNWkxhQWQ1UQ?oc=5"
     },
     {
-      "title": "〈美股盤後〉Fed會議紀錄曝鷹訊！道瓊跌近500點失守5萬點大關 輝達挫逾2% - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiQlFXMlJfZFZCaVlBNFFqNHNnQ1F5N3lPM3FtS2VfQjRXRnRrTlNMTnJPSkhKZnJkT1pBLU5IYVNDZlVwQWpnT1laXzZuTUE?oc=5"
+      "title": "美股2026年沒跌反而變便宜！但投資人先別太樂觀 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VeXpPU1RKaldybFJlQV91SnpuY3dEZ3M0b1lEdFNmOTZOVmZ3T0FWSmpyc1RjLS16MTNNdFpmTGNSVGxSaWladkJGVzkzLTg?oc=5"
     },
     {
       "title": "美股收盤》道瓊跌493點連3黑！ 台積電ADR續挫 - 自由財經",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41UGs5THU2ektsTzhIYVB1VGRLcklSZUlhREVXZ01WeEJ4VVRFZ2xyN0dYbnlWT3J3VHNkUmtQaXdOVGtRZ1lCS3BpSm9KVmVUMjZXNkMybVdmY2pKanAw0gFkQVVfeXFMTlN2czJqaVpLUEN6dWRORW1FNlhZZkphSXR2Y3kzOHZDeHhIbHR0Z0kwSFI3VVoyQzRINkwycjlhQklCV0FaY3YzbWxoNzdxNlNjLXFRdjZvUlNET2NVSWJfbFU3NQ?oc=5"
     },
     {
-      "title": "Fed再升息陰影罩美股…道瓊跌近500點、輝達跌2.5% 資安股逆勢大漲| 全球財經| 全球 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IdE10YXdFMmNQX1hxTlNMSUZ2cWxuQ2YxODNVYmlmYThRX3gyMTlXdHFMR0hqU3dmdlJHVUJpdFhDZFlHVTI5c1JSdFQ0UWp1?oc=5"
+      "title": "美股盤前／台積電ADR強彈逾2％重返350美元！輝達、博通齊揚 市場緊盯聯準會升息訊號 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOT3lRbHRycWpyY2h3eXlVckNBdTUtZjRWQzByUmk1d1E5UGRZbndGY2s4NHdVVzB6V05KRXVqTDVoZFhNUmxlaHNpX0ZNWnRrRjk4eFQ0cWVrdnhEbGlFcFpjWFBOX1hDQlI5ajNwbjd6eTc4WGZNdDNDUmhvUTZFUm1EVHN4MVBBZVg1T2YtbmJzcjdHTXZYUWw5SjlxTkFvNm1TdEV2cGpQbTlFaW9TTUd3UlVMQVRHamx4d0lRTk03WjZ0eWpQaUZyQmVZSHExRHRQdF84al9BZFVqZ2NQRmlsTTk2aE9OQzNudWNlaEwxOXZWNGUzNzdaVEFaQVhBV1F2SFdXdU85WTRXNGpfMEhOUEdxQVBJRG40Vk8yZWdVeG5WT1VqbnVoeXJ4M0FvQjlwcWk1MjBIUGNScS1Kb2VRempnTGVrLTB3RGRtWmc5RFplcl9QMi1B?oc=5"
     },
     {
-      "title": "美股盤後｜Fed鷹派會議記錄打壓風險情緒，資安恐慌，BUG創史高1231｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOSi1uaFJmVXQzVUlJUDl5Rm1La2pwV1BPSFV1RE5vR2UxVUYyQTgxcWgyV0thQ25BanZwTGRMN2hrRzRQdUhidUpsNF83SUhnUzRZSHVLT3BVcVlodzhnN1EwSHJ5WG93VHU0NTlNcno0QTVhUWh5ajFyTkNKMHB2T19MaldHLTgzdnVLcGVoUnFUX3NQSC1VbFFtUGVzaG9SSUFDOGpTRlk5SlFtZWJDRjh4LUdsVGtFN3ZkMFdScFA3R2hkYXNFVnRUQmUzR1NzUWtNV0J0cmVpTlpsRU9uVFdKdkd6NXVmOEl4bWhMWE1pc05qSG4tVE1vbzVhNUdKdkFSQWhwNnNnaXBOamRrbDZyTmdYQTJxYmtsSnQ1ZEJoUW1IRmRPbUQzRHNTMGhLRjdiTzNxeDZQbTVIM0lPc3ZkYWxSSGZTMW1FaTN0Z0dUd1F6LWpzbGtIZktEWXFfUmFJUTV2V3o0cmxiS0NqMTdQcUpfVGhramdrM1Q5a2ZrRHpRcElYNmxReGtCQjdhVEdOM2FHdXBxS0pKWlpZZ0hEbDV5T25GS21R?oc=5"
-    },
-    {
-      "title": "美股受Fed會議紀要拖累回檔！週四三大焦點：初領失業救濟、〈沙丘3〉中國檔期爭議、Perion收購投票 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHNNaXZ6dHBHUnBMZ0d3bG1VMGFyU2ZRR1h5SFRBRnZmODhNdmlxbEFYYTdpZktqbndrN241RFVHOFkyVTFDaWJmNldjV0c0ZU4wTFBPaDB5X3RidVl3cFp5SHhCUHNxTmhKSFFfSmFRWkRXa0xOY1cwcmZBNVdoaG15RlpqdVRzVkVKdkRn?oc=5"
+      "title": "〈美股盤後〉Fed會議紀錄曝鷹訊！道瓊跌近500點失守5萬點大關 輝達挫逾2% - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiQlFXMlJfZFZCaVlBNFFqNHNnQ1F5N3lPM3FtS2VfQjRXRnRrTlNMTnJPSkhKZnJkT1pBLU5IYVNDZlVwQWpnT1laXzZuTUE?oc=5"
     },
     {
       "title": "美股開盤／台積電ADR漲逾1％、輝達開高後急殺！Google遭駭 資安股逆勢噴逾7％ - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNeV95c183VzROSWRFM050NERjZ3RqSzV2d1otdEU3WFdteEx0RndnbzJqdnJQR0NiVlJpaTM3eElTYzJmRFV1XzNzSUNycFMyd3loaWJ2cDRlekRzM0ZFUlpmMjNqNjlFajk5Wi1CSGl2TEdLR0NhM254eUNtaExMOUFHa3MtV2VPVS1PUnAyczFvb2kwbC1MX0U1TDlhS3I1T2FGck01U0dQU3lfbFFDaFlnUWVna1o3Wk1OelZwbnpDbEVoR0VSVDhkajJCUzRNbzJuM19PTTNUSlhRVEZra3NydzNvekdjdWFuTVp4eGxTN0J2UHoxYWV0eEd5Wk5RYk5CSDh1QXZ4M1lfUFNlRGNtcHNzamFXXzJKZVVZSUhiVVVpQzRjM2tweENvRk0xQW10VmdwbWtKVExPNjN0T1lXNlZETEdTejNEdVB4MHpwTFBfYWtNd1EtaGcySklTczROR0NsUThPS2VldmhXUzNHVXpnUEVxMGhMczA0cGxtS1RJWGZQVlVxTksxcnBmbnVMazhjalQ2d1E?oc=5"
     },
     {
-      "title": "美股2026年沒跌反而變便宜！但投資人先別太樂觀 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VeXpPU1RKaldybFJlQV91SnpuY3dEZ3M0b1lEdFNmOTZOVmZ3T0FWSmpyc1RjLS16MTNNdFpmTGNSVGxSaWladkJGVzkzLTg?oc=5"
+      "title": "世界黃金協會：受高殖利率壓制 2027年金價預估呈區間震盪 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44YnRScVhEZUtuRFFSUXA4alBPSi1lQzRLYmRnMkROUkpwanRjTnZUanVqaW1xVER4T1F3M2hSdlB0MmItTUhaQTlQZnZLQTg?oc=5"
+    },
+    {
+      "title": "2027年美股行情恐變天？投顧揭市場意外劇本 非美股、AI成焦點 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNMXB3bkVfMVMyYXBlUXZjZF9obUIxd2Rrb2xpZUM4NmVHVXBLYzdVNldVeWdzbC13Y1pLV243c2tVNmxza0xfa2I3ZW1JX0J5OEpvdEFORTNUamNlQUMtcWVqWDlvVUc0bGluVHZTN2xWUEhKZjJWMC1PUHJzNEx5LS1CQ1J2OTBvcF9XeWVvcjBDc2lhV3ExLWJZVzYzMkc0ZE01VVA1T2xaSkcxRko1dkJzNk4wNFpEX29WNlk3dU51VHlGMFlWYWo3T1RlNU9Ca2RjTTlRN1NHMEYtdU1VbWdRM2Y5d09JWmtyZU1laXlLM0lHN1ZVRFVSNkd2M3FGYkRGM0RxOVhQMmotcGJaVGRqV2QwczR6WTNfbXpxYUJFSXhHYy1OYVhrVU9PMkRDX01STzFfQ1dxajFpTUlVV1JyU0pFRXh1cUk1X3BhUW9BQkVVblVXUzlrdWVmVExBWHBDUl9xYV9Ienc5OHZNcmF1b1U0amFzTUlJ?oc=5"
     }
   ]
 }
