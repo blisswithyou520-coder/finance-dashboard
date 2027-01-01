@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "01/01 19:38",
+  "updated_tw": "01/02 03:02",
   "taiwan": {
     "2330": {
       "price": 2150.0,
@@ -72,14 +72,14 @@
   },
   "crypto": {
     "BTC": {
-      "price": 49463.98,
-      "change": 140.7925,
-      "changePercent": 0.2854
+      "price": 48904.22,
+      "change": -418.9675,
+      "changePercent": -0.8494
     },
     "ETH": {
-      "price": 1613.39,
-      "change": 15.7806,
-      "changePercent": 0.9878
+      "price": 1610.5,
+      "change": 12.8906,
+      "changePercent": 0.8069
     }
   },
   "fx": {
@@ -117,12 +117,16 @@
   },
   "news": [
     {
-      "title": "【1222台股盤前】大盤暴漲千點強攻站回月線！外資回補逾四百億，外本比策略鎖定【6285 啟碁】、【4915 致伸】、【2618 長榮航】｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxQSmJJX19FT0JkVzRFb3lZT2toNFhiSlFiYi0zdV9EU0huVkFOeHBtUHREek9oTGM3QnhHRWd5cWV5QjN0c2ZqcGVJNTIwUkdZcEJQc2ZfN09uRmdyUFdLOEtoVU5qeHZRVGU4OVVhZ1JFbC1LX1JBaVZtb0x5Y1FlRG52VzlnUTZFT0NfVzBnWXBjdU5FbUlrVDF1TnNEWnVDNUxhaGtfQ0Y1aG12aXpkVEhEeG8wQWlHM2tibGJJRUpTWEtTcXczMER0eVNaeDk4b2wtTHZWTmp4WWVSR2RIS0VoN2JVRF9USEpVSWJwc3F3U0tEZjhLRUgxOVhVQkVVZENWNUxZc0VLazEtbEpPNE1wSDU3c2g4QVZoZ1dxQXNSVlFNcm1IWmNNcTZ4UjBINVBpUUZlYXNQZ3VmeEYwTFBOSHFyREV3WmU4X1JNb0xYby1LWE9qY2NvWHlNNElMWVI1d2JHX0NlQW5xZlF6YlZlbU1PbkZUd3NuUjJtaEp6QzllODNuWlhIYXRIb3pWNXNqTXFuUHdaY1BuczVDMERfdzRqRnowaGFJVlYydXJYbjlFclpYQkJXSl9oSDFma2l3M3JxR1p4Q2VHdnF2Umd1OEQxeU55SlBqOVlMVFRlNTZNdkFQYXRnR0xWOFB3YV9IYlRQdVhxMlhoejhWX2lnbDRGWUNKV2tTNUN1Q3FzcjBQVzhqSkhENHhoZmpoQ3VydlI3WU1XN2tVOUZQME9nTGtYbHhyYjJxdlZBSi1hc2pKbFBiU2FDZ191NG9vbHZnUFpjZWU4M0hobS1lRVNyQWRQelJYclNyUGFRSWNVV0U?oc=5"
+      "title": "美股盤後｜市場關注輝達聽證案進展，費半漲勢暫歇，道瓊連7漲 1203｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxOZF91aEdrSU84MzJUaTR2Q2NhODNvVWpYM1UxRW1vRW1yakVoVEV5LXppWXlqXzhKcjFGNDFWSlBxaXlORzVJdDR0b0d0UFFtdUdYMnlxSlRZQjBkSHBOQmRLamY3b21iekFzdzUxeXFkVkV2d29NVHBPZjN2ZGhXU3lvNS1CYmxHc3NsVTdTQzAwX29NMmh2WWtzbjgwV2pFRGlZalk5S3I5QVJMRG9nVnpUa2NYWVFpMTRrTW10d21mamVMX1daeFh4LVpzVlNDVnZGVXYyZVByRl9WRFA0MFZHMU8wclVoM1VrWm54bWdLWjZnX3RZcGM2cGxyTTVxc0FBSXZncEZqX1JoYTZ6dVBGekZ6V2x1TkVWT1pOWVkyQnFoUS1sZE5pQzN5UkprWEtCaWpKbEVreHVMYS12M0g5ODNQQk9YUWNrQ05SdFp1aWhMbUFoalBaWlc0Q0ZNekVnX0ZXRjVhbXgtbV9wbktZQWFFRWxXcG92aDJYeXRCZ1FaXzEtMmpRLXlmWVFMSEEtVkNTMjlUVVlLWFVzRzJqd2FfYzgxaFJyQTVxWjlPc0VmUjhmRjNvb0o?oc=5"
     },
     {
       "title": "美股封關日全倒！三大指數連4跌、全年漲幅創4年最小 費半逆勢大漲31.9% - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQRm4tRWUyMHJOYjBqeW5jUEtfbjlYUXhfUS1VbkFCbXEzeU91eVV5dXRNa0l4YzU0YTUzYk1uZ2xOVWVvTkN3em1jZ3VJMnM5LXJubVUwUV9Yd3ZHNk9qSGNZTmN1S3U0bE5VbUpUbTBwUy04alVHTzlfdWZsVmJFWVI0dnRQdVhKQm9mNE5TQ0dSNjIzQXVXOFdRTXdpZ1BBektuc2FhekctUi1EcGVDb2JXX0xJVUp4QXhPeEFXcTNuVGpIS2NoVXd3eE9yeWR3em9tN2Z3bVVlaUVmeVdHUV9IMXJYOE1Ka202VEhzTEJ2M3ZmUUI5bjZpcGJqd09MQm5hblp1VC1ZbDM4ZEM0Z0JlUlE1WGluSGpBYVpVbnhsVEhtNEhWcjB5TUE4WkRBWnRpRUwwWGNndG5hd2NWdkJrNHo5dF9FWkg1VmdXM2dWN0w1VGxlbmZpTDJYWVFwV0IxQlpyWFp0Q1Z5WFNwUTlLT0RGYUJ3bmVfVGdLakhHZDdZOFBoTFFhaDh4ZHk3cS13OEcwWjNpbzVuR1ZmZFdMYWJZTEk1NG5Z?oc=5"
+    },
+    {
+      "title": "影音／黃金從高點暴跌38.8%！專家預估「這時間」才可能止跌回升 - TVBS新聞",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RWGNUWmdWbDIxVnVmeGluUEE5Q2YwOXR3a0o2VHVYWV9jSFVyNHpXY1UxTGF4c2t6Q2k4djJSUDY4eDgwaGZfVy1QOHpVcHM?oc=5"
     },
     {
       "title": "黃金大漲但2026慘跌「這麼多」創紀錄！ 最新兩極走向專家全說了 - 自由財經",
@@ -133,20 +137,16 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40SVp6MjJGa2dPeXRLZ0IyV0ticnFNczJXQzlBd2hIRmNuNUh3NERGOGgxeE5PTWo3Nm5sSy1pcTcwcFlXaXlSVVNMR2w4Zk0?oc=5"
     },
     {
-      "title": "比特幣抗量子升級兩派方案漸趨一致，幣價重返 5 萬美元 - TechNews 科技新報",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd1FMamNHSnlLRXN2dldEVjBTY3ZzS1B6LXRYLTFjVjJRSUdpdV9UdExUX0lQbHU1YktqaWhGeXJjQzJJd0g4bnliRFloeEZoaVhmRk1OS19leGlzSWpSWWFHR2x1Tm9jQl94bFhySWpCT2N6WWZLQmE3dWFJVnk3YWJCcEtDUUNySmMxdDRCSGRXN3dsVzdGVGVvMklVMGkyMzlQY3kyLUVtWDhLcnp6YWtURVBHOGNSV09HLUw0eHZBZl9fNzdpYm9B?oc=5"
+      "title": "Strategy在2026年净买入182,503枚比特币，持仓量增长超27% - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PR291WFVPNWxfMFZ1Tlgyc0tzcTNZWFl3WGZFZXY1Qk9aeGxOU3VFZGxKUmM2VWxucnUwV3FGT21iUlY1cTdrekJ2MW5UZVFPdWFDQ1NjRkNCdW9mS0VHeERwWGxUUQ?oc=5"
     },
     {
-      "title": "美股盤後｜市場關注輝達聽證案進展，費半漲勢暫歇，道瓊連7漲 1203｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxOZF91aEdrSU84MzJUaTR2Q2NhODNvVWpYM1UxRW1vRW1yakVoVEV5LXppWXlqXzhKcjFGNDFWSlBxaXlORzVJdDR0b0d0UFFtdUdYMnlxSlRZQjBkSHBOQmRLamY3b21iekFzdzUxeXFkVkV2d29NVHBPZjN2ZGhXU3lvNS1CYmxHc3NsVTdTQzAwX29NMmh2WWtzbjgwV2pFRGlZalk5S3I5QVJMRG9nVnpUa2NYWVFpMTRrTW10d21mamVMX1daeFh4LVpzVlNDVnZGVXYyZVByRl9WRFA0MFZHMU8wclVoM1VrWm54bWdLWjZnX3RZcGM2cGxyTTVxc0FBSXZncEZqX1JoYTZ6dVBGekZ6V2x1TkVWT1pOWVkyQnFoUS1sZE5pQzN5UkprWEtCaWpKbEVreHVMYS12M0g5ODNQQk9YUWNrQ05SdFp1aWhMbUFoalBaWlc0Q0ZNekVnX0ZXRjVhbXgtbV9wbktZQWFFRWxXcG92aDJYeXRCZ1FaXzEtMmpRLXlmWVFMSEEtVkNTMjlUVVlLWFVzRzJqd2FfYzgxaFJyQTVxWjlPc0VmUjhmRjNvb0o?oc=5"
+      "title": "比特幣退燒、穩定幣崛起 美股延長交易可望帶動RWA代幣化商機 - udn",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNTTJJRWx2TDk5anQtbjB4Mk5jWUw2YTBTY21Wc3MtWTZRTnp0OG1Nc3JscFZydkhtTWNJQzRjZ1pXOFdfRXVCUy1GTEwyU3o00gFWQVVfeXFMTXZoMEVtTXVkUURQR2g4RG9wenZMUl9hOWVwTTdPNVVVOUFRLXd3N29sYnpyWGRsXzNHa21YVkFpSENlREZpRU1NRXR5MGdIbm90aEFYamc?oc=5"
     },
     {
-      "title": "三大利空夾擊！美股封關日全面收黑 國際油價飆漲近7% - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNbjk0aUliQmpUWTVXNHBFMVJ1RDd2QTk2TU5jYlZnTk5GNTZpQ1lTcFpZNTlpMkJzSUxoaXczMkxRajdYTEs1dE1Oam83TUlFdDZxdFcyRmlITkladlM3dC1sVjJncFJsQWd6SFRzRnB3bzNTejh5TTIyaEVDSVpvOE01TWRqWGpLZXlKcFBUZl8wR1BGMTNoMW5sNkt4RHRSVTJsRHFNaWZsUXV3Y1ZiaG1BMzlzNjVCWmdMY1d0cTBfeTBzTzVNU3NQaWRkTk1aTDc0bjFDWjFFaVIyVElqS2E1NEo4cng2M3RSUjdlMTEwTUo3T2JKUWF2cU80Nk5zZmNCRy1DdlpMMmp3bFhyaTItdFBfTnBaWXFNUlo5NmctN2JMYTVJd1ZNWWJNX3BVaGNrODktVWZ0UU5TV3RyeDRsNE1RRjhRRTllUFlyX3hFRUo2UUpnbVpYY1N6N3lRcC1neHdOZw?oc=5"
-    },
-    {
-      "title": "Coinbase比特幣溢價指數連續100日獲得負值，續創最長紀錄 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTZlpqb3lUNVkyUFItV2YySWtZamx6aC1FM1QxNzJoSzM5UDhUSlVHN0lYX3Z1cE9PSnBiWG5sU0ZfdEtQdXNVRlZwNA?oc=5"
+      "title": "比特幣2026年重摔逾4成失守5萬美元大關- 國際 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wOWNlaEYtbnd5dE53Y1h2MVpDdE1RRlFtS3FRejRDOFJSSHQ2MGtNeEppVGY1bnFmeE5Hc3pLd1Q0STJvaWJBTEJVYzV1dm52Rng5WXBfd3pHOVNvNnZJ?oc=5"
     }
   ]
 }
