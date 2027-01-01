@@ -1,6 +1,6 @@
 {
   "updated": "AUTO",
-  "updated_tw": "01/01 06:40",
+  "updated_tw": "01/01 11:15",
   "taiwan": {
     "2330": {
       "price": 2150.0,
@@ -72,14 +72,14 @@
   },
   "crypto": {
     "BTC": {
-      "price": 49572.96,
-      "change": -365.2431,
-      "changePercent": -0.7314
+      "price": 49252.54,
+      "change": -685.6631,
+      "changePercent": -1.373
     },
     "ETH": {
-      "price": 1605.96,
-      "change": 11.4031,
-      "changePercent": 0.7151
+      "price": 1591.85,
+      "change": -2.7069,
+      "changePercent": -0.1698
     }
   },
   "fx": {
@@ -99,7 +99,7 @@
       "changePercent": -0.3647
     },
     "CNYTWD": {
-      "price": 4.9733,
+      "price": 4.9747,
       "change": 0.0,
       "changePercent": 0.0
     }
@@ -117,36 +117,36 @@
   },
   "news": [
     {
+      "title": "三大利空夾擊！美股封關日全面收黑 國際油價飆漲近7% - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNbjk0aUliQmpUWTVXNHBFMVJ1RDd2QTk2TU5jYlZnTk5GNTZpQ1lTcFpZNTlpMkJzSUxoaXczMkxRajdYTEs1dE1Oam83TUlFdDZxdFcyRmlITkladlM3dC1sVjJncFJsQWd6SFRzRnB3bzNTejh5TTIyaEVDSVpvOE01TWRqWGpLZXlKcFBUZl8wR1BGMTNoMW5sNkt4RHRSVTJsRHFNaWZsUXV3Y1ZiaG1BMzlzNjVCWmdMY1d0cTBfeTBzTzVNU3NQaWRkTk1aTDc0bjFDWjFFaVIyVElqS2E1NEo4cng2M3RSUjdlMTEwTUo3T2JKUWF2cU80Nk5zZmNCRy1DdlpMMmp3bFhyaTItdFBfTnBaWXFNUlo5NmctN2JMYTVJd1ZNWWJNX3BVaGNrODktVWZ0UU5TV3RyeDRsNE1RRjhRRTllUFlyX3hFRUo2UUpnbVpYY1N6N3lRcC1neHdOZw?oc=5"
+    },
+    {
+      "title": "〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40SVp6MjJGa2dPeXRLZ0IyV0ticnFNczJXQzlBd2hIRmNuNUh3NERGOGgxeE5PTWo3Nm5sSy1pcTcwcFlXaXlSVVNMR2w4Zk0?oc=5"
+    },
+    {
+      "title": "美股收盤／三大指數連四黑 寫逾十年最慘封關日 美伊戰火恐再起添通膨疑慮 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfSzBRSXpnVFB6Rms0TUhha2ZOR1NMdFJqTU9vWUJ5NkRmVTMyMi1KYjd1TGoxZ09QVnhHRzdzVWVfZlFJVVNJdW03UzRCUzZPc05qbkQzTVdGRUFX0gFiQVVfeXFMTXZ5dElVazRrbUVaZjVFVDlnaktyT19rb0dzUUsyNG9sa1RHV0c5c0U4cy12cDBuWnNZb0lIeTc5aXZDdlFSeVFUWmRHb01hallmcmNRVHdQOEZHLUx0bUw2d1E?oc=5"
+    },
+    {
+      "title": "美股 2026 年漲幅不如歐股，AI 熱潮與地緣風險成市場焦點 - TechNews 科技新報",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFB1X3hwMWctY195LWc5aGFHWTVQTUgyYXpUSWZxTGZOZ280YVNkNE10MXVpLUJLWXBGY3dHLUZXTWp4UjdxQ0xIZVVfTk9XeW01N2ZPUmNzSGFBMS1uak4xZGRka0w4Zk5CdVdPNGswNExDMllwMGw4LTl6S1l6eGFrdWpZNy0yWHNkVUhNYnJlakpDNWZjWHB5UXc?oc=5"
+    },
+    {
+      "title": "比特币30日年化实际波动率升至93.6%，创2022年7月以来新高 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBb1Ffa29VRkFxbmh5cDQ4d255N08yaGhPWjg3ajlJMGZZOERUV1VRWEZKVUJUN3E2ZDNEZzJDQzJFSEllVHpwaXd2R0lualA4bTN3Yzh2NEZ1cF9veVJDX0lIejJJZw?oc=5"
+    },
+    {
+      "title": "【即時新聞】美伊衝突對美股與油價有什麼影響?台股今日開盤與台積電的走勢分析 - CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUZKZnpVNVZXUDhqUEc1N1VIT1EyS2NKVEltWTRfMVFkbklEZUFiZWNBbW5abHFuUGtBakJJbGlnNGFuN1kzUW84YkxwVFY1YTRodlhaeXdBTTd5VktKSHhuTnpMVWdmNlExNnAzbHUzRHdLMmtOWUlucnpBeDM0dzR1S0pLNnJLRDJwQlM0dFM?oc=5"
+    },
+    {
+      "title": "【美股盤前1231】聯準會議紀要公布！還有升息必要？｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQODZDZWJhNnhlLUtYSnJ5QkUxM3doREl2QjBoNlFXd1FfUkVHa3RqZFRFbnppWnVtekU2QTZ0clh4NHoyRnNtd2xLOUJUd2VWbU9KQ3I0Z2ZkZUlHQ3Vhb01yWTNaVFY1b2hUTF84ZDgtOHdfRVlDZVBLUVVOaE1MTjNtZWx5LV9wTjhBT0NnWVg2RUgwS3RxcGhXcThtSkY4dWp6Q2hUbXdLUXoyZ19RMzM1ZlVhNUpfSUhUamVpaW9vaHdQeE5vNDZEdl91M2g4SU9Ncjc4ek1lUzZQMnduWDVReXZrUXpyTFZ3ekg5X1Y5czU5RGtQQWo3bzJveExCak1Uc3dISkhacWdaU1dia203c01RMS1vWW1UZkI3d2ZKb18wbkc2UTdaLWRuc25LU0VBcDN1S3dEbkdVMUctaERnallBQWZ6UWlvYVhRWV9NbU9XLWNCVFoyd1hHdkZUSFpSUjBYVQ?oc=5"
+    },
+    {
       "title": "快訊／美股封關日賣壓湧現！恐慌指數跳漲逾4%、三大指數全黑 台積電ADR逆勢上漲 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOTXVUbjMtUnRaTVNMTlNiaDZoS2E5SzhVSjBoWHVNQ1dXN3BMZTJmXzJQeDg1Rmt5Tk1TblR1Sk9FNjU5amN1a2pQcUo5cW9uZ2kwWGlvdGNSZnN6dEVKQktuWk54YzBFN052dTl0SEdhWWxPS2oxQ0NPQm5JNWxuNVNTLWVadjIzRVFDaHNYdVNycG5nNkhtZkFFR3hlQUpWRmxKN1ZKYmw5Mk9kQkwyUnI1ZnI3VFUwR2NxWnI3NmNQMGdCcDlHSnljZXlDMGdROHA4LVRjeVlJaHNUUHZNMVNIVlFfNlRpUEdXNjN1alJYUGRwQU9UTUZLOHBxYTlMSGtjTEt0X3JIMWJuUmVVQ3NwcGRYMUx1WDF0Tnhtc0NRODFseXY4QzBTS3VnM1ZnYzl6cTAyaGg5ajZOTWZVZ3dSdWQ1VGhjeDlTaks0a0dDWG9rZ1BTejRteUZ4UEMzQUsyNmoyQTBCMUJLTzQtTVV4M0kxMU1xZVhiMmxJVzNoVzFEVkhsWV9Od3N6WGNhVVhOU1AzQTJEUlk5cHE4a3RPREVCVVFuMTlsRlJxNW1YZ0tDM3cxU2p6STBwV3l6aG02S09ZWk9PMzRpNVdmTTR0bjhwanU1Znc?oc=5"
-    },
-    {
-      "title": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日四大指數齊跌 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KT1ozNUI5UEUyLXZDUjRRbjFLUUZzTlBhYUFnd2lZQ2d6bmg3R2dsWEdMXzRCQzg5YnRCNjcwOUIzMHVqeEhBMTliRjhubGM?oc=5"
-    },
-    {
-      "title": "【1231台股盤後】加權守穩月線上震盪、櫃買創高表態！強勢動能鎖定【中華資安】【大世科】【瑞祺電通】 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMixARBVV95cUxNVUJlTW5yQV9CWEw2dFdzY2dCemticE1saHZZMWRFZklpbVRCSlZObXpWNHYzdTFhWlNVV1BoVDZCMGE4b3BEOENWTEFfeXhCcEFMSzdpcTlLSDB3YVRlV1ZmZmVteklrdjdvODdRREplY3FjWmM5MG5jXzJVTkg1WWR5QS11d2dzeXVoSUZHaXV3WkZZdHlkWmJXeVZqYW14cmF6bVBCWDg1TlRMbjhzMlVGVGJhNjdWTzZieW1wUFhrb3pyaWFxNlYteHpPcWRCTy1WRS15SE54RG5PbTAzVzJjdFFpSTEwTVFFRGpudm5uWjdnUHp3RFhQUldaakdrNmFqUW9ZRWlxUlcxUGU1bjdfamszSXRpUUlGVmZFX3lGM3NkTDhEdlZaOG9wVEFScDVpUzk0NERvVFBkUWJ0R3ppdy1wcEM4QVdQZHBDVDJsNzFhbVNCSC1aNDBoNjA1MzB5eHBzRXR4Z3Y3YnJvMDhxZFh2M2F6MFM3bGhadmdDWVJyMkIwTTBCUEl6V1NvUEdRSkxCWEQ1YzZ3N24yeHQ3bldkeV9IdGdyd1JSQzBOU0dzc3FEbnhrVEpvY29BNXZjTWRLMGpYek9pdzdsMFVfUnJZd3BvMTdEOVloeXlXRjdhZDhuZUhpUjRFLTAzcEdjV2NZTTJ2SFhrR050dmg5a0QwbW00YWc1UnpJOUpWSWJmdkkyVzgzVWg1NUJMTVVxMUg3TkNwUHJqLThFazJsZ2FselRtcENQbUtDMFVCQzdk?oc=5"
-    },
-    {
-      "title": "股匯封關 台股去年創史上最大漲點 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85TjZOUmZ2enhNQmwzeHBqVkJsZExqYzlSTUFiMkRtN1pXZ0hsa2VMTk1KNlBKazZSOHFDTWhLNjYyTWpuUU8zVklWQ19nbDRr0gFWQVVfeXFMTnFHZDZYc2ItUWZTSlpVRkdPdzJLZ0JQR0N4SlFqSmpicjE5cjRtMWl2MENTQ2V5UUxtX2dBMnh5WFJfVUpxYjJoSi16T3pOSng0QVM3Znc?oc=5"
-    },
-    {
-      "title": "12/31跨年及元旦「美股是否開盤」 2027總共休10天一表掌握 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNNklWNm5pOW1scm1BLVV4ZUozY3NwSUdhNlpuZTBrV21DeFFTN2xBZHN4SFdGZW9ySnhmVHFjTzRRdzNubkZ6YzJuZ2lrMDlsY0d3V2tHY1I1Z1d6eVhrRFA2Szk1c2hQd2dyQUk0UXN2NkgtV21mcm9OVk5pZlVoWmhockJnX004a0o4eFVQNy1uaUJ0NmtsR3JwRXE4UzBjRGZJZWpiWjJMVFQ0em1yaVBqdFFmZG1DZEZvQ2JOWGhuMGttVHFRcjMzTm04LWlTUlZEdFhDdU5HRi1Cc3FKR0tKOVpncWhfMnNmbGZHQlpPemZJZUNKWl9MS1dfeVZWUGhZREktT3N3Y2Y3UDgwODlnNDZRakdlckR0dVJlZTllY1BycERmNGFPejFldzg3dHMwcVhFT0dtLUNhREhNWkxhQWQ1UQ?oc=5"
-    },
-    {
-      "title": "美股盤後｜Fed鷹派會議記錄打壓風險情緒，資安恐慌，BUG創史高1231｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOSi1uaFJmVXQzVUlJUDl5Rm1La2pwV1BPSFV1RE5vR2UxVUYyQTgxcWgyV0thQ25BanZwTGRMN2hrRzRQdUhidUpsNF83SUhnUzRZSHVLT3BVcVlodzhnN1EwSHJ5WG93VHU0NTlNcno0QTVhUWh5ajFyTkNKMHB2T19MaldHLTgzdnVLcGVoUnFUX3NQSC1VbFFtUGVzaG9SSUFDOGpTRlk5SlFtZWJDRjh4LUdsVGtFN3ZkMFdScFA3R2hkYXNFVnRUQmUzR1NzUWtNV0J0cmVpTlpsRU9uVFdKdkd6NXVmOEl4bWhMWE1pc05qSG4tVE1vbzVhNUdKdkFSQWhwNnNnaXBOamRrbDZyTmdYQTJxYmtsSnQ1ZEJoUW1IRmRPbUQzRHNTMGhLRjdiTzNxeDZQbTVIM0lPc3ZkYWxSSGZTMW1FaTN0Z0dUd1F6LWpzbGtIZktEWXFfUmFJUTV2V3o0cmxiS0NqMTdQcUpfVGhramdrM1Q5a2ZrRHpRcElYNmxReGtCQjdhVEdOM2FHdXBxS0pKWlpZZ0hEbDV5T25GS21R?oc=5"
-    },
-    {
-      "title": "比特幣跌破49,000美元 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQSFJvN1VxaExMS3hGeEJNb0tYcXNaLVhRMWNWV25kUFRwUWtGcEkyTXpDODB4bXRvakpCZnhZQXQxTThmQzVkcFJubkNSMUU?oc=5"
-    },
-    {
-      "title": "美股封關日「道瓊慘崩逾600點」！台指期重挫588點 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSGlMY29EREF2b0hlTVRlMVVVV19Uc0k3RXlRdWhfakNtOThWcmpIY0pNZEUzTnRvQU8tS0U4UndrMFdSZWhUMzNwbkphS0dEU1dFZ3ZEcUFyQTA5d1FfUTBNWkFYc3BURGg0eGUwbk1EZkJUS0ZhZ1k3a2RHQThXblBWQ3ltX0JHaVdYVFNGcmhTQVFkdGZKZlMyOTlWb1NwUmNvc1Q1dWJHUG5LTC0yMlItSEg2V3UwOU1FRWlzQ3NVSFhSSUNCOUE3R1ZFaFJkY21oSEtLb3BCN1MxTDlpNTUzSEVwdVNnWG81ZTF1aUxKMS1NTVMzUWFZemlwMHhXODlQWDZZYXRjWHZVdFRpTXFaSHB3bndRc05XeVF2aXZJd082Q0ZBSFlB?oc=5"
     }
   ]
 }
